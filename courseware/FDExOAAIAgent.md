@@ -14,6 +14,8 @@ lineNumbers: false
 
 <div class="pt-8 text-sm opacity-70">3.5 小时实战 Workshop · D8 八步 · 五个 Lab · 三道闸门</div>
 
+[下载FDE × 本体架构师实战培训幻灯片](https://bettermorn.github.io/FDExOAAIAgent/courseware/FDExOAAIAgent.pdf)
+
 <!--
 讲师备注：开场共 10 分钟：总览部分（到日程总表为止）控制在 5 分钟内，规则与分组 4 分钟，计分板 1 分钟。强调今天不是先讲后练，而是边做智能体边学方法论；每组最终交付一个可运行的智能体和一套 OA-* 交付物。
 -->
