@@ -1,0 +1,16 @@
+{
+  "name": "FDExOAAIAgent",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build FDExOAAIAgent.md --base /CSEduResearch/courseware/",
+    "dev": "slidev FDExOAAIAgent.md --open",
+    "export": "slidev export FDExOAAIAgent.md"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.19.1",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "vue": "^3.5.33"
+  }
+}
