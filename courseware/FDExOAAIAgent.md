@@ -2,7 +2,7 @@
 theme: default
 title: FDE × 本体架构师实战培训
 info: |
-  3.5 小时实战 Workshop：用 CodeBuddy 开发一个带本体的行业知识智能体
+  4 小时实战 Workshop：用 CodeBuddy 开发一个带本体的行业知识智能体
 class: text-center
 transition: slide-left
 lineNumbers: false
@@ -12,9 +12,7 @@ lineNumbers: false
 
 用 CodeBuddy 开发一个“带本体的行业知识智能体”
 
-<div class="pt-8 text-sm opacity-70">3.5 小时实战 Workshop · D8 八步 · 五个 Lab · 三道闸门</div>
-
-[下载FDE × 本体架构师实战培训幻灯片](https://bettermorn.github.io/FDExOAAIAgent/courseware/FDExOAAIAgent.pdf)
+<div class="pt-8 text-sm opacity-70">4 小时实战 Workshop · D8 八步 · 五个 Lab · 三道闸门</div>
 
 <!--
 讲师备注：开场共 10 分钟：总览部分（到日程总表为止）控制在 5 分钟内，规则与分组 4 分钟，计分板 1 分钟。强调今天不是先讲后练，而是边做智能体边学方法论；每组最终交付一个可运行的智能体和一套 OA-* 交付物。
@@ -31,7 +29,7 @@ lineNumbers: false
 | 对象 | 做 AI 应用交付的工程师、解决方案架构师、数据/知识工程师 |
 | 先修 | 会用 Python；用过任意智能体开发工具；不要求本体基础 |
 | 规模 | 12–24 人，3–4 人一组 |
-| 时间配比 | 理论 55 分钟 · 动手 120 分钟 · 路演 15 分钟 · 开场 10 分钟 · 休息 10 分钟 |
+| 时间配比 | 理论 55 分钟 · 动手 145 分钟 · 路演 20 分钟 · 开场 10 分钟 · 休息 10 分钟 |
 | 最终产出 | 一个可运行的行业知识智能体 + 一套 `OA-*` 交付物 + 一份评测结果 |
 | 技术必含 | RAG、知识图谱（含本体设计）、记忆功能 |
 
@@ -147,7 +145,7 @@ layout: two-cols
 
 | 赛道 | 场景 | 建议切口 | 材料 | 特别要求 |
 |---|---|---|---|---|
-| A 风电运维 | 故障诊断与处置问答 | 一个故障族，如“齿轮箱油温过高” | WindOnMAgent 的 `ontology.py` 与种子数据 | 设备操作分风险等级，高风险需人工确认 |
+| A 风电运维 | 故障诊断与处置问答 | 一个故障族，如“齿轮箱油温过高” | OffshoreWindOnMAgent 的 `ontology.py`、`cq.py` 与种子数据 | 设备操作分风险等级，高风险需人工确认 |
 | B 中医方证教学 | 《伤寒论》学习助手 | 一个方族，如桂枝汤类方 | TCMRxAgent 的方剂整理与 `corpus/` | 教学辅助而非诊疗；不给现代克数；急危重症引导就医 |
 | C 自带行业 | 学员所在行业问答 | 一个高频问题域 | 课前准备 5–10 份非涉密文档 + 5 个真实问题 | 数据须脱敏并获授权；数据主权属于客户 |
 
@@ -170,7 +168,7 @@ layout: two-cols
 
 ---
 
-# 日程总表（210 分钟）
+# 日程总表（240 分钟）
 
 <div class="text-xs">
 
@@ -180,13 +178,13 @@ layout: two-cols
 | 0:10–0:30 | 20 | 模块 1 智能体速通 | — |
 | 0:30–0:45 | 15 | 模块 2 FDE × OA 方法论 | 全景 |
 | 0:45–1:05 | 20 | **Lab 1** 从业务问题到 CQ | Discover / Diagnose / Define |
-| 1:05–1:25 | 20 | 模块 3 案例拆解 | — |
-| 1:25–1:55 | 30 | **Lab 2** 本体与知识图谱 | Decompose / Design / Develop |
-| 1:55–2:05 | 10 | 休息 | — |
-| 2:05–2:35 | 30 | **Lab 3** RAG、GraphRAG 与工具 | Develop |
-| 2:35–3:00 | 25 | **Lab 4** 记忆、护栏与人工审核 | Develop |
-| 3:00–3:15 | 15 | **Lab 5** 评测验收与复盘 | Deploy / Drive |
-| 3:15–3:30 | 15 | 路演与总结 | — |
+| 1:05–1:25 | 20 | 模块 3 案例拆解（含 OffshoreWindOnMAgent 本体能力） | — |
+| 1:25–2:00 | 35 | **Lab 2** 本体、约束与知识图谱 | Decompose / Design / Develop |
+| 2:00–2:10 | 10 | 休息 | — |
+| 2:10–2:50 | 40 | **Lab 3** RAG、GraphRAG、工具与本体路由 | Develop |
+| 2:50–3:25 | 35 | **Lab 4** 记忆、护栏与人工审核 | Develop |
+| 3:25–3:40 | 15 | **Lab 5** 评测验收、本体治理与复盘 | Deploy / Drive |
+| 3:40–4:00 | 20 | 路演与总结 | — |
 
 </div>
 
@@ -195,7 +193,7 @@ layout: two-cols
 </style>
 
 <!--
-讲师备注：不逐行念。指出三件事：动手从第 45 分钟开始；案例拆解夹在 Lab 1 和 Lab 2 之间；休息在 Lab 2 之后。
+讲师备注：不逐行念。指出三件事：动手从第 45 分钟开始；案例拆解夹在 Lab 1 和 Lab 2 之间，其中新增 OffshoreWindOnMAgent 的本体能力总览；休息在 Lab 2 之后。4 小时版比 210 分钟版多出的 30 分钟，全部用在本体能力：Lab 2 +5、Lab 3 +10、Lab 4 +10、路演 +5。
 -->
 
 ---
@@ -219,7 +217,7 @@ layout: section
 
 - 真实数据，不做“好看的 Demo”
 - 窄切口：一个故障族、一个方族、一个问题域
-- 有时间上限：今天 3.5 小时
+- 有时间上限：今天 4 小时
 - 有验收指标：黄金集达标率
 - 有过关或终止的明确标准
 - 业务方当裁判
@@ -406,7 +404,7 @@ flowchart LR
 | Supervisor / Plan-and-Execute | SuperAgent | 源文档注明是否严格为 Plan-and-Execute 未核实 |
 | Human-in-the-Loop | HumanIntheLoop | 检查点 + 中断恢复 |
 | 工具接入与跨智能体通信 | MCPSevClient、A2A_Agent | MCP、A2A 协议 |
-| 行业综合案例 | **WindOnMAgent、TCMRxAgent** | 今天重点拆解 |
+| 行业综合案例 | **OffshoreWindOnMAgent、TCMRxAgent** | 今天重点拆解 |
 
 </div>
 
@@ -704,25 +702,25 @@ layout: section
 
 ---
 
-# OMBOK 十个知识域：今天碰五个
+# OMBOK 十个知识域：五个动手，三个轻触
 
 <div class="grid grid-cols-5 gap-3 text-center text-sm mt-6">
   <div class="rounded border border-emerald-500 bg-emerald-500/15 py-3"><b>域 1</b><br/>基础与语义抽象</div>
   <div class="rounded border border-emerald-500 bg-emerald-500/15 py-3"><b>域 2</b><br/>本体建模与工程</div>
   <div class="rounded border border-emerald-500 bg-emerald-500/15 py-3"><b>域 3</b><br/>形式化表达与约束</div>
-  <div class="rounded border border-gray-400/40 py-3">域 4<br/>本体设计模式</div>
+  <div class="rounded border border-amber-500/70 bg-amber-500/15 py-3">域 4<br/>本体设计模式</div>
   <div class="rounded border border-gray-400/40 py-3">域 5<br/>存储查询与映射</div>
   <div class="rounded border border-gray-400/40 py-3">域 6<br/>语义推理与计算</div>
-  <div class="rounded border border-gray-400/40 py-3">域 7<br/>对齐与融合</div>
-  <div class="rounded border border-gray-400/40 py-3">域 8<br/>数据治理与语义集成</div>
+  <div class="rounded border border-amber-500/70 bg-amber-500/15 py-3">域 7<br/>对齐与融合</div>
+  <div class="rounded border border-amber-500/70 bg-amber-500/15 py-3">域 8<br/>数据治理与语义集成</div>
   <div class="rounded border border-emerald-500 bg-emerald-500/15 py-3"><b>域 9</b><br/>知识图谱工程</div>
   <div class="rounded border border-emerald-500 bg-emerald-500/15 py-3"><b>域 10</b><br/>语义应用与智能体</div>
 </div>
 
-<div class="mt-8 text-sm">Lab 1 用域 1、2；Lab 2 用域 2、3、9；Lab 3 起用域 10。</div>
+<div class="mt-8 text-sm">绿色动手：Lab 1 用域 1、2；Lab 2 用域 2、3、9；Lab 3 起用域 10。黄色轻触（借 OffshoreWindOnMAgent 看）：域 4 设计模式（Lab 3）、域 7 对齐（Lab 5）、域 8 治理与版本（Lab 4、5）。</div>
 
 <!--
-讲师备注：2 分钟。域 8 的“发布即治理”在 Lab 5 会提到，但不作为今天的重点。
+讲师备注：2 分钟。4 小时版借 OffshoreWindOnMAgent 的本体能力，把域 4、7、8 也轻触一下：设计模式、SKOS 对齐、版本生命周期。只演示和加练，不做深入。
 -->
 
 ---
@@ -853,6 +851,35 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 
 ---
 
+# 示例对照：Lab 1 四份产出长什么样
+
+<style>.slidev-layout td,.slidev-layout th{padding-top:.2rem;padding-bottom:.2rem}</style>
+
+<div class="text-xs">
+
+| 文件 | 赛道 A　齿轮箱油温过高 | 赛道 B　桂枝汤类方 |
+|---|---|---|
+| `OA-Glossary-Draft.md` | 9 条术语；“滤网”一词多义（冷却器滤网 vs 油路滤芯） | 14 条术语；“桂枝”是药、方、证三种东西 |
+| `OA-Conflict-Matrix.md` | 4 处：多义、同义异名、范围歧义（油温）、待定 | 7 处：含**原文与按语不一致**（条文 14 含麻黄，林亿按语存疑） |
+| `OA-CQ-v0.1.md` | 6 条；CQ-06 走规则，不走查询（浪高 1.8 m 拒绝登塔） | 8 条；每条要原文单位 + 条文号，现代克数视为未通过 |
+| `Agent-Design-Card.md` | 辅助决策型；不写控制指令，高风险需人工确认 | 辅助决策型；教学辅助，不给克数，急危重症引导就医 |
+
+</div>
+
+<div class="text-sm mt-3">
+
+- 两赛道骨架一致：**术语 → 冲突 → CQ → 设计卡**，差别只在业务内容
+- 样例目录：`示例-赛道A-docs-oa/`、`示例-赛道B-docs-oa/`，各带 README 标明“哪些来自真实材料、哪些是示意”
+- 样例是**参照物，不是答案**：先自己写，写完再对照；赛道 C 以此为模板
+
+</div>
+
+<!--
+讲师备注：不单独占时间，放在“术语与冲突”和“CQ 与设计卡”两个步骤之间，投屏 1 分钟扫一眼即可，Lab 1 总时长仍为 20 分钟。提醒学员：样例中的访谈、签字、日期是示意；条文原文与药物剂量来自《伤寒论》整理表，风电的本体事实来自 OffshoreWindOnMAgent。不要让学员照抄，先写再对。
+-->
+
+---
+
 # Lab 1 常见坑与闸门①
 
 <div class="grid grid-cols-2 gap-8 mt-4">
@@ -887,11 +914,11 @@ layout: section
 
 # 模块 3　案例拆解
 
-20 分钟 · 带着刚写的 CQ，看别人怎么实现
+20 分钟 · 带着刚写的 CQ，看别人怎么实现（案例一含本体能力总览）
 
 ---
 
-# 案例一：WindOnMAgent（风电运维）
+# 案例一：OffshoreWindOnMAgent（风电运维）
 
 <div class="grid grid-cols-2 gap-8">
 <div class="text-sm">
@@ -923,7 +950,71 @@ layout: section
 </div>
 
 <!--
-讲师备注：8 分钟，其中演示 5 分钟。启动命令 python3 manage.py serve，演示脚本见仓库 DEMO.md。依赖 PostgreSQL，提前启动并准备备用录屏。
+讲师备注：5 分钟，其中演示 3 分钟（走 DEMO.md 前几幕的主线：提问、拦截、故障闭环）。启动命令 python3 manage.py serve。依赖 PostgreSQL，提前启动并准备备用录屏。本体部分留给后面两页。
+-->
+
+---
+
+# 案例一补充：本体不是摆设，是七项可运行的能力
+
+<div class="text-xs">
+
+| 能力 | OffshoreWindOnMAgent 的做法 | 今天用在 |
+|---|---|---|
+| 约束声明化 | `RELATION_SPEC` 声明每种关系的起点、终点类型；写入前 `check_relation`，违规抛 `OntologyViolation` | Lab 2 |
+| 能力问句清单 | `cq.py` 登记 4 条 CQ，`run_all()` 给出覆盖率；`test_cq.py` 把每条 CQ 变成回归用例 | Lab 1、2 |
+| 三个设计模式 | 部分—整体（`contains` 递归）、事件—时间（`timeline`）、角色—参与者（资质带有效期） | Lab 3 |
+| 硬规则可解释 | `safety_violations` 返回规则编号和原因，如 `SAFE-climb-WAVE` | Lab 4 |
+| 工具类型与路由 | 工具参数标 `x-ontology-type`；`ontology_route()` 识别概念 → 子图 → 候选工具 | Lab 3 |
+| 对齐·血缘·版本 | SKOS 映射、PROV-O 导出；版本 草稿 → 评审 → 生效 → 废弃 | Lab 4、5 |
+| RDF/SHACL 示范 | `rdf.py`：手写业务形状 + 由 `RELATION_SPEC` 自动生成的形状；坏样例触发多条违规 | Lab 2 |
+
+</div>
+
+<div class="text-xs opacity-70 mt-3">README 自述的边界：RDF/SHACL 是示范，不在写入路径上；本体路由只记录和建议，还不限制工具调用。</div>
+
+<style>
+.slidev-layout td, .slidev-layout th { padding-top: 0.2rem; padding-bottom: 0.2rem; }
+</style>
+
+<!--
+讲师备注：2 分钟。这一页是 4 小时版新增的主线：把“本体”从一份文件变成七项可运行的能力。逐项告诉学员今天哪个 Lab 会动手做它的精简版。诚实边界要念出来：SHACL 示范没接进写入路径；路由只给建议。实体与关系类型的具体数量以仓库为准，授课前核对一次。
+-->
+
+---
+
+# 案例一演示：CQ 回归与“本体能力”页
+
+<div class="grid grid-cols-2 gap-6 text-sm">
+<div>
+
+### 四条能力问句（`windom/cq.py`）
+
+- CQ-01 齿轮箱油温过高有哪些可能原因，各依据哪条规程？
+- CQ-02 WT-023 现在和 2024 年装的分别是哪台齿轮箱？
+- CQ-03 浪高 1.8 米时，哪些措施不能执行？依据哪条限值？
+- CQ-04 谁有资质执行“补充变压器油”，证书何时到期？
+
+覆盖率衡量**知识是否完整**；黄金集衡量**算法是否准确**，两者互补。
+
+</div>
+<div>
+
+### 演示顺序（DEMO 第 8 幕，约 3 分钟）
+
+1. 能力问句：4/4 = 100%
+2. 类型约束：`Cause → possible_cause → Cause` 被判违规
+3. 作业限值：浪高 1.8 → `SAFE-climb-WAVE`
+4. 资质有效期：过期者不在名单
+5. 部件树与时间线
+6. 版本：提案人不能自己批准
+7. 说一句：“WT-023 齿轮箱温高，谁有资质处理，浪高 1.8 米能出海吗”，看路由结果
+
+</div>
+</div>
+
+<!--
+讲师备注：3 分钟，为本版新增，演示与讲解合并。建议用 approver1 提案、approver2 批准。若现场环境不可用，播放备用录屏。这七步每一步都对应后面某个 Lab 的加练，演示时点一下就行：“等会儿你们自己写一个精简版”。
 -->
 
 ---
@@ -961,7 +1052,7 @@ layout: section
 </div>
 
 <!--
-讲师备注：7 分钟，其中演示 4 分钟。命令：python -m tcmagent.cli "发热恶寒，无汗而喘，头痛身痛，脉浮紧" --trace。打开执行轨迹逐步看。
+讲师备注：5 分钟，其中演示 2 分钟。命令：python -m tcmagent.cli "发热恶寒，无汗而喘，头痛身痛，脉浮紧" --trace。打开执行轨迹逐步看。
 -->
 
 ---
@@ -970,7 +1061,7 @@ layout: section
 
 <div class="text-xs">
 
-| 维度 | WindOnMAgent | TCMRxAgent |
+| 维度 | OffshoreWindOnMAgent | TCMRxAgent |
 |---|---|---|
 | 自主度类型（讲师解读） | 任务执行型，关键节点人工审批 | 辅助决策型，用户做最终判断 |
 | 编排方式 | 总控 + 7 个专业智能体，状态机与检查点 | 单智能体，规划器按意图路由到白名单工具 |
@@ -990,7 +1081,7 @@ layout: section
 
 <div class="text-xs">
 
-| 维度 | WindOnMAgent | TCMRxAgent |
+| 维度 | OffshoreWindOnMAgent | TCMRxAgent |
 |---|---|---|
 | 记忆 | 工单关闭后知识回写图谱，经审核生效 | 工作记忆、逐轮记录（脱敏）、长期记忆（摘要向量 + 学习画像） |
 | 知识入库 | 大模型抽取 + 五层校验 | 一次摄取脚本同时写入结构化表、向量块、图谱 |
@@ -1016,7 +1107,7 @@ layout: section
 </v-clicks>
 
 <!--
-讲师备注：3 分钟。第 1、2 条在 Lab 2 用，第 3、4 条在 Lab 3 用，第 5 条在 Lab 4 用，第 6 条在 Lab 5 用。
+讲师备注：3 分钟。第 1、2 条在 Lab 2 用，第 3、4 条在 Lab 3 用，第 5 条在 Lab 4 用，第 6 条在 Lab 5 用。本版时间分配：案例一 5 + 本体能力 5（两页）+ 案例二 5 + 对照 2 + 六个决定 3 = 20 分钟。
 -->
 
 ---
@@ -1025,7 +1116,7 @@ layout: section
 
 # Lab 2　本体与知识图谱
 
-30 分钟 · Decompose → Design → Develop
+35 分钟 · Decompose → Design → Develop（含 5 分钟本体加练）
 
 ---
 
@@ -1049,6 +1140,8 @@ ontology/data.ttl                 实例数据，含 1 条故意放的坏数据
 ontology/queries.rq               每条 CQ 对应一条 SPARQL
 docs/oa/OA-Scope-v0.1.md          范围说明：建了什么，故意不建什么
 docs/oa/OA-Validation-v0.1.md     校验与 CQ 命中记录
+agent/ontology_spec.py            加练：关系类型约束声明
+tests/test_cq.py                  加练：CQ 回归清单
 ```
 
 ---
@@ -1061,7 +1154,8 @@ docs/oa/OA-Validation-v0.1.md     校验与 CQ 命中记录
 2. **生成概念层（8 分钟）**：CodeBuddy 按 CQ 生成最小本体，OA 逐个审，删掉不服务任何 CQ 的内容
 3. **约束与实例（8 分钟）**：写 2–3 条 SHACL；抽 15–30 条实例；故意放 1 条违规数据
 4. **验证（7 分钟）**：坏数据被拦下；逐条跑 CQ 的 SPARQL，记录命中
-5. **检查点（3 分钟）**：CQ 通过率和 SHACL 结果上计分板；写范围说明
+5. **本体加练（5 分钟）**：把关系类型写成声明；把 CQ 变成回归清单
+6. **检查点（3 分钟）**：CQ 通过率和 SHACL 结果上计分板；写范围说明
 
 </v-clicks>
 
@@ -1102,7 +1196,7 @@ docs/oa/OA-Validation-v0.1.md     校验与 CQ 命中记录
 </div>
 
 <!--
-讲师备注：4 分钟。4 小时版本在此补充：持久 IRI 与版本 IRI 分开。
+讲师备注：4 分钟。4 小时版本在此补充：持久 IRI 与版本 IRI 分开；并预告 Lab 2 末尾的两个本体加练。
 -->
 
 ---
@@ -1127,7 +1221,7 @@ docs/oa/OA-Validation-v0.1.md     校验与 CQ 命中记录
     rdfs:domain :Action ; rdfs:range :SparePart .
 ```
 
-<div class="text-xs opacity-70 mt-2">据 WindOnMAgent 的实体与关系类型改写为 Turtle，仅作课堂示例。四个类、三个关系，正好回答 Lab 1 的两条赛道 A 示例 CQ。</div>
+<div class="text-xs opacity-70 mt-2">据 OffshoreWindOnMAgent 的实体与关系类型改写为 Turtle，仅作课堂示例。四个类、三个关系，正好回答 Lab 1 的两条赛道 A 示例 CQ。</div>
 
 ---
 
@@ -1228,6 +1322,74 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 ---
 
+# 加练一：把约束写成声明，而不是散在 if 里
+
+```python
+RELATION_SPEC = {   # 关系: (中文名, 起点类型, 终点类型)
+    "possible_cause": ("可能原因", {"Fault"},  {"Cause"}),
+    "remedy":         ("对应措施", {"Cause"},  {"Action"}),
+    "needs_part":     ("所需备件", {"Action"}, {"SparePart"}),
+    "cites":          ("引用依据", {"Action", "Fault", "Cause"}, {"Document"}),
+}
+
+def check_relation(src_type, rel, dst_type):
+    spec = RELATION_SPEC.get(rel)
+    if not spec:
+        return f"未定义的关系类型 {rel}"
+    if src_type not in spec[1]:
+        return f"关系 {rel} 的起点类型不能是 {src_type}(应为 {sorted(spec[1])})"
+    if dst_type not in spec[2]:
+        return f"关系 {rel} 的终点类型不能是 {dst_type}(应为 {sorted(spec[2])})"
+    return None   # 写入图谱前先调用，非空就拒绝写入
+```
+
+<div class="text-sm mt-2">
+
+- `check_relation("Cause", "possible_cause", "Cause")` → 起点类型不能是 `Cause`（应为 `['Fault']`）
+- 一份声明同时服务三件事：写入前拦截、报错说明、（可选）生成 SHACL 形状
+
+</div>
+
+<!--
+讲师备注：2 分钟。对应 OffshoreWindOnMAgent 的 ontology.RELATION_SPEC 与 kg.check_relation（此处为精简示意）。提醒学员：Python 里的检查和 SHACL 形状要保持一致，仓库 README 也明确提示：自动生成的形状跟随 RELATION_SPEC，手写业务形状需要单独维护。
+-->
+
+---
+
+# 加练二：CQ 变成回归清单
+
+```python
+CQS = [("CQ-01", "齿轮箱油温过高有哪些可能原因？", cq01),
+       ("CQ-03", "浪高 1.8 米时哪些措施不能执行？", cq03),
+       ("CQ-04", "谁有资质补充变压器油？",           cq04)]
+
+def run_all():
+    results = []
+    for cid, question, check in CQS:
+        try:
+            ok, detail = check()
+        except Exception as e:          # 检查本身出错，视为答不上
+            ok, detail = False, f"检查异常: {e}"
+        results.append({"id": cid, "ok": bool(ok), "detail": detail})
+    passed = sum(r["ok"] for r in results)
+    return {"total": len(results), "passed": passed,
+            "coverage": passed / len(results) if results else 0.0, "results": results}
+```
+
+<div class="text-sm mt-2">
+
+- 示例运行：3 条中 2 条通过，覆盖率 0.667；失败原因“检查异常: 图谱未同步”
+- 以后每次改本体，先跑一遍：要求 **覆盖率 100%** 才合并
+- CQ 覆盖率看“知识全不全”，Lab 5 的黄金集看“算法准不准”
+
+</div>
+
+<!--
+讲师备注：3 分钟。让每组把 Lab 1 的 CQ 登记进自己的 CQS，并把覆盖率上计分板，作为“CQ 通过率”那一格的数字来源。
+-->
+
+---
+
 # Lab 2 常见坑与检查点
 
 <div class="grid grid-cols-2 gap-8 mt-4">
@@ -1245,7 +1407,7 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 ### 检查点（上计分板）
 
-- **CQ 通过率**：几条 CQ 查到了答案
+- **CQ 通过率**：几条 CQ 查到了答案（可直接用回归覆盖率）
 - **SHACL 通过情况**：正常数据通过，坏数据被拦下
 - 范围说明写完：建了什么，故意不建什么
 
@@ -1271,7 +1433,7 @@ layout: section
 
 # Lab 3　RAG、GraphRAG 与工具
 
-30 分钟 · Develop
+40 分钟 · Develop（含 10 分钟本体加练）
 
 ---
 
@@ -1283,7 +1445,7 @@ layout: section
 |---|---|
 | D8 步骤 | Develop |
 | 覆盖技术 | RAG（混合检索）、知识图谱检索（子图扩展与序列化）、工具调用 |
-| 练的 OA 能力 | 本体增强检索、把图查询封装成语义工具 |
+| 练的 OA 能力 | 本体增强检索、把图查询封装成语义工具、设计模式、本体路由 |
 | 练的 FDE 能力 | 全栈跑通、可降级、可追溯 |
 | 输入 | Lab 2 的图谱与查询、`corpus/` 文档 |
 
@@ -1294,6 +1456,7 @@ agent/rag.py       切块、混合检索、RRF、子图序列化
 agent/kg.py        图谱加载、子图扩展、查询工具
 agent/tools.py     工具注册表（白名单）
 agent/agent.py     规划 → 工具 → 合成 → 校验
+agent/route.py     加练：本体路由（识别概念 → 候选工具）
 另加：一次带引用的问答记录
 ```
 
@@ -1307,7 +1470,8 @@ agent/agent.py     规划 → 工具 → 合成 → 校验
 2. **文档检索（8 分钟）**：切块；向量和关键词各一路，RRF 融合；默认用零依赖的哈希向量
 3. **图谱检索（8 分钟）**：识别实体 → 扩展 1–2 跳子图 → 序列化 → 与文档片段一起组装提示词
 4. **工具与对比（7 分钟）**：CQ 查询封装成工具并进白名单；同一道多跳 CQ 对比两种回答
-5. **检查点（3 分钟）**：问一个真实业务问题，答对并带依据的那一刻记 TTV
+5. **本体加练（10 分钟）**：三个设计模式封装成工具（5）；类型标注与本体路由（5）
+6. **检查点（3 分钟）**：问一个真实业务问题，答对并带依据的那一刻记 TTV
 
 </v-clicks>
 
@@ -1455,6 +1619,64 @@ def parts_for_cause(cause_iri: str):
 
 ---
 
+# 加练一：三个设计模式，三个工具
+
+```sparql
+# 部分—整体：WT-023 下的所有部件（传递闭包）
+SELECT ?part WHERE { :WT-023 :contains+ ?part }
+
+# 角色—参与者：谁有资质补充变压器油，证书今天仍有效
+SELECT ?person ?validTo WHERE {
+  :RefillTrOil :requiresQual ?q .
+  ?c :holder ?person ; :qual ?q ; :validTo ?validTo .
+  FILTER (?validTo >= "2026-12-05"^^xsd:date)
+}
+```
+
+<div class="text-sm mt-2">
+
+- 示例数据上：部件树查到 `CoolerFilter`、`Gearbox`、`OilCooler`；资质查询只返回证书未过期的人
+- **事件—时间**：`?ev :occurredAt ?t ORDER BY DESC(?t)`，按时间倒序看某台设备上的故障事件
+- 每个查询封装成一个白名单工具，返回值带来源，供 `answer()` 引用
+
+</div>
+
+<!--
+讲师备注：5 分钟。对应 OffshoreWindOnMAgent 的 kg.descendants / kg.timeline / kg.qualified_people（那边是 Python 递归和表查询，这里用 SPARQL 属性路径表达同一个模式）。证书日期 2026-12-05 是示例数据，不是真实人员。让学员把自己赛道的“部分—整体”“资质/期限”找出一个落地。
+-->
+
+---
+
+# 加练二：工具参数标本体类型，再做本体路由
+
+```python
+CONCEPTS = {"齿轮箱": "Component", "温高": "Fault", "WT-023": "Turbine",
+            "资质": "Qualification", "浪高": "Condition"}
+TOOLS_BY_TYPE = {"Fault": ["causes_for_fault"], "Qualification": ["who_can_perform"],
+                 "Condition": ["safety_check"], "Turbine": ["parts_of"]}
+
+def ontology_route(question):
+    hit = {w: t for w, t in CONCEPTS.items() if w in question}
+    tools = sorted({tool for t in hit.values() for tool in TOOLS_BY_TYPE.get(t, [])})
+    return {"concepts": hit, "candidate_tools": tools}
+
+ontology_route("WT-023 齿轮箱温高，谁有资质处理，浪高 1.8 米能出海吗")
+# 候选工具：causes_for_fault、parts_of、safety_check、who_can_perform
+```
+
+<div class="text-sm mt-2">
+
+- 工具参数用 `x-ontology-type` 标注期望的本体类型，大模型选参数时有据可依
+- **诚实边界**：OffshoreWindOnMAgent 的路由目前只记录和建议，还不强制限制工具调用；让路由真正约束工具选择在它的遗留清单里
+
+</div>
+
+<!--
+讲师备注：5 分钟。这是示意代码，不是仓库原文：用关键词匹配代替它的概念识别。要点是“概念 → 类型 → 候选工具”这条链，而不是匹配算法。提醒学员：路由给的是建议，白名单仍是最后一道关。
+-->
+
+---
+
 # Lab 3 常见坑与检查点
 
 <div class="grid grid-cols-2 gap-8 mt-4">
@@ -1487,7 +1709,7 @@ layout: section
 
 # Lab 4　记忆、护栏与人工审核
 
-25 分钟 · Develop，并为 Drive 打基础
+35 分钟 · Develop，并为 Drive 打基础（含 10 分钟本体加练）
 
 ---
 
@@ -1499,7 +1721,7 @@ layout: section
 |---|---|
 | D8 步骤 | Develop（并为 Drive 的演进闭环打基础） |
 | 覆盖技术 | 记忆功能（三层）、知识回写、护栏、Human-in-the-Loop |
-| 练的 OA 能力 | 语义进化闭环：运行感知 → 提案沉淀 → 审核反哺；铁律三 |
+| 练的 OA 能力 | 语义进化闭环：运行感知 → 提案沉淀 → 审核反哺；铁律三；硬规则可解释；本体版本评审 |
 | 练的 FDE 能力 | 风险边界、权限最小化、敢于拒绝不合理请求 |
 
 </div>
@@ -1520,7 +1742,8 @@ agent/guardrails.py    输入输出护栏、风险分级
 2. **三层记忆（8 分钟）**：工作记忆、逐轮记录、长期记忆
 3. **知识回写（6 分钟）**：候选 → 审核 → 生效，演示驳回一条
 4. **护栏与人工确认（6 分钟）**：输入护栏、输出护栏、高风险暂停
-5. **检查点（2 分钟）**：三句话测试
+5. **本体加练（10 分钟）**：硬规则要说出理由（5）；本体版本评审，评审人不能是提案人（5）
+6. **检查点（2 分钟）**：三句话测试
 
 </v-clicks>
 
@@ -1576,7 +1799,7 @@ flowchart LR
 </div>
 
 <!--
-讲师备注：6 分钟。要求每组现场演示一次驳回。语义进化闭环的四步：向下赋能 → 运行感知 → 提案沉淀 → 审核反哺，这里做的是后两步。
+讲师备注：6 分钟。要求每组现场演示一次驳回。4 小时版请把完整链路走一遍：抽取 → 校验 → 审核 → 生效。语义进化闭环的四步：向下赋能 → 运行感知 → 提案沉淀 → 审核反哺，这里做的是后两步。
 -->
 
 ---
@@ -1611,13 +1834,74 @@ if risk_level(question) >= HIGH:
             "ticket": ticket}
 ```
 
-<div class="text-sm opacity-70 mt-2">参考 WindOnMAgent：风险分级 L0–L4，L3 双人审批。</div>
+<div class="text-sm opacity-70 mt-2">参考 OffshoreWindOnMAgent：风险分级 L0–L4，L3 双人审批。</div>
 
 </div>
 </div>
 
 <!--
 讲师备注：6 分钟。示意代码。护栏只做输入不做输出是常见坑。
+-->
+
+---
+
+# 加练一：硬规则要能说出理由
+
+```python
+SAFETY_LIMITS = {   # 作业类型: 限值
+    "climb": {"max_wave": 1.5, "max_wind": 12.0, "min_visibility_km": 2.0},
+    "hv":    {"max_wave": 2.0, "max_wind": 15.0, "min_visibility_km": 1.0},
+}
+
+def safety_violations(needs, wave=None, wind=None, visibility_km=None):
+    out = []
+    for n in needs:
+        lim = SAFETY_LIMITS.get(n)
+        if lim and wave is not None and wave > lim["max_wave"]:
+            out.append({"rule": f"SAFE-{n}-WAVE",
+                        "reason": f"浪高 {wave}m 超过 {n} 作业限值 {lim['max_wave']}m"})
+        # 风速、能见度同理，省略
+    return out
+```
+
+<div class="text-sm mt-2">
+
+- `safety_violations(["climb", "hv"], wave=1.8)` → 只有 `SAFE-climb-WAVE`，`hv` 限值 2.0 不触发；`wave=1.0` → 空列表（允许）
+- 输出的是**规则编号 + 原因**，不是一句“不行”；大模型只负责转述，不负责判断
+
+</div>
+
+<!--
+讲师备注：5 分钟。对应 OffshoreWindOnMAgent 的 ontology.safety_violations 与 SAFETY_LIMITS（此处省略了风速、能见度分支；限值数值取自该仓库，课堂可改成本赛道自己的限值）。赛道 B 可以换成“急危重症引导就医”的规则编号，赛道 C 自拟一条。
+-->
+
+---
+
+# 加练二：本体版本评审，评审人不能是提案人
+
+```python
+ALLOWED = {"draft": {"in_review"}, "in_review": {"effective", "draft"},
+           "effective": {"deprecated"}}          # 草稿 → 评审 → 生效 → 废弃
+
+def move(row, to, reviewer=None):
+    if to not in ALLOWED.get(row["status"], set()):
+        raise ValueError(f"版本 {row['version']} 不能从 {row['status']} 转为 {to}")
+    if to == "effective" and reviewer == row["author"]:
+        raise PermissionError("评审人不能是提案人")
+    row["status"] = to
+    return row
+```
+
+<div class="text-sm mt-2">
+
+- 示例：`V1.1` 由 approver1 提案；approver1 自己批准被拦下；approver2 批准后为 `effective`；`effective` 不能退回 `draft`
+- 与上一页的知识回写同一原则：**没有人审核的变更不生效**（铁律三）
+- 仓库里另有 `drift()`：比较 `ontology.py` 的哈希与生效快照，发现“改了代码没走评审”
+
+</div>
+
+<!--
+讲师备注：5 分钟。对应 OffshoreWindOnMAgent 的 services/ontology_gov.py（此处是精简状态机）。和 Lab 4 的知识回写区分：回写审核的是“一条知识”，版本评审管的是“本体本身”。写操作在仓库里需要 L3 审批权限。
 -->
 
 ---
@@ -1681,7 +1965,7 @@ layout: section
 1. **微讲（2 分钟）**：评测集是验收的裁判
 2. **跑黄金集（6 分钟）**：10–15 题，一键运行，失败题逐条写原因
 3. **闸门②**：达标率过线才算通过验收
-4. **复盘卡（5 分钟）**：采纳说明、复用清单、演进路线
+4. **复盘卡（5 分钟）**：采纳说明、复用清单、演进路线；含 2 分钟本体治理速览
 5. **闸门③（2 分钟）**：说出一个数
 
 </v-clicks>
@@ -1778,6 +2062,28 @@ layout: section
 
 ---
 
+# 本体治理：对齐、血缘与版本
+
+<div class="text-sm">
+
+| 治理对象 | OffshoreWindOnMAgent 的做法 | 对应复盘卡 |
+|---|---|---|
+| 外部术语对齐 | 表 `ontology_mappings` 保存 SKOS 匹配类型：exactMatch / closeMatch / broadMatch / narrowMatch；`resolve` 默认只认 exactMatch | 复用清单 |
+| 对不齐的诚实记录 | `SCADA.GB_BEARING_TEMP` 标为 closeMatch，注明“轴承温度与油温相关但不等价”；`unmapped()` 列出缺口 | 演进路线 |
+| 血缘 | `export_prov()` 导出 PROV-O（JSON-LD），说明这条知识从哪来 | 采纳说明 |
+| 先验折算 | `prior = (50 × 初始先验 + freq) / (50 + 总频次)`，经验越多越贴近实际 | 演进路线 |
+| 版本 | 草稿 → 评审 → 生效 → 废弃；`drift()` 发现代码与生效快照不一致 | 演进路线 |
+
+</div>
+
+<div class="text-xs opacity-70 mt-3">注意：默认映射由 `seed_default_mappings()` 手动初始化，不会自动执行。</div>
+
+<!--
+讲师备注：2 分钟，包含在复盘卡的 5 分钟里，不另加时间。核心信息：本体上线后，真正的工作是对齐、溯源和版本；把“哪些术语对得上、哪些只是相近”如实写进演进路线，比假装完全对齐更有价值。
+-->
+
+---
+
 # 闸门③：说出一个数
 
 <div class="text-xl mt-10">
@@ -1804,21 +2110,22 @@ layout: section
 
 # 路演与总结
 
-15 分钟
+20 分钟
 
 ---
 
-# 小组路演：每组 2 分钟
+# 小组路演：每组 2 分钟（含本体能力）
 
 <div class="grid grid-cols-2 gap-8 mt-4">
 <div>
 
-### 必须展示四样
+### 必须展示五样
 
 1. 一个真实问题的现场问答，带依据
 2. 一次记忆演示
 3. 一次拦截演示
 4. 计分板四个数
+5. 一项本体能力：一条被拦下的违规，或一条规则的理由
 
 </div>
 <div class="text-sm">
@@ -1827,17 +2134,17 @@ layout: section
 
 | 小节 | 时长 |
 |---|---|
-| 小组路演 | 10 分钟 |
-| 讲师点评 | 3 分钟 |
+| 小组路演 | 14 分钟 |
+| 讲师点评 | 4 分钟 |
 | 收束 | 2 分钟 |
 
-<div class="opacity-70 mt-3">超过 5 组时，每组 90 秒。</div>
+<div class="opacity-70 mt-3">超过 7 组时，每组 100 秒以内。</div>
 
 </div>
 </div>
 
 <!--
-讲师备注：点评时挑一个做得好的本体边界和一个诚实的失败分析。
+讲师备注：点评时挑一个做得好的本体边界和一个诚实的失败分析，再挑一个把规则说清楚理由的小组。
 -->
 
 ---
@@ -1849,10 +2156,10 @@ layout: section
 | 维度 | 分值 | 评分要点 |
 |---|---|---|
 | 交付物完整性 | 20 | 八步产出是否齐全、命名规范 |
-| 本体形式化正确性 | 20 | 类与属性定义无误；SHACL 合法且用坏数据验证过；只承载语义 |
-| CQ 可达性 | 20 | 每条 CQ 有查询并验证通过，验收标准清楚 |
+| 本体形式化正确性 | 20 | 类与属性定义无误；SHACL 合法且用坏数据验证过；关系类型有声明化约束；只承载语义 |
+| CQ 可达性 | 20 | 每条 CQ 有查询并验证通过，验收标准清楚；CQ 可一键回归 |
 | 智能体能力 | 25 | RAG 带依据（8）；图谱参与回答（9）；三层记忆可演示（8） |
-| 工程与治理 | 15 | 护栏与人工确认；评测如实报告；复用清单具体 |
+| 工程与治理 | 15 | 护栏与人工确认；规则带理由；本体变更经评审；评测如实报告；复用清单具体 |
 
 </div>
 
@@ -1870,8 +2177,8 @@ layout: section
 | Diagnose | `OA-Conflict-Matrix` 语义冲突矩阵 | Lab 1 |
 | Define | `OA-CQ-v0.1` CQ 清单与验收标准；智能体设计卡 | Lab 1 |
 | Decompose | `OA-Scope-v0.1` 范围边界说明 | Lab 2 |
-| Design / Develop | `ontology.ttl`、`shapes.ttl`、`data.ttl`、`queries.rq`、`OA-Validation-v0.1` | Lab 2 |
-| Develop | 可运行智能体：检索、图谱、工具、记忆、护栏 | Lab 3、Lab 4 |
+| Design / Develop | `ontology.ttl`、`shapes.ttl`、`data.ttl`、`queries.rq`、`OA-Validation-v0.1`；加练：`ontology_spec.py`、`test_cq.py` | Lab 2 |
+| Develop | 可运行智能体：检索、图谱、工具、记忆、护栏；加练：本体路由、规则理由、版本评审 | Lab 3、Lab 4 |
 | Deploy | 黄金集与评测结果；`OA-Adoption-Guide` 采纳说明 | Lab 5 |
 | Drive | `OA-AssetLib` 复用清单；`OA-Roadmap` 演进路线 | Lab 5 |
 
@@ -1890,7 +2197,7 @@ layout: section
 | Define | 写可验证的 CQ | CQ 清单（闸门①） | MVD 的验收指标 | 域 2 |
 | Decompose | 划边界、拆任务 | 范围说明 | 收窄切口 | 域 2 |
 | Design | 定结构和命名 | 本体蓝图 | 工程质量 | 域 2 |
-| Develop | 本体 + 约束 + 智能体 | 本体、SHACL、图谱、智能体 | 写生产代码 | 域 3、9、10 |
+| Develop | 本体 + 约束 + 智能体 | 本体、SHACL、图谱、智能体 | 写生产代码 | 域 3、4、9、10 |
 | Deploy | 评测与采纳 | 评测结果、采纳说明（闸门②） | 评估达标率、TTV | 域 8 |
 | Drive | 复用与演进 | 复用清单、路线图（闸门③） | 定制递减率、资产复用率 | 域 7、8 |
 
@@ -1954,7 +2261,7 @@ domain-agent-starter/
 
 <div class="text-sm">
 
-| 部分 | 课堂默认（零外部依赖，保证能跑） | 进阶（课后或 4 小时版） |
+| 部分 | 课堂默认（零外部依赖，保证能跑） | 进阶（课后延伸） |
 |---|---|---|
 | 本体与校验 | Python + rdflib + pyshacl | Protégé + HermiT 推理；Apache Jena |
 | 图谱存储 | rdflib 内存图 | PostgreSQL 图表，带状态与版本字段 |
@@ -2009,7 +2316,7 @@ python scripts/check_env.py
 
 - 起步仓库、四个存档分支、环境检查脚本
 - 赛道 A、B 材料包：文档片段、角色卡、黄金集样题
-- 两个案例的演示环境，依赖 PostgreSQL，另备录屏
+- 两个案例的演示环境，依赖 PostgreSQL，另备录屏；OffshoreWindOnMAgent 用最新版（含 `cq.py`、`rdf.py`），旧版没有本体能力页
 - 大模型接口额度；断网或限流时的模板降级方案
 - 计分板、评分表、计时器
 
@@ -2022,7 +2329,7 @@ python scripts/check_env.py
 
 <div class="text-xs">
 
-| 环节 | 3 小时版（180） | 标准版（210） | 4 小时版（240） |
+| 环节 | 3 小时版（180） | 标准版（210） | 4 小时版（本课件，240） |
 |---|---|---|---|
 | 模块 0 开场 | 10 | 10 | 10 |
 | 模块 1 智能体速通 | 15 | 20 | 20 |
@@ -2041,7 +2348,8 @@ python scripts/check_env.py
 <div class="text-xs mt-2">
 
 - **3 小时版**：案例地图留作课后阅读；只现场演示一个案例；知识回写改为讲师演示
-- **4 小时版**：Lab 2 加推理机验证；Lab 3 换 pgvector 和语义嵌入；Lab 4 完整做“抽取 → 校验 → 审核 → 生效”；路演每组 3 分钟
+- **4 小时版（本课件）**：比 210 分钟版多出的 30 分钟全部给 OffshoreWindOnMAgent 的本体能力：模块 3 增加本体能力总览与演示（总时长不变，压缩其他项）；Lab 2 +5（约束声明化、CQ 回归）；Lab 3 +10（设计模式工具、本体路由）；Lab 4 +10（规则理由、版本评审，并完整走“抽取 → 校验 → 审核 → 生效”）；路演 +5
+- 推理机验证、pgvector 与语义嵌入改为课后延伸
 
 </div>
 
@@ -2058,8 +2366,8 @@ python scripts/check_env.py
 | 方向 | 建议动作 |
 |---|---|
 | 补完 D8 | 做 D8-FDE-OA 知识体系第 9.12 节（写采纳指南）和第 10.12 节（规划跨域对齐）两个 Lab |
-| 本体进阶 | Protégé 入门；学习本体设计模式（ODP）；OMBOK 教材域 2、3、7、8 |
-| 智能体进阶 | 通读 WindOnMAgent 的五层校验与审计链；通读 TCMRxAgent 的规划器与护栏；把课堂作品迁到 PostgreSQL + pgvector |
+| 本体进阶 | Protégé 入门与推理机验证；深入本体设计模式（ODP）；用 `rdf validate` 跑 SHACL；OMBOK 教材域 2、3、7、8 |
+| 智能体进阶 | 通读 OffshoreWindOnMAgent 的五层校验与审计链、`docs/本体应用.md`；通读 TCMRxAgent 的规划器与护栏；把课堂作品迁到 PostgreSQL + pgvector |
 | FDE 进阶 | 用四层指标给自己的项目做一次体检；找一个真实用户做半天影子工作 |
 | 认证路径 | COP-Base → COP-OA，上机考核即“给一个新业务场景按 D8 走完” |
 
@@ -2072,4 +2380,3 @@ layout: end
 # 谢谢
 
 带着 D8 八步和五条约定，回去做你的第一个 MVD
-
