@@ -783,6 +783,8 @@ docs/oa/OA-Conflict-Matrix.md     语义冲突矩阵
 docs/oa/OA-CQ-v0.1.md             CQ 清单与验收标准
 docs/oa/Agent-Design-Card.md      智能体设计卡
 ```
+参考 [海上风电场运维智能体OA](https://github.com/bettermorn/OffshoreWindOnMAgent/tree/main/docs/docs-oa) 和 [中医方证学习智能体OA](https://github.com/bettermorn/TCMRxAgent/tree/main/docs/docs-oa)
+
 
 ---
 
