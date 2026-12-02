@@ -145,8 +145,8 @@ layout: two-cols
 
 | 赛道 | 场景 | 建议切口 | 材料 | 特别要求 |
 |---|---|---|---|---|
-| A 风电运维 | 故障诊断与处置问答 | 一个故障族，如“齿轮箱油温过高” | OffshoreWindOnMAgent 的 `ontology.py`、`cq.py` 与种子数据 | 设备操作分风险等级，高风险需人工确认 |
-| B 中医方证教学 | 《伤寒论》学习助手 | 一个方族，如桂枝汤类方 | TCMRxAgent 的方剂整理与 `corpus/` | 教学辅助而非诊疗；不给现代克数；急危重症引导就医 |
+| A [风电运维](https://github.com/bettermorn/OffshoreWindOnMAgent) | 故障诊断与处置问答 | 一个故障族，如“齿轮箱油温过高” | OffshoreWindOnMAgent 的 `ontology.py`、`cq.py` 与种子数据 | 设备操作分风险等级，高风险需人工确认 |
+| B [中医方证教学](https://github.com/bettermorn/TCMRxAgent)| 《伤寒论》学习助手 | 一个方族，如桂枝汤类方 | TCMRxAgent 的方剂整理与 `corpus/` | 教学辅助而非诊疗；不给现代克数；急危重症引导就医 |
 | C 自带行业 | 学员所在行业问答 | 一个高频问题域 | 课前准备 5–10 份非涉密文档 + 5 个真实问题 | 数据须脱敏并获授权；数据主权属于客户 |
 
 </div>
