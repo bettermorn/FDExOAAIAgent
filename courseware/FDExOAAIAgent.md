@@ -2170,7 +2170,7 @@ layout: section
 
 </div>
 
-<div class="text-xs opacity-70 mt-4">据 D8 上机评分维度改编，增加了智能体能力一项。</div>
+
 
 ---
 
