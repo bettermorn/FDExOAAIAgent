@@ -404,7 +404,7 @@ flowchart LR
 | Supervisor / Plan-and-Execute | SuperAgent | 源文档注明是否严格为 Plan-and-Execute 未核实 |
 | Human-in-the-Loop | HumanIntheLoop | 检查点 + 中断恢复 |
 | 工具接入与跨智能体通信 | MCPSevClient、A2A_Agent | MCP、A2A 协议 |
-| 行业综合案例 | **OffshoreWindOnMAgent、TCMRxAgent** | 今天重点拆解 |
+| 行业综合案例 | **[OffshoreWindOnMAgent](https://github.com/bettermorn/OffshoreWindOnMAgent)、[TCMRxAgent](https://github.com/bettermorn/TCMRxAgent)** | 今天重点拆解 |
 
 </div>
 
