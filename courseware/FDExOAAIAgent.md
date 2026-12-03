@@ -942,11 +942,16 @@ layout: section
 ### 值得学的设计
 
 - `ontology.py` 定义实体类型和关系类型，关系带定义域约束
-- 图谱表 `kg_entities` / `kg_relations` 带生效时间、来源、版本、置信度、状态
-- 检索：哈希向量 + BM25 → RRF → 重排，只取 `status=active`
-- 知识抽取五层校验，最后一层是专家审核
-- 风险分级 L0–L4，L3 双人审批
-- 哈希链审计；黄金集门禁 ≥85%
+- 图谱表 `kg_entities` / `kg_relations` 带生效时间、来源、版本、置信度、状态。schema.sql kg_relations；读写 services/kg.py
+- 检索：哈希向量 + BM25 → RRF → 重排，只取 `status=active`。services/embedding.py 负责生成哈希向量、services/documents.py::search 负责融合与过滤.向量余弦与 BM25 各自排序，用 RRF 融合
+- 知识抽取五层校验，最后一层是专家审核。	services/knowledge_eng.py::validate 返回的 layers 字典就是五层.判定并打标（写入 needs_expert） + review
+- 风险分级 L0–L4，L3 双人审批。security.py::classify_task_risk、services/workorders.py::decide
+- 哈希链审计；黄金集门禁 ≥85%，阈值可配置。security.py::audit/verify_audit_chain Hash链、schema.sql 触发器、不可篡改、services/improve.py::run_iteration、config.py 黄金集门禁
+
+<!--
+kg_entities 只有 status 和 created_at，没有 valid_from/valid_to 和 confidence。所以“图谱表带生效时间、置信度”严格说是 kg_relations 带，实体表不带。
+
+-->
 
 </div>
 </div>
