@@ -2316,7 +2316,7 @@ pip install rdflib pyshacl
 python scripts/check_env.py
 ```
 
-- 预读约 30 分钟：`AIAgentSteps.md`；D8 × OA 速查卡
+- 预读约 30 分钟：[AIAgentSteps.md](https://github.com/bettermorn/AIAgent/blob/main/docs/AIAgentSteps.md)；D8 × OA 速查卡
 - 赛道 C：5–10 份已脱敏、获授权的文档和 5 个真实业务问题
 
 </div>
@@ -2326,7 +2326,7 @@ python scripts/check_env.py
 
 - 起步仓库、四个存档分支、环境检查脚本
 - 赛道 A、B 材料包：文档片段、角色卡、黄金集样题
-- 两个案例的演示环境，依赖 PostgreSQL，另备录屏；OffshoreWindOnMAgent 用最新版（含 `cq.py`、`rdf.py`），旧版没有本体能力页
+- 两个案例的演示环境，依赖 PostgreSQL，另备录屏；OffshoreWindOnMAgent 含 `cq.py`、`rdf.py`
 - 大模型接口额度；断网或限流时的模板降级方案
 - 计分板、评分表、计时器
 
