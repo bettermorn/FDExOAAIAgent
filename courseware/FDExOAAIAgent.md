@@ -873,7 +873,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 <div class="text-sm mt-3">
 
 - 两赛道骨架一致：**术语 → 冲突 → CQ → 设计卡**，差别只在业务内容
-- 样例目录：`示例-赛道A-docs-oa/`、`示例-赛道B-docs-oa/`，各带 README 标明“哪些来自真实材料、哪些是示意”
+- 样例目录：`[示例-赛道A-docs-oa/](https://github.com/bettermorn/OffshoreWindOnMAgent/tree/main/docs/oa)`、`[示例-赛道B-docs-oa/](https://github.com/bettermorn/TCMRxAgent/tree/main/docs/oa)`，各带 README 标明“哪些来自真实材料、哪些是示意”
 - 样例是**参照物，不是答案**：先自己写，写完再对照；赛道 C 以此为模板
 
 </div>
