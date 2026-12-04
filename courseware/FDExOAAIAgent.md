@@ -147,8 +147,8 @@ layout: two-cols
 
 | 赛道 | 场景 | 建议切口 | 材料 | 特别要求 |
 |---|---|---|---|---|
-| A 风电运维 | 故障诊断与处置问答 | 一个故障族，如“齿轮箱油温过高” | OffshoreWindOnMAgent 的 `ontology.py`、`cq.py` 与种子数据 | 设备操作分风险等级，高风险需人工确认 |
-| B 中医方证教学 | 《伤寒论》学习助手 | 一个方族，如桂枝汤类方 | TCMRxAgent 的方剂整理与 `corpus/` | 教学辅助而非诊疗；不给现代克数；急危重症引导就医 |
+| A [风电运维](https://github.com/bettermorn/OffshoreWindOnMAgent) | 故障诊断与处置问答 | 一个故障族，如“齿轮箱油温过高” | OffshoreWindOnMAgent 的 `ontology.py`、`cq.py` 与种子数据 | 设备操作分风险等级，高风险需人工确认 |
+| B [中医方证教学](https://github.com/bettermorn/TCMRxAgent)| 《伤寒论》学习助手 | 一个方族，如桂枝汤类方 | TCMRxAgent 的方剂整理与 `corpus/` | 教学辅助而非诊疗；不给现代克数；急危重症引导就医 |
 | C 自带行业 | 学员所在行业问答 | 一个高频问题域 | 课前准备 5–10 份非涉密文档 + 5 个真实问题 | 数据须脱敏并获授权；数据主权属于客户 |
 
 </div>
@@ -406,7 +406,7 @@ flowchart LR
 | Supervisor / Plan-and-Execute | SuperAgent | 源文档注明是否严格为 Plan-and-Execute 未核实 |
 | Human-in-the-Loop | HumanIntheLoop | 检查点 + 中断恢复 |
 | 工具接入与跨智能体通信 | MCPSevClient、A2A_Agent | MCP、A2A 协议 |
-| 行业综合案例 | **OffshoreWindOnMAgent、TCMRxAgent** | 今天重点拆解 |
+| 行业综合案例 | **[OffshoreWindOnMAgent](https://github.com/bettermorn/OffshoreWindOnMAgent)、[TCMRxAgent](https://github.com/bettermorn/TCMRxAgent)** | 今天重点拆解 |
 
 </div>
 
@@ -786,6 +786,8 @@ docs/oa/OA-CQ-v0.1.md             CQ 清单与验收标准
 docs/oa/Agent-Design-Card.md      智能体设计卡
 ```
 
+参考 [海上风电场运维智能体OA](https://github.com/bettermorn/OffshoreWindOnMAgent/tree/main/docs/docs-oa) 和 [中医方证学习智能体OA](https://github.com/bettermorn/TCMRxAgent/tree/main/docs/docs-oa)
+
 ---
 
 # Lab 1 步骤
@@ -942,11 +944,11 @@ layout: section
 ### 值得学的设计
 
 - `ontology.py` 定义实体类型和关系类型，关系带定义域约束
-- 图谱表 `kg_entities` / `kg_relations` 带生效时间、来源、版本、置信度、状态
-- 检索：哈希向量 + BM25 → RRF → 重排，只取 `status=active`
-- 知识抽取五层校验，最后一层是专家审核
-- 风险分级 L0–L4，L3 双人审批
-- 哈希链审计；黄金集门禁 ≥85%
+- 图谱表 `kg_entities` / `kg_relations` 带生效时间、来源、版本、置信度、状态。schema.sql kg_relations；读写 services/kg.py
+- 检索：哈希向量 + BM25 → RRF → 重排，只取 `status=active`。services/embedding.py 负责生成哈希向量、services/documents.py::search 负责融合与过滤.向量余弦与 BM25 各自排序，用 RRF 融合
+- 知识抽取五层校验，最后一层是专家审核。	services/knowledge_eng.py::validate 返回的 layers 字典就是五层.判定并打标（写入 needs_expert） + review
+- 风险分级 L0–L4，L3 双人审批。security.py::classify_task_risk、services/workorders.py::decide
+- 哈希链审计；黄金集门禁 ≥85%，阈值可配置。security.py::audit/verify_audit_chain Hash链、schema.sql 触发器、不可篡改、services/improve.py::run_iteration、config.py 黄金集门禁
 
 </div>
 </div>
