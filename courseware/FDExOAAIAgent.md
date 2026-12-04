@@ -1049,6 +1049,8 @@ layout: section
 
 ### 演示顺序（DEMO 第 8 幕，约 3 分钟）
 
+视频 [【无声演示】海上风电场运维智能体的本体能力演示](https://www.bilibili.com/video/BV1TF1CzwELJ)
+
 1. 能力问句：4/4 = 100%
 2. 类型约束：`Cause → possible_cause → Cause` 被判违规
 3. 作业限值：浪高 1.8 → `SAFE-climb-WAVE`
