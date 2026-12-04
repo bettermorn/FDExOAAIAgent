@@ -1,6 +1,6 @@
 # 五个 Lab 工作说明
 
-> 依据 `scripts/FDEslides.md`（240 分钟版）整理。
+
 
 ---
 
