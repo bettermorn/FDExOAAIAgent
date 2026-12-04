@@ -402,8 +402,8 @@ flowchart LR
 |---|---|---|
 | RAG Agent | RAG_CustomerService_KQA、HealthAssistant、LegalAssistant | 分别用 Pinecone、FAISS 做向量检索 |
 | Router | GameNPC | LangGraph 状态图 + 条件边 |
-| Reflection | EssayWriter | 源文档注明结构未逐行核实 |
-| Supervisor / Plan-and-Execute | SuperAgent | 源文档注明是否严格为 Plan-and-Execute 未核实 |
+| Reflection | EssayWriter | 基于 LangGraph 的多 Agent 作文写作系统，串联「大纲规划 → 资料检索 → 草稿撰写 → 教师批改 → 修订迭代」完整流程。 |
+| Supervisor / Plan-and-Execute | SuperAgent | Manus 风格超级智能体，具备意图检测、LangGraph DAG 编排（规划/研究/写作/反思）、轻量 RAG 与安全策略检查。 |
 | Human-in-the-Loop | HumanIntheLoop | 检查点 + 中断恢复 |
 | 工具接入与跨智能体通信 | MCPSevClient、A2A_Agent | MCP、A2A 协议 |
 | 行业综合案例 | **[OffshoreWindOnMAgent](https://github.com/bettermorn/OffshoreWindOnMAgent)、[TCMRxAgent](https://github.com/bettermorn/TCMRxAgent)** | 今天重点拆解 |
