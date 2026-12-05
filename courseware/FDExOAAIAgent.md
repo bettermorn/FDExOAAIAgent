@@ -215,6 +215,8 @@ layout: section
 
 ### MVD 六要素
 
+Minimum Viable Deployment 最小可行部署，MVD
+
 <v-clicks>
 
 - 真实数据，不做“好看的 Demo”
