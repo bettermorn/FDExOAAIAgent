@@ -1249,6 +1249,131 @@ tests/test_cq.py                  加练：CQ 回归清单
 -->
 
 ---
+# 为什么需要 SHACL：两种世界假设
+
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+### OWL：开放世界
+
+- 没写的只是"不知道"，不是"错"
+- 写 `minCardinality 1` **不会报错**，只会推不出结论
+- 冲突的结果是"本体不一致"，不是"第 3 条数据有问题"
+
+</div>
+<div>
+
+### SHACL：封闭世界
+
+- 按形状检查，不满足就出**违规记录**
+- 报告指名道姓：哪个节点、哪个属性、哪条形状
+- 这才是工程上要的结果
+
+</div>
+</div>
+
+<div class="text-sm mt-6">
+
+分工：**OWL 管结构**（类、属性、domain/range），**SHACL 管约束**（必填、基数、取值范围）。SHACL 相当于 RDF 世界的 JSON Schema。
+
+</div>
+
+<!--
+讲师备注：2 分钟。一句话记住：OWL 用来推理，SHACL 用来验收。反例：想表达"每个故障必须有原因"，用 OWL 基数限制写，校验时永远不报错。
+-->
+
+---
+
+# SHACL 怎么写、怎么跑
+
+<div class="grid grid-cols-2 gap-6">
+<div>
+
+`shapes.ttl`
+
+```turtle
+:FaultShape a sh:NodeShape ;
+  sh:targetClass :Fault ;
+  sh:property [
+    sh:path :possibleCause ;
+    sh:minCount 1
+  ] .
+```
+
+<div class="text-xs opacity-70 mt-1">"所有 :Fault 节点，possibleCause 至少出现 1 次"</div>
+
+</div>
+<div>
+
+`data.ttl` 里故意放的坏数据
+
+```turtle
+:PitchBearingNoise a :Fault .
+```
+
+```python
+g = Graph().parse("ontology/data.ttl")
+ok, _, report = validate(
+    g, shacl_graph=Graph().parse("ontology/shapes.ttl"),
+    inference="rdfs")
+```
+
+</div>
+</div>
+
+<div class="text-sm mt-4">
+
+- 结果：`conforms = false`，报告指向 `:PitchBearingNoise`（是 `:Fault`，却没有 `possibleCause`）
+- `inference="rdfs"` **不能省**：本体一用子类或等价类，不开推理就只按显式 `rdf:type` 判断，该查的节点会漏
+
+</div>
+
+<!--
+讲师备注：3 分钟。现场跑一遍，让学员在报告里看到 focusNode 与 resultPath。"故意放坏数据"是验证约束真的生效的唯一手段。
+-->
+
+---
+
+# SHACL 的三个坑
+
+<div class="grid grid-cols-3 gap-4 text-sm mt-4">
+<div class="rounded border border-gray-400/40 p-3">
+
+### 形状没人违反
+
+写了约束，但没有任何数据违反它
+
+<div class="mt-2 opacity-80">对策：**故意放 1 条坏数据**，必须看到它被拦下</div>
+
+</div>
+<div class="rounded border border-gray-400/40 p-3">
+
+### 忘了 targetClass
+
+形状挂在空气上，一条也不查，`conforms` 照样返回 `true`
+
+<div class="mt-2 opacity-80">静默失效，最难发现</div>
+
+</div>
+<div class="rounded border border-gray-400/40 p-3">
+
+### 形状与代码漂移
+
+`RELATION_SPEC` 写一遍，`shapes.ttl` 再写一遍，两套迟早不一致
+
+<div class="mt-2 opacity-80">自动生成的形状跟随声明，手写业务形状单独维护</div>
+
+</div>
+</div>
+
+<div class="text-sm mt-6">计分板上「SHACL 通过情况」＝ 正常数据全部通过 **＋** 坏数据被拦下，缺一不可。</div>
+
+<!--
+讲师备注：2 分钟。第一个坑是课程强制要求，后两个是项目里最常见的返工原因。补一句：SHACL 默认只校验数据图（ABox），要校验本体自身得另写一组以 owl:Class 为 targetClass 的形状。
+-->
+
+
+---
 
 # 本体片段：概念层（赛道 A 示例）
 
