@@ -545,6 +545,7 @@ class: text-xs
 <div>
 对应 TCMRxAgent 的 `mem_session`、`mem_turns`、`mem_long`
 </div>
+
 ---
 
 # 开发八步与设计六项
@@ -865,13 +866,15 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 <v-clicks>
 
 1. **微讲（3 分钟）**：什么是 CQ，什么是好 CQ
-2. **访谈（5 分钟）**：只问三件事，记下原话里的术语，产出 docs/oa/interview-notes.md
+2. **访谈（5 分钟）**：只问三件事，记下原话里的术语，输出docs/oa/interview-notes.md。一次压缩版的影子工作。
    - 你每天被问得最多的问题是什么
    - 答错的后果是什么
    - 现在靠什么查
 3. **术语与冲突（5 分钟）**：CodeBuddy 抽术语初表，人工标出至少 2 处冲突
-4. **CQ 与设计卡（5 分钟）**：写 5–8 条 CQ，每条带验收标准；填设计六项
+4. **CQ 与设计卡（5 分钟）**：写 5–8 条 CQ，每条带验收标准，输出docs/oa/OA-CQ-v0.1.md；填设计六项 docs/oa/Agent-Design-Card.md
 5. **闸门①（2 分钟）**：业务方逐条确认 CQ，签字后才能进 Lab 2
+
+注意： 访谈环节FDE 和 OA 不要替业务方回答问题。
 
 </v-clicks>
 
@@ -1098,6 +1101,8 @@ layout: section
 # 案例二：TCMRxAgent（中医方证教学）
 
 定位：《伤寒论》方证学习助手，是教学辅助，不是诊疗
+
+视频 [【无声演示】中医处方学习智能体的本体能力](https://www.bilibili.com/video/BV1XxkCzYEuC/)
 
 <div class="grid grid-cols-4 gap-2 text-center text-xs mt-3">
   <div class="rounded border border-gray-400/40 py-2">① 加载记忆</div>
