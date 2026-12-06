@@ -865,7 +865,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 <v-clicks>
 
 1. **微讲（3 分钟）**：什么是 CQ，什么是好 CQ
-2. **访谈（5 分钟）**：只问三件事，记下原话里的术语
+2. **访谈（5 分钟）**：只问三件事，记下原话里的术语，产出 docs/oa/interview-notes.md
    - 你每天被问得最多的问题是什么
    - 答错的后果是什么
    - 现在靠什么查
@@ -905,7 +905,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 
 ---
 
-# 给 CodeBuddy 的提示词：抽术语
+# Lab 1 给 CodeBuddy 的提示词：抽术语
 
 ```text
 请阅读 corpus/ 下的文档和 docs/oa/interview-notes.md。
