@@ -1510,7 +1510,7 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 ---
 
-# 给 CodeBuddy 的提示词：生成本体
+# Lab 2 给 CodeBuddy 的提示词：生成本体
 
 ```text
 你是本项目的本体架构师助手。请阅读 docs/oa/OA-CQ-v0.1.md 和 OA-Glossary-Draft.md。
