@@ -1,6 +1,18 @@
 # FDExOAAIAgent
 FDE，OA本体架构师以及AI Agent
 
+
+# 文件检索
+1. [FDE×本体架构师实战培训大纲.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/FDE%C3%97%E6%9C%AC%E4%BD%93%E6%9E%B6%E6%9E%84%E5%B8%88%E5%AE%9E%E6%88%98%E5%9F%B9%E8%AE%AD%E5%A4%A7%E7%BA%B2.md)
+2.  [实践营课件](https://bettermorn.github.io/FDExOAAIAgent/courseware)
+3. [实践说明全版](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/%E4%BA%94%E4%B8%AALab%E5%B7%A5%E4%BD%9C%E8%AF%B4%E6%98%8E.md)    [实践说明简版](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/%E4%BA%94%E4%B8%AALab%E5%B7%A5%E4%BD%9C%E8%AF%B4%E6%98%8E%E7%AE%80%E7%89%88.md) 
+4. 参考代码仓库  中医fanghttps://github.com/bettermorn/TCMRxAgent  https://github.com/bettermorn/OffshoreWindOnMAgent 
+5. 参考代码演示视频  [【无声演示】海上风电场运维智能体的本体能力演示](https://www.bilibili.com/video/BV1TF1CzwELJ)  [【无声演示】中医处方学习智能体的本体能力](https://www.bilibili.com/video/BV1XxkCzYEuC/)
+6. 本体参考 [海上风电场运维智能体OA](https://github.com/bettermorn/OffshoreWindOnMAgent/tree/main/docs/oa) 和 [中医方证学习智能体OA](https://github.com/bettermorn/TCMRxAgent/tree/main/docs/oa)
+7. 作品检查及答辩
+
+
+
 # 项目仓库架构
 
 ```text
