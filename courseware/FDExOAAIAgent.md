@@ -906,6 +906,288 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 讲师备注：微讲 3 分钟就用这一页。反例：“系统要能导出报表”是功能需求，不是 CQ。
 -->
 
+
+---
+
+# CQ 一、CQ 是什么：一句话，加一个出处
+
+<div class="grid grid-cols-2 gap-7 mt-1">
+<div>
+
+<div class="rounded bg-blue-500/10 border border-blue-500/30 p-3 text-sm">
+
+**CQ（Competency Question，胜任力 / 能力问题）**
+
+＝ 本体建好之后，**必须能回答的业务问题**。
+
+</div>
+
+<div class="text-xs mt-3 opacity-85 leading-relaxed">
+
+**"Competency" 是胜任力**——问的不是"你懂多少"，而是"给你这套模型，这些题答不答得上来"。
+所以 CQ 天生是一张**考卷**，不是一份需求清单。
+
+</div>
+
+<div class="text-xs mt-3 opacity-70 leading-relaxed">
+
+**出处**：概念来自 20 世纪 90 年代中期的本体工程方法论。Grüninger 与 Fox 在 TOVE 项目中提出用 competency questions 界定本体范围、评价本体是否"够用"；Uschold 与 Grüninger 的骨架法把它列为建本体前的第一步。此后 METHONTOLOGY、NeOn、SAMOD 都沿用"先写问题、再建模型"。
+
+</div>
+
+<div class="mt-3 text-xs opacity-75 border-l-2 border-emerald-500 pl-3">
+
+**判别口诀**：把本体拿掉，这句话还成立吗？<br/>
+成立 → 它是需求；不成立 → 它是 CQ。
+
+</div>
+
+</div>
+<div>
+
+<div class="text-sm font-bold mb-1">三句话分清它不是什么</div>
+
+<div class="text-xs">
+
+| 你可能会写 | 它其实是 | 为什么不算 CQ |
+|---|---|---|
+| 提升客户洞察能力 | 业务目标 | 无法判对错，谁都能说自己做到了 |
+| 系统要能导出报表 | 功能需求 | 与知识结构无关，不需要本体 |
+| 支持模糊查询 | 技术需求 | 说的是"怎么查"，不是"要答什么" |
+| 某自然人关联哪些法律实体？ | ✅ **CQ** | 答案形态明确：一串实体名单 |
+
+</div>
+
+<div class="mt-3 p-3 rounded bg-amber-500/10 text-xs">
+
+<b>为什么必须业务方自己写</b><br/>
+建模的人能写出"结构正确"的问题，但写不出"答对了对业务有用"的问题。CQ 是唯一一份由业务方签字、同时约束建模的文档——让别人代笔，等于让别人替你定验收标准。
+
+</div>
+
+</div>
+</div>
+
+<!--
+开场 30 秒。今天不讲本体怎么建，只讲建之前你要写下的那几句话。
+最常见的错：把"提升洞察"当 CQ 交上来。用口诀现场测——"导出报表"拿掉本体照样成立，所以不是 CQ。
+理论出处一句带过，不用背人名，但要知道这是三十年成熟方法，不是我们自创的表格。
+-->
+
+---
+layout: default
+---
+
+# CQ 二、什么叫"写好了"：三条硬判据
+
+<div class="text-xs opacity-80 mb-2">一条 CQ 合不合格，不看文采，看能不能过这三关。三关全过才算数。</div>
+
+<div class="grid grid-cols-3 gap-4 text-xs">
+
+<div class="rounded border border-gray-400/40 p-3">
+<div class="font-bold text-blue-600 mb-1 text-sm">① 原子化</div>
+<div class="opacity-85">一个问题只问一件事。</div>
+<div class="mt-2 opacity-70">
+❌ 某客户关联哪些实体、控股链如何、风险等级多少？<br/>
+三件事混在一句，答一半算不算过？没法判。
+</div>
+</div>
+
+<div class="rounded border border-gray-400/40 p-3">
+<div class="font-bold text-emerald-600 mb-1 text-sm">② 可机答</div>
+<div class="opacity-85">写得出"答案长什么样"。</div>
+<div class="mt-2 opacity-70">
+❌ "客户画像是否准确？"<br/>
+✅ "返回实体列表 / 关系链 / 布尔 + 证据 / 分类判定"——选一个。
+</div>
+</div>
+
+<div class="rounded border border-gray-400/40 p-3">
+<div class="font-bold text-amber-600 mb-1 text-sm">③ 可追溯</div>
+<div class="opacity-85">说得出它为哪条业务诉求服务。</div>
+<div class="mt-2 opacity-70">
+每条后面标一行：来自哪次调研、哪个根因、哪份制度文件。标不出来的，多半是"觉得应该有"。
+</div>
+</div>
+
+</div>
+
+<div class="mt-4 text-sm font-bold">答案形态只有这五种，动笔前先选一种</div>
+
+<div class="grid grid-cols-5 gap-2 mt-2 text-xs text-center">
+<div class="rounded bg-gray-500/10 py-2"><b>列表</b><br/><span class="opacity-70">有哪些</span></div>
+<div class="rounded bg-gray-500/10 py-2"><b>链路</b><br/><span class="opacity-70">怎么连起来</span></div>
+<div class="rounded bg-gray-500/10 py-2"><b>布尔 + 证据</b><br/><span class="opacity-70">是否一致</span></div>
+<div class="rounded bg-gray-500/10 py-2"><b>分类判定</b><br/><span class="opacity-70">属于哪一类</span></div>
+<div class="rounded bg-gray-500/10 py-2"><b>数值 / 区间</b><br/><span class="opacity-70">多少、是否越界</span></div>
+</div>
+
+<div class="mt-4 grid grid-cols-2 gap-4 text-xs">
+<div class="border-l-2 border-red-500 pl-3">
+<b>反直觉提醒</b>：不是所有 CQ 都该用"查询"回答。"浪高 1.8 米时哪些措施不能执行"——本质是<b>规则判定</b>，要明确标注 <span class="rounded bg-gray-500/15 px-1">走规则，不走查询</span>。硬写成查询，会在建模阶段白耗两天。
+</div>
+<div class="border-l-2 border-blue-500 pl-3">
+<b>数量刻度：5–8 条。</b>少于 5 条，切口太大或没挖透；多于 8 条，基本可断定范围没收窄，一个迭代做不完。<br/>
+<span class="opacity-70">数量不是形式要求，它是在替你控制项目边界。</span>
+</div>
+</div>
+
+<!--
+三关里最容易漏的是③可追溯。业务方常觉得"这问题当然有用"，但写不出它来自哪次访谈，验收时就会被问住。
+答案形态五种：让学员动笔前先选一种，能大幅减少"答不到点子上"。
+最后两条并排讲：规则类问题的识别，和 5–8 条这个数量其实是项目边界工具。
+-->
+
+---
+layout: default
+---
+
+# CQ 三、完整案例：从一句抱怨到 4 条 CQ
+
+<div class="text-xs opacity-75 mb-2">
+场景：银行客户主数据。业务方原话——<b>"我要看清一个集团客户的全貌，现在得开四个系统手工拼。"</b>
+</div>
+
+<div class="grid grid-cols-2 gap-5">
+
+<div>
+
+<div class="text-sm font-bold mb-1">反推三步（可套用到任何行业）</div>
+
+<div class="text-xs leading-relaxed">
+
+<div class="mb-2"><b class="text-blue-600">第 1 步 · 找断点</b><br/>调研发现：集团客户的<b>控股关系</b>在系统里没有承载；"账户"一词在两边指两样东西。</div>
+
+<div class="mb-2"><b class="text-blue-600">第 2 步 · 问清要搞懂什么</b><br/>不是"要一个客户 360 视图"（那是产品），而是"要知道这个人和这些公司到底是什么关系"。</div>
+
+<div class="mb-2"><b class="text-blue-600">第 3 步 · 转成可答问题 + 定答案形态</b><br/>每条前面加"谁 / 什么"，后面接"列出 / 是否 / 属于"，形态就定死了。</div>
+
+</div>
+
+<div class="mt-3 p-3 rounded bg-emerald-500/10 text-xs">
+
+<b>CQ 反过来约束建模</b><br/>
+CQ-01 / 02 逼出了 <code>hasAffiliation</code>（任职、持股）与 <code>hasControl</code>（控制）两个关系；<br/>
+CQ-04 逼出了把 <code>Account</code> 拆成 <code>FinancialAccount</code> 与 <code>CustomerProfile</code> 两个类。<br/>
+<span class="opacity-70">没有 CQ-04，这个拆分永远不会发生——这就是 CQ 的价值。</span>
+
+</div>
+
+</div>
+
+<div>
+
+<div class="text-xs">
+
+| 编号 | 问题 | 答案形态 | 来自 |
+|---|---|---|---|
+| CQ-01 | 某自然人关联哪些法律实体？ | 实体列表 | 关联缺失 |
+| CQ-02 | 这些实体之间的控股关系链是什么？ | 关系链 | 控股缺失 |
+| CQ-03 | 某实体的注册地与实控人是否一致？ | 布尔 + 证据 | 集团客户管理办法 |
+| CQ-04 | 一笔"账户"记录，是资金账户还是用户档案？ | 分类判定 | 账户一词多义 |
+
+</div>
+
+<div class="mt-3 text-xs opacity-85">
+
+<b>验收怎么写（以 CQ-02 为例）</b><br/>
+用 SPARQL 查 <code>?a :hasControl ?b</code>，能返回完整链路，且推理机能从已有实例推出这条链 → 通过。<br/>
+<span class="opacity-70">判据里必须出现"跑什么、看到什么算过"，不能只写"结果正确"。</span>
+
+</div>
+
+<div class="mt-2 p-3 rounded bg-amber-500/10 text-xs">
+
+<b>注意 CQ-04 的特殊性</b><br/>
+它不是"查得到"，而是"分得清"——靠两个类各自的必填属性（余额 vs 联系方式）判定归属。这类 CQ 的验收方式要单独写。
+
+</div>
+
+</div>
+</div>
+
+<!--
+这一页是全场重点。讲的时候按"抱怨 → 断点 → 问题 → 模型"倒着走一遍。
+务必强调最后那块：CQ 不是交差用的，它真的改变了模型结构（Account 拆分）。
+业务方听到这里通常会突然明白为什么这活儿必须他们自己写。
+-->
+
+---
+layout: default
+---
+
+# CQ 四、模板与自检：照着填，别自由发挥
+
+<div class="grid grid-cols-2 gap-6 mt-1">
+
+<div>
+
+<div class="text-sm font-bold mb-1">CQ 模板（五个字段，缺一不可）</div>
+
+<div class="text-xs">
+
+| 字段 | 填什么 | 例 |
+|---|---|---|
+| 编号 | CQ-01 起，不复用 | CQ-02 |
+| 问题 | 一句话，只问一件事 | 这些实体间的控股链是什么？ |
+| 期望答案形态 | 五种里选一种 | 关系链 |
+| 验收方式 | 跑什么、看到什么算过 | 查 <code>hasControl</code> 返回完整链 |
+| 来源 | 哪次调研 / 哪个根因 | 控股关系缺失 |
+
+</div>
+
+<div class="mt-3 p-3 rounded bg-blue-500/10 text-xs">
+
+<b>最后一道关：业务方逐条签字。</b><br/>
+每条只回答一个问题——"这条答对了，对我有用吗？"没用的删掉，有歧义的改写。签完字才能进建模。
+<span class="opacity-70">没签字的 CQ 不算数，签字是组内互签的也不算。</span>
+
+</div>
+
+</div>
+
+<div>
+
+<div class="text-sm font-bold mb-1">交之前，用五问自查</div>
+
+<div class="text-xs leading-relaxed">
+
+<div class="mb-1">1. 把本体拿掉，这句还成立吗？<span class="opacity-60">（成立 → 是需求，删）</span></div>
+<div class="mb-1">2. 答案长什么样，我能画出来吗？<span class="opacity-60">（画不出 → 不可机答）</span></div>
+<div class="mb-1">3. 一句里是不是塞了三件事？<span class="opacity-60">（是 → 拆开）</span></div>
+<div class="mb-1">4. 能写成一条查询的骨架吗？<span class="opacity-60">（写不出 → 还不够原子）</span></div>
+<div class="mb-1">5. 答错了，业务后果是什么？<span class="opacity-60">（说不出 → 优先级给不高）</span></div>
+
+</div>
+
+<div class="text-sm font-bold mt-3 mb-1">四个最高频的坑</div>
+
+<div class="text-xs">
+
+<div class="mb-1"><b class="text-red-600">坑 1</b> 写成业务目标（"提升洞察"）→ 永远验收不了</div>
+<div class="mb-1"><b class="text-red-600">坑 2</b> 与模型脱节 → 类建完了才发现这条答不上</div>
+<div class="mb-1"><b class="text-red-600">坑 3</b> 一次写 20 条 → 没有优先级，验收无从下手</div>
+<div class="mb-1"><b class="text-red-600">坑 4</b> 切口太大 → 一个迭代做不完，最后全砍</div>
+
+</div>
+
+<div class="mt-3 p-2 rounded bg-gray-500/10 text-xs">
+
+<b>一句话收尾</b>：CQ 是你和建模团队之间唯一一份<b>能签字、能验收</b>的约定。写它花两小时，省掉后面两周返工。
+
+</div>
+
+</div>
+</div>
+
+<!--
+收尾 2 分钟。
+五问自查可以让学员当场拿自己写的 CQ 过一遍，通常第 1 问就能筛掉三分之一。
+四个坑按出现频率排：坑 1 和坑 4 最常见。
+最后强调：这份东西是要签字进合同的，不是草稿。
+-->
+
+
 ---
 
 # Lab 1 给 CodeBuddy 的提示词：抽术语
