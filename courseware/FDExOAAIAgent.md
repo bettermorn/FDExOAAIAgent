@@ -141,11 +141,11 @@ layout: two-cols
 
 ---
 
-# 三条赛道：每组选一条，只做一个窄切口
+# 三条案例：每组选一条，只做一个窄切口
 
 <div class="text-xs">
 
-| 赛道 | 场景 | 建议切口 | 材料 | 特别要求 |
+| 案例 | 场景 | 建议切口 | 材料 | 特别要求 |
 |---|---|---|---|---|
 | A [风电运维](https://github.com/bettermorn/OffshoreWindOnMAgent) | 故障诊断与处置问答 | 一个故障族，如“齿轮箱油温过高” | OffshoreWindOnMAgent 的 `ontology.py`、`cq.py` 与种子数据 | 设备操作分风险等级，高风险需人工确认 |
 | B [中医方证教学](https://github.com/bettermorn/TCMRxAgent)| 《伤寒论》学习助手 | 一个方族，如桂枝汤类方 | TCMRxAgent 的方剂整理与 `corpus/` | 教学辅助而非诊疗；不给现代克数；急危重症引导就医 |
@@ -204,7 +204,7 @@ layout: section
 
 # 模块 0　开场
 
-10 分钟 · 目标、规则、分组选赛道
+10 分钟 · 目标、规则、分组选案例
 
 ---
 
@@ -233,7 +233,7 @@ Minimum Viable Deployment 最小可行部署，MVD
 
 ### 现在就做
 
-1. 3–4 人成组，选一条赛道
+1. 3–4 人成组，选一条案例
 2. 分配四个角色：业务方、FDE、OA、评测官
 3. 用 CodeBuddy 打开起步仓库
 4. 运行环境检查
@@ -337,7 +337,7 @@ flowchart LR
 </div>
 
 <!--
-讲师备注：3 分钟。让学员对照自己的赛道，口头说出这五个要素分别是什么。
+讲师备注：3 分钟。让学员对照自己的案例，口头说出这五个要素分别是什么。
 -->
 
 ---
@@ -359,7 +359,7 @@ flowchart LR
 <div class="mt-4 text-sm">注意：多智能体协作是<b>组织方式</b>，不是自主等级。</div>
 
 <!--
-讲师备注：2 分钟。今天三条赛道的作品建议定位在辅助决策型或任务执行型，不做全自主。
+讲师备注：2 分钟。今天三条案例的作品建议定位在辅助决策型或任务执行型，不做全自主。
 -->
 
 ---
@@ -845,7 +845,7 @@ layout: section
 | D8 步骤 | Discover → Diagnose → Define |
 | 练的 FDE 能力 | 影子工作法、业务翻译、MVD 切口选择 |
 | 练的 OA 能力 | 术语采集、同义与一词多义判定、CQ 驱动建模 |
-| 输入 | 赛道材料包（3–5 份文档片段）、业务方角色卡 |
+| 输入 | 案例材料包（3–5 份文档片段）、业务方角色卡 |
 | 交付物 | `docs/oa/` 下四个文件，见下 |
 
 </div>
@@ -893,7 +893,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 - 能被查询验证，有明确的答案形态
 - 同义词用映射解决，一词多义要拆成两个概念
 
-| 赛道 | CQ 示例 | 答案形态 |
+| 案例 | CQ 示例 | 答案形态 |
 |---|---|---|
 | A | 齿轮箱油温过高有哪些可能原因？每个原因应检查什么？ | 原因列表 + 检查项 |
 | A | 处理“冷却器堵塞”需要哪些备件？依据哪份文档哪一节？ | 备件编号 + 文档条款 |
@@ -1221,7 +1221,7 @@ layout: default
 
 <div class="text-xs">
 
-| 文件 | 赛道 A　齿轮箱油温过高 | 赛道 B　桂枝汤类方 |
+| 文件 | 案例 A　齿轮箱油温过高 | 案例 B　桂枝汤类方 |
 |---|---|---|
 | `OA-Glossary-Draft.md` | 9 条术语；“滤网”一词多义（冷却器滤网 vs 油路滤芯） | 14 条术语；“桂枝”是药、方、证三种东西 |
 | `OA-Conflict-Matrix.md` | 4 处：多义、同义异名、范围歧义（油温）、待定 | 7 处：含**原文与按语不一致**（条文 14 含麻黄，林亿按语存疑） |
@@ -1232,9 +1232,9 @@ layout: default
 
 <div class="text-sm mt-3">
 
-- 两赛道骨架一致：**术语 → 冲突 → CQ → 设计卡**，差别只在业务内容
-- 样例目录：[示例-赛道A-docs-oa/](https://github.com/bettermorn/OffshoreWindOnMAgent/tree/main/docs/oa)、[示例-赛道B-docs-oa/](https://github.com/bettermorn/TCMRxAgent/tree/main/docs/oa)，各带 README 标明“哪些来自真实材料、哪些是示意”
-- 样例是**参照物，不是答案**：先自己写，写完再对照；赛道 C 以此为模板
+- 两案例骨架一致：**术语 → 冲突 → CQ → 设计卡**，差别只在业务内容
+- 样例目录：[示例-案例A-docs-oa/](https://github.com/bettermorn/OffshoreWindOnMAgent/tree/main/docs/oa)、[示例-案例B-docs-oa/](https://github.com/bettermorn/TCMRxAgent/tree/main/docs/oa)，各带 README 标明“哪些来自真实材料、哪些是示意”
+- 样例是**参照物，不是答案**：先自己写，写完再对照；案例 C 以此为模板
 
 </div>
 
@@ -1694,7 +1694,7 @@ ok, _, report = validate(
 
 ---
 
-# 本体片段：概念层（赛道 A 示例）
+# 本体片段：概念层（案例 A 示例）
 
 ```turtle
 @prefix :     <https://example.org/windom/> .
@@ -1714,7 +1714,7 @@ ok, _, report = validate(
     rdfs:domain :Action ; rdfs:range :SparePart .
 ```
 
-<div class="text-xs opacity-70 mt-2">据 OffshoreWindOnMAgent 的实体与关系类型改写为 Turtle，仅作课堂示例。四个类、三个关系，正好回答 Lab 1 的两条赛道 A 示例 CQ。</div>
+<div class="text-xs opacity-70 mt-2">据 OffshoreWindOnMAgent 的实体与关系类型改写为 Turtle，仅作课堂示例。四个类、三个关系，正好回答 Lab 1 的两条案例 A 示例 CQ。</div>
 
 ---
 
@@ -2135,7 +2135,7 @@ SELECT ?person ?validTo WHERE {
 </div>
 
 <!--
-讲师备注：5 分钟。对应 OffshoreWindOnMAgent 的 kg.descendants / kg.timeline / kg.qualified_people（那边是 Python 递归和表查询，这里用 SPARQL 属性路径表达同一个模式）。证书日期 2026-12-05 是示例数据，不是真实人员。让学员把自己赛道的“部分—整体”“资质/期限”找出一个落地。
+讲师备注：5 分钟。对应 OffshoreWindOnMAgent 的 kg.descendants / kg.timeline / kg.qualified_people（那边是 Python 递归和表查询，这里用 SPARQL 属性路径表达同一个模式）。证书日期 2026-12-05 是示例数据，不是真实人员。让学员把自己案例的“部分—整体”“资质/期限”找出一个落地。
 -->
 
 ---
@@ -2311,7 +2311,7 @@ flowchart LR
 ### 输出护栏
 
 - 核验引用：条款号、实体名在检索结果里找得到
-- 赛道 B：剥离现代克数
+- 案例 B：剥离现代克数
 
 </div>
 <div>
@@ -2365,7 +2365,7 @@ def safety_violations(needs, wave=None, wind=None, visibility_km=None):
 </div>
 
 <!--
-讲师备注：5 分钟。对应 OffshoreWindOnMAgent 的 ontology.safety_violations 与 SAFETY_LIMITS（此处省略了风速、能见度分支；限值数值取自该仓库，课堂可改成本赛道自己的限值）。赛道 B 可以换成“急危重症引导就医”的规则编号，赛道 C 自拟一条。
+讲师备注：5 分钟。对应 OffshoreWindOnMAgent 的 ontology.safety_violations 与 SAFETY_LIMITS（此处省略了风速、能见度分支；限值数值取自该仓库，课堂可改成本案例自己的限值）。案例 B 可以换成“急危重症引导就医”的规则编号，案例 C 自拟一条。
 -->
 
 ---
@@ -2424,7 +2424,7 @@ def move(row, to, reviewer=None):
 </div>
 <div>
 
-赛道 B、C 把第二句换成本赛道的高风险请求
+案例 B、C 把第二句换成本案例的高风险请求
 
 <div class="opacity-70 mt-3">落后的组切到 <code>lab4-done</code> 分支继续。</div>
 
@@ -2487,7 +2487,7 @@ layout: section
 
 <!--
 讲师备注：TCMRxAgent 的作者明确写了 18 例只是回归基线、不能当准确率，这是值得学的诚实报告。
-赛道 B 的样例还用了 must_not_include 把"不给现代克数"变成可判定的题，可作扩展示范。
+案例 B 的样例还用了 must_not_include 把"不给现代克数"变成可判定的题，可作扩展示范。
 -->
 
 ---
@@ -2721,7 +2721,7 @@ layout: section
 
 </v-clicks>
 
-<div class="text-sm mt-6">今天练到的：赛道 C 的数据脱敏与授权（1）、闸门②如实说明（2、6）、采纳说明（3）、护栏拦截（5）。</div>
+<div class="text-sm mt-6">今天练到的：案例 C 的数据脱敏与授权（1）、闸门②如实说明（2、6）、采纳说明（3）、护栏拦截（5）。</div>
 
 ---
 layout: section
@@ -2806,7 +2806,7 @@ python scripts/check_env.py
 ```
 
 - 预读约 30 分钟：[AIAgentSteps.md](https://github.com/bettermorn/AIAgent/blob/main/docs/AIAgentSteps.md)；D8 × OA 速查卡
-- 赛道 C：5–10 份已脱敏、获授权的文档和 5 个真实业务问题
+- 案例 C：5–10 份已脱敏、获授权的文档和 5 个真实业务问题
 
 </div>
 <div>
@@ -2814,7 +2814,7 @@ python scripts/check_env.py
 ### 讲师与助教
 
 - 起步仓库、四个存档分支、环境检查脚本
-- 赛道 A、B 材料包：文档片段、角色卡、黄金集样题
+- 案例 A、B 材料包：文档片段、角色卡、黄金集样题
 - 两个案例的演示环境，依赖 PostgreSQL，另备录屏；OffshoreWindOnMAgent 含 `cq.py`、`rdf.py`
 - 大模型接口额度；断网或限流时的模板降级方案
 - 计分板、评分表、计时器
