@@ -1039,7 +1039,7 @@ layout: default
 -->
 
 ---
-layout: default
+class: text-sm
 ---
 
 # CQ 三、完整案例：从一句抱怨到 4 条 CQ
@@ -1173,7 +1173,7 @@ layout: default
 
 <div class="mt-3 p-2 rounded bg-gray-500/10 text-xs">
 
-<b>一句话收尾</b>：CQ 是你和建模团队之间唯一一份<b>能签字、能验收</b>的约定。写它花两小时，省掉后面两周返工。
+<b>收尾</b>：CQ 是你和建模团队之间唯一一份<b>能签字、能验收</b>的约定。写它花两小时，省掉后面两周返工。
 
 </div>
 
