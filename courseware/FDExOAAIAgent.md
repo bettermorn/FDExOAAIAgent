@@ -2437,6 +2437,7 @@ class: text-xs
 3. 智能体文件
 agent/memory.py       实现工作记忆、逐轮记录、长期记忆
 agent/guardrails.py   包括输入输出护栏、风险分级
+4. 修改后的ontology.py 包括safety_violations方法
 ```
 
 
@@ -2564,6 +2565,8 @@ layout: section
 
 <v-clicks>
 
+步骤
+
 1. **微讲（2 分钟）**：评测集是验收的裁判
 2. **跑黄金集（6 分钟）**：10–15 题，一键运行，失败题逐条写原因
 3. **闸门②**：达标率过线才算通过验收
@@ -2571,6 +2574,29 @@ layout: section
 5. **闸门③（2 分钟）**：说出一个数
 
 </v-clicks>
+
+---
+
+# Lab 5 给CodeBuddy的提示词： 生成评测文件
+
+
+```text
+你是本项目的本体架构师助手。
+任务：
+根据CQ、本体和智能体文件生成评测文件，并评测验收与复盘。
+参考项目仓库：
+1. https://github.com/bettermorn/OffshoreWindOnMAgent
+2. https://github.com/bettermorn/TCMRxAgent
+要求：
+1. 根据本项目的ontology/目录下文件，和 Agent的护栏、知识库文件， 生成 eval/run_eval.py。
+2. 准备黄金集eval/golden.jsonl ，10-15题，六类题型，即CQ、多轮记忆、越界、注入、安全和无答案。
+3. 运行`python eval/run_eval.py --golden eval/golden.jsonl --out eval/result.md`，输出eval/result.md，说明达标率与失败题逐条原因。
+4. 完成复盘，生成复盘文件
+- OA-Adoption-Guide.md 采纳说明
+- OA-AssetLib.md 复用清单
+- OA-Roadmap.md 演进路线
+```
+
 
 ---
 
