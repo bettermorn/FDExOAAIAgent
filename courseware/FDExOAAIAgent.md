@@ -1817,6 +1817,10 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 <div class="text-sm mt-3">最后一句不能省：先看方案，OA 确认后再让它动手。</div>
 
+
+
+
+
 ---
 
 # 加练一：把约束写成声明，而不是散在 if 里
@@ -1888,6 +1892,27 @@ def run_all():
 <!--
 讲师备注：3 分钟。让每组把 Lab 1 的 CQ 登记进自己的 CQS，并把覆盖率上计分板，作为“CQ 通过率”那一格的数字来源。
 -->
+
+---
+# Lab 2 给 CodeBuddy 的提示词：关系类型写成声明，测试CQ覆盖率
+
+```text
+你是本项目的本体架构师助手。
+任务：将关系类型写成声明，实现测试CQ覆盖率的方法。
+参考项目仓库：
+1. https://github.com/bettermorn/OffshoreWindOnMAgent
+2. https://github.com/bettermorn/TCMRxAgent
+要求：
+1. 在ontology.py 文件增加check_relation方法，写入前拦截、报错说明、生成SHACL形状。
+2. 在cq.py 文件实现 run_all方法，检查CQ覆盖率。
+
+输出：
+修改后的文件
+1. ontology.py
+2. cq.py
+3. test_cq.py
+```
+
 
 ---
 
@@ -2141,7 +2166,9 @@ class: text-xs
 3. 大语言模型采用最新的DeepSeek-V4.1-Flash。
 4. DeepSeek_API_KEY、数据库等信息写在config.env配置文件中。
 5. 具有Agent的基本结构。包括任务拆解、工具调用和专业知识库（知识图谱）。
-6. 包括本体路由。
+6. 本体设计模式封装成工具。
+7. 工具参数标注本体类型，再做本体路由。
+
 输出：
 1. 前端界面文件
 2. 后台文件
@@ -2185,7 +2212,7 @@ SELECT ?person ?validTo WHERE {
 
 ---
 
-# 加练二：工具参数标本体类型，再做本体路由
+# 加练二：工具参数标注本体类型，再做本体路由
 
 ```python
 CONCEPTS = {"齿轮箱": "Component", "温高": "Fault", "WT-023": "Turbine",
@@ -2382,6 +2409,41 @@ if risk_level(question) >= HIGH:
 <!--
 讲师备注：6 分钟。示意代码。护栏只做输入不做输出是常见坑。
 -->
+
+
+---
+class: text-xs
+---
+# Lab 4 给CodeBuddy的提示词： 实现智能体的记忆、护栏与人工审核功能
+
+
+```text
+你是本项目的智能体实现助手。
+任务：
+根据已经生成的带本体的智能体Web应用。实现智能体的记忆、护栏与人工审核功能。
+参考项目仓库：
+1. https://github.com/bettermorn/OffshoreWindOnMAgent
+2. https://github.com/bettermorn/TCMRxAgent
+要求：
+1. Python，前端 React、后台Nodejs、数据库 PostgreSQL以及必要的向量数据库。
+2. 大语言模型和配置信息不变。
+3. Agent具有工作记忆、逐轮记录（多轮对话记录）、长期记忆。
+4. Agent包括输入输出护栏和风险分级，高风险暂停。
+5. 增加“候选 → 审核 → 生效”的知识记录。其中本体版本评审，评审人不能是提案人。
+6. 硬规则要能说出理由。
+输出：
+1. 前端相关文件
+2. 后台文件
+3. 智能体文件
+agent/memory.py       实现工作记忆、逐轮记录、长期记忆
+agent/guardrails.py   包括输入输出护栏、风险分级
+```
+
+
+
+
+
+
 
 ---
 
