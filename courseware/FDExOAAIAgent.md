@@ -947,7 +947,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 
 <div class="text-sm font-bold mb-1">三句话分清它不是什么</div>
 
-<div class="text-xs">
+<div class="cq-tbl text-[11px] leading-tight">
 
 | 你可能会写 | 它其实是 | 为什么不算 CQ |
 |---|---|---|
