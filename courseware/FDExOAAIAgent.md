@@ -1039,12 +1039,17 @@ layout: default
 -->
 
 ---
-class: text-sm
----
+
 
 # CQ 三、完整案例：从一句抱怨到 4 条 CQ
 
-<div class="text-xs opacity-75 mb-2">
+<style>
+/* 仅作用于本页案例表：压缩表格，给末尾「注意 CQ-04」段落让出空间 */
+.cq-tbl table { font-size: 11px; line-height: 1.3; }
+.cq-tbl th, .cq-tbl td { padding: 0.1rem 0.35rem !important; }
+</style>
+
+<div class="text-xs opacity-75 mb-1.5">
 场景：银行客户主数据。业务方原话——<b>"我要看清一个集团客户的全貌，现在得开四个系统手工拼。"</b>
 </div>
 
@@ -1077,7 +1082,7 @@ CQ-04 逼出了把 <code>Account</code> 拆成 <code>FinancialAccount</code> 与
 
 <div>
 
-<div class="text-xs">
+<div class="cq-tbl text-[11px] leading-tight">
 
 | 编号 | 问题 | 答案形态 | 来自 |
 |---|---|---|---|
@@ -1088,7 +1093,7 @@ CQ-04 逼出了把 <code>Account</code> 拆成 <code>FinancialAccount</code> 与
 
 </div>
 
-<div class="mt-3 text-xs opacity-85">
+<div class="mt-2 text-xs opacity-85 leading-snug">
 
 <b>验收怎么写（以 CQ-02 为例）</b><br/>
 用 SPARQL 查 <code>?a :hasControl ?b</code>，能返回完整链路，且推理机能从已有实例推出这条链 → 通过。<br/>
@@ -1096,7 +1101,7 @@ CQ-04 逼出了把 <code>Account</code> 拆成 <code>FinancialAccount</code> 与
 
 </div>
 
-<div class="mt-2 p-3 rounded bg-amber-500/10 text-xs">
+<div class="mt-1.5 px-2.5 py-1.5 rounded bg-amber-500/10 text-xs leading-snug">
 
 <b>注意 CQ-04 的特殊性</b><br/>
 它不是"查得到"，而是"分得清"——靠两个类各自的必填属性（余额 vs 联系方式）判定归属。这类 CQ 的验收方式要单独写。
