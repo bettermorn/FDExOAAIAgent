@@ -1501,6 +1501,8 @@ layout: section
 
 </div>
 
+输出
+
 ```text
 ontology/ontology.ttl             概念层：类和属性
 ontology/shapes.ttl               SHACL 约束
@@ -1696,6 +1698,8 @@ ok, _, report = validate(
 
 # 本体片段：概念层（案例 A 示例）
 
+ontology/ontology.ttl
+
 ```turtle
 @prefix :     <https://example.org/windom/> .
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
@@ -1817,6 +1821,8 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 # 加练一：把约束写成声明，而不是散在 if 里
 
+ontology.py
+
 ```python
 RELATION_SPEC = {   # 关系: (中文名, 起点类型, 终点类型)
     "possible_cause": ("可能原因", {"Fault"},  {"Cause"}),
@@ -1850,6 +1856,8 @@ def check_relation(src_type, rel, dst_type):
 ---
 
 # 加练二：CQ 变成回归清单
+
+cq.py
 
 ```python
 CQS = [("CQ-01", "齿轮箱油温过高有哪些可能原因？", cq01),
@@ -1943,6 +1951,8 @@ layout: section
 | 输入 | Lab 2 的图谱与查询、`corpus/` 文档 |
 
 </div>
+
+输出
 
 ```text
 agent/rag.py       切块、混合检索、RRF、子图序列化
@@ -2110,6 +2120,41 @@ def parts_for_cause(cause_iri: str):
 讲师备注：示意代码。每次工具调用都要写入轨迹，Lab 5 评测和审计都要用。
 -->
 
+
+
+---
+class: text-xs
+---
+
+# Lab 3 给CodeBuddy的提示词： 实现智能体功能
+
+```text
+你是本项目的智能体实现助手。
+任务：
+根据本项目 ontology目录下的代码、docs/oa下的文档、 corpus/ 专业语料文档。实现一个带本体的智能体Web应用。
+参考项目仓库：
+1. https://github.com/bettermorn/OffshoreWindOnMAgent
+2. https://github.com/bettermorn/TCMRxAgent
+要求：
+1. Python，前端 React、后台Nodejs、数据库 PostgreSQL以及必要的向量数据库。
+2. 根据具体情况选择RAG或者GraphRAG实现图谱检索。
+3. 大语言模型采用最新的DeepSeek-V4.1-Flash。
+4. DeepSeek_API_KEY、数据库等信息写在config.env配置文件中。
+5. 具有Agent的基本结构。包括任务拆解、工具调用和专业知识库（知识图谱）。
+6. 包括本体路由。
+输出：
+1. 前端界面文件
+2. 后台文件
+3. 后台智能体文件
+agent/rag.py       切块、混合检索、RRF、子图序列化
+agent/kg.py        图谱加载、子图扩展、查询工具
+agent/tools.py     工具注册表（白名单）
+agent/agent.py     规划 → 工具 → 合成 → 校验
+agent/route.py     加练：本体路由（识别概念 → 候选工具）
+另加：一次带引用的问答记录
+```
+
+
 ---
 
 # 加练一：三个设计模式，三个工具
@@ -2218,6 +2263,8 @@ layout: section
 | 练的 FDE 能力 | 风险边界、权限最小化、敢于拒绝不合理请求 |
 
 </div>
+
+输出
 
 ```text
 agent/memory.py        工作记忆、逐轮记录、长期记忆
