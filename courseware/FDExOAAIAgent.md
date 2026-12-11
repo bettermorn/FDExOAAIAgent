@@ -46,7 +46,7 @@ lineNumbers: false
 ---
 
 layout: two-cols
-----------------
+---
 
 # 为什么是 FDE × OA
 
