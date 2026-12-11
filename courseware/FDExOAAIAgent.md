@@ -208,7 +208,7 @@ layout: two-cols
 ---
 
 layout: section
----------------
+---
 
 # 模块 0　开场
 
@@ -306,7 +306,7 @@ domain-agent-starter/
 ---
 
 layout: section
----------------
+---
 
 # 模块 1　智能体速通
 
@@ -523,7 +523,7 @@ CREATE TABLE shared_memory (
 ---
 
 class: text-sm
---------------
+---
 
 # AI Agent 案例说明
 
@@ -541,7 +541,7 @@ class: text-sm
 ---
 
 class: text-xs
---------------
+---
 
 # AI Agent 案例说明（续）
 
@@ -609,7 +609,7 @@ class: text-xs
 
 layout: center
 class: text-center
-------------------
+---
 
 # 快问：哪种类型，哪种模式
 
@@ -630,7 +630,7 @@ class: text-center
 ---
 
 layout: section
----------------
+---
 
 # 模块 2　FDE × OA 方法论
 
@@ -864,7 +864,7 @@ layout: section
 ---
 
 layout: section
----------------
+---
 
 # Lab 1　从业务问题到 CQ
 
@@ -1019,7 +1019,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 ---
 
 layout: default
----------------
+---
 
 # CQ 二、什么叫"写好了"：三条硬判据
 
@@ -1164,7 +1164,7 @@ CQ-04 逼出了把 <code>Account</code> 拆成 <code>FinancialAccount</code> 与
 ---
 
 layout: default
----------------
+---
 
 # CQ 四、模板与自检：照着填，别自由发挥
 
@@ -1324,7 +1324,7 @@ layout: default
 ---
 
 layout: section
----------------
+---
 
 # 模块 3　案例拆解
 
@@ -1540,7 +1540,7 @@ layout: section
 ---
 
 layout: section
----------------
+---
 
 # Lab 2　本体与知识图谱
 
@@ -2018,7 +2018,7 @@ def run_all():
 
 layout: center
 class: text-center
-------------------
+---
 
 # 休息 10 分钟
 
@@ -2029,7 +2029,7 @@ class: text-center
 ---
 
 layout: section
----------------
+---
 
 # Lab 3　RAG、GraphRAG 与工具
 
@@ -2351,7 +2351,7 @@ ontology_route("WT-023 齿轮箱温高，谁有资质处理，浪高 1.8 米能�
 ---
 
 layout: section
----------------
+---
 
 # Lab 4　记忆、护栏与人工审核
 
@@ -2628,7 +2628,7 @@ def move(row, to, reviewer=None):
 ---
 
 layout: section
----------------
+---
 
 # Lab 5　评测验收与复盘
 
@@ -2831,7 +2831,7 @@ layout: section
 ---
 
 layout: section
----------------
+---
 
 # 路演与总结
 
@@ -2958,7 +2958,7 @@ layout: section
 ---
 
 layout: section
----------------
+---
 
 # 附：支撑材料
 
@@ -3113,7 +3113,7 @@ python scripts/check_env.py
 ---
 
 layout: end
------------
+---
 
 # 谢谢
 
