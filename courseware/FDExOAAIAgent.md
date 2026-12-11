@@ -879,6 +879,8 @@ layout: section
 
 </div>
 
+输出
+
 ```text
 docs/oa/OA-Glossary-Draft.md      术语初表
 docs/oa/OA-Conflict-Matrix.md     语义冲突矩阵
@@ -1009,9 +1011,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 -->
 
 ---
-
 layout: default
-
 ---
 
 # CQ 二、什么叫"写好了"：三条硬判据
@@ -1155,9 +1155,7 @@ CQ-04 逼出了把 <code>Account</code> 拆成 <code>FinancialAccount</code> 与
 -->
 
 ---
-
 layout: default
-
 ---
 
 # CQ 四、模板与自检：照着填，别自由发挥
@@ -3110,7 +3108,6 @@ python scripts/check_env.py
 </div>
 
 ---
-
 layout: end
 ---
 
