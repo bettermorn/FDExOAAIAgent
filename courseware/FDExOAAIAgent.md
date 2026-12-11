@@ -44,9 +44,7 @@ lineNumbers: false
 -->
 
 ---
-
 layout: two-cols
-
 ---
 
 # 为什么是 FDE × OA
@@ -207,7 +205,6 @@ layout: two-cols
 -->
 
 ---
-
 layout: section
 ---
 
@@ -305,9 +302,7 @@ domain-agent-starter/
 -->
 
 ---
-
 layout: section
-
 ---
 
 # 模块 1　智能体速通
@@ -523,9 +518,7 @@ CREATE TABLE shared_memory (
 -->
 
 ---
-
 class: text-sm
-
 ---
 
 # AI Agent 案例说明
@@ -542,9 +535,7 @@ class: text-sm
 | **专业知识库** | `knowledge/`                     | 见下                                                                                                                                                                         |
 
 ---
-
 class: text-xs
-
 ---
 
 # AI Agent 案例说明（续）
@@ -610,10 +601,8 @@ class: text-xs
 -->
 
 ---
-
 layout: center
 class: text-center
-
 ---
 
 # 快问：哪种类型，哪种模式
@@ -633,9 +622,7 @@ class: text-center
 -->
 
 ---
-
 layout: section
-
 ---
 
 # 模块 2　FDE × OA 方法论
@@ -868,9 +855,7 @@ layout: section
 -->
 
 ---
-
 layout: section
-
 ---
 
 # Lab 1　从业务问题到 CQ
@@ -1333,9 +1318,7 @@ layout: default
 -->
 
 ---
-
 layout: section
-
 ---
 
 # 模块 3　案例拆解
@@ -1550,9 +1533,7 @@ layout: section
 -->
 
 ---
-
 layout: section
-
 ---
 
 # Lab 2　本体与知识图谱
@@ -2034,10 +2015,8 @@ def run_all():
 
 
 ---
-
 layout: center
 class: text-center
-
 ---
 
 # 休息 10 分钟
@@ -2047,7 +2026,6 @@ class: text-center
 <div class="text-sm opacity-70 mt-6">休息前请确认：CQ 通过率和 SHACL 结果已写上计分板</div>
 
 ---
-
 layout: section
 ---
 
@@ -2246,9 +2224,7 @@ def parts_for_cause(cause_iri: str):
 -->
 
 ---
-
 class: text-xs
-
 ---
 
 # Lab 3 给CodeBuddy的提示词： 实现智能体功能
@@ -2372,9 +2348,7 @@ ontology_route("WT-023 齿轮箱温高，谁有资质处理，浪高 1.8 米能�
 
 
 ---
-
 layout: section
-
 ---
 
 # Lab 4　记忆、护栏与人工审核
@@ -2522,9 +2496,7 @@ if risk_level(question) >= HIGH:
 -->
 
 ---
-
 class: text-xs
-
 ---
 
 # Lab 4 给CodeBuddy的提示词： 实现智能体的记忆、护栏与人工审核功能
@@ -2653,9 +2625,7 @@ def move(row, to, reviewer=None):
 
 
 ---
-
 layout: section
-
 ---
 
 # Lab 5　评测验收与复盘
@@ -2860,9 +2830,7 @@ layout: section
 -->
 
 ---
-
 layout: section
-
 ---
 
 # 路演与总结
@@ -2988,9 +2956,7 @@ layout: section
 <div class="text-sm mt-6">今天练到的：案例 C 的数据脱敏与授权（1）、闸门②如实说明（2、6）、采纳说明（3）、护栏拦截（5）。</div>
 
 ---
-
 layout: section
-
 ---
 
 # 附：支撑材料
