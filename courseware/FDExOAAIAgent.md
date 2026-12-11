@@ -913,7 +913,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 
 注意： 访谈环节FDE 和 OA 不要替业务方回答问题。
 
-参考 [访谈模板_为了写出好CQ.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/%E8%AE%BF%E8%B0%88%E6%A8%A1%E6%9D%BF_%E4%B8%BA%E4%BA%86%E5%86%99%E5%87%BA%E5%A5%BDCQ.md 和 [访谈模板_简版.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/%E8%AE%BF%E8%B0%88%E6%A8%A1%E6%9D%BF_%E7%AE%80%E7%89%88.md)
+参考 [访谈模板_为了写出好CQ.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/%E8%AE%BF%E8%B0%88%E6%A8%A1%E6%9D%BF_%E4%B8%BA%E4%BA%86%E5%86%99%E5%87%BA%E5%A5%BDCQ.md) 和 [访谈模板_简版.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/%E8%AE%BF%E8%B0%88%E6%A8%A1%E6%9D%BF_%E7%AE%80%E7%89%88.md)
 
 </v-clicks>
 
@@ -2901,16 +2901,16 @@ layout: section
 <div class="text-xs">
 
 
-| D8 步骤          | 交付物                                                                                                               | 产出环节     |
-| ---------------- | -------------------------------------------------------------------------------------------------------------------- | ------------ |
-| Discover         | `OA-Glossary-Draft` 术语初表                                                                                         | Lab 1        |
-| Diagnose         | `OA-Conflict-Matrix` 语义冲突矩阵                                                                                    | Lab 1        |
-| Define           | `OA-CQ-v0.1` CQ 清单与验收标准；智能体设计卡                                                                         | Lab 1        |
-| Decompose        | `OA-Scope-v0.1` 范围边界说明                                                                                         | Lab 2        |
+| D8 步骤          | 交付物                                                                                                                   | 产出环节     |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------ | ------------ |
+| Discover         | `OA-Glossary-Draft` 术语初表                                                                                             | Lab 1        |
+| Diagnose         | `OA-Conflict-Matrix` 语义冲突矩阵                                                                                        | Lab 1        |
+| Define           | `OA-CQ-v0.1` CQ 清单与验收标准；智能体设计卡                                                                             | Lab 1        |
+| Decompose        | `OA-Scope-v0.1` 范围边界说明                                                                                             | Lab 2        |
 | Design / Develop | `ontology.ttl`、`shapes.ttl`、`data.ttl`、`queries.rq`、`OA-Validation-v0.1`；本体练习：`ontology_spec.py`、`test_cq.py` | Lab 2        |
-| Develop          | 可运行智能体：检索、图谱、工具、记忆、护栏；练习：本体路由、规则理由、版本评审                                       | Lab 3、Lab 4 |
-| Deploy           | 黄金集与评测结果；`OA-Adoption-Guide` 采纳说明                                                                       | Lab 5        |
-| Drive            | `OA-AssetLib` 复用清单；`OA-Roadmap` 演进路线                                                                        | Lab 5        |
+| Develop          | 可运行智能体：检索、图谱、工具、记忆、护栏；练习：本体路由、规则理由、版本评审                                           | Lab 3、Lab 4 |
+| Deploy           | 黄金集与评测结果；`OA-Adoption-Guide` 采纳说明                                                                           | Lab 5        |
+| Drive            | `OA-AssetLib` 复用清单；`OA-Roadmap` 演进路线                                                                            | Lab 5        |
 
 </div>
 
