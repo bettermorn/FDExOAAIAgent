@@ -46,6 +46,7 @@ lineNumbers: false
 ---
 
 layout: two-cols
+
 ---
 
 # 为什么是 FDE × OA
@@ -306,6 +307,7 @@ domain-agent-starter/
 ---
 
 layout: section
+
 ---
 
 # 模块 1　智能体速通
@@ -523,6 +525,7 @@ CREATE TABLE shared_memory (
 ---
 
 class: text-sm
+
 ---
 
 # AI Agent 案例说明
@@ -541,6 +544,7 @@ class: text-sm
 ---
 
 class: text-xs
+
 ---
 
 # AI Agent 案例说明（续）
@@ -609,6 +613,7 @@ class: text-xs
 
 layout: center
 class: text-center
+
 ---
 
 # 快问：哪种类型，哪种模式
@@ -630,6 +635,7 @@ class: text-center
 ---
 
 layout: section
+
 ---
 
 # 模块 2　FDE × OA 方法论
@@ -864,6 +870,7 @@ layout: section
 ---
 
 layout: section
+
 ---
 
 # Lab 1　从业务问题到 CQ
@@ -1019,6 +1026,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 ---
 
 layout: default
+
 ---
 
 # CQ 二、什么叫"写好了"：三条硬判据
@@ -1164,6 +1172,7 @@ CQ-04 逼出了把 <code>Account</code> 拆成 <code>FinancialAccount</code> 与
 ---
 
 layout: default
+
 ---
 
 # CQ 四、模板与自检：照着填，别自由发挥
@@ -1259,6 +1268,8 @@ layout: default
 
 </div>
 
+用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
+
 ---
 
 # 示例对照：Lab 1 四份产出长什么样
@@ -1324,6 +1335,7 @@ layout: default
 ---
 
 layout: section
+
 ---
 
 # 模块 3　案例拆解
@@ -1540,6 +1552,7 @@ layout: section
 ---
 
 layout: section
+
 ---
 
 # Lab 2　本体与知识图谱
@@ -1891,6 +1904,9 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 <div class="text-sm mt-3">最后一句不能省：先看方案，OA 确认后再让它动手。</div>
 
+
+用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
+
 ---
 
 # 本体练习一：把约束写成声明，而不是散在 if 里
@@ -1984,6 +2000,9 @@ def run_all():
 3. test_cq.py
 ```
 
+
+用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
+
 ---
 
 # Lab 2 常见坑与检查点
@@ -2018,6 +2037,7 @@ def run_all():
 
 layout: center
 class: text-center
+
 ---
 
 # 休息 10 分钟
@@ -2228,7 +2248,8 @@ def parts_for_cause(cause_iri: str):
 ---
 
 class: text-xs
---------------
+
+---
 
 # Lab 3 给CodeBuddy的提示词： 实现智能体功能
 
@@ -2259,6 +2280,8 @@ agent/agent.py     规划 → 工具 → 合成 → 校验
 agent/route.py     练习：本体路由（识别概念 → 候选工具）
 另加：一次带引用的问答记录
 ```
+
+用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
 
 ---
 
@@ -2351,6 +2374,7 @@ ontology_route("WT-023 齿轮箱温高，谁有资质处理，浪高 1.8 米能�
 ---
 
 layout: section
+
 ---
 
 # Lab 4　记忆、护栏与人工审核
@@ -2500,7 +2524,8 @@ if risk_level(question) >= HIGH:
 ---
 
 class: text-xs
---------------
+
+---
 
 # Lab 4 给CodeBuddy的提示词： 实现智能体的记忆、护栏与人工审核功能
 
@@ -2526,6 +2551,8 @@ agent/memory.py       实现工作记忆、逐轮记录、长期记忆
 agent/guardrails.py   包括输入输出护栏、风险分级
 4. 修改后的ontology.py 包括safety_violations方法
 ```
+
+用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
 
 ---
 
@@ -2628,6 +2655,7 @@ def move(row, to, reviewer=None):
 ---
 
 layout: section
+
 ---
 
 # Lab 5　评测验收与复盘
@@ -2681,6 +2709,9 @@ layout: section
 - OA-AssetLib.md 复用清单
 - OA-Roadmap.md 演进路线
 ```
+
+用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
+
 
 ---
 
@@ -2831,6 +2862,7 @@ layout: section
 ---
 
 layout: section
+
 ---
 
 # 路演与总结
@@ -2958,6 +2990,7 @@ layout: section
 ---
 
 layout: section
+
 ---
 
 # 附：支撑材料
