@@ -35,6 +35,8 @@ lineNumbers: false
 | 最终产出 | 一个可运行的行业知识智能体 + 一套 `OA-*` 交付物 + 一份评测结果 |
 | 技术必含 | RAG、知识图谱（含本体设计）、记忆功能 |
 
+用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
+
 </div>
 
 <!--
