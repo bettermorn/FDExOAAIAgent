@@ -1236,12 +1236,12 @@ layout: default
 # Lab 1 给 CodeBuddy 的提示词：抽术语
 
 ```text
-请阅读 corpus/ 下的文档和 docs/oa/interview-notes.md。
+你是一个本体架构师，请阅读 corpus/ 下的文档和 docs/oa/interview-notes.md。
+完成以下任务：
 1) 抽取业务术语，输出 docs/oa/OA-Glossary-Draft.md，
    表头为：术语｜出现的原文｜来源文件｜疑似同义词｜疑似多义；
 2) 不要补充文档里没有的术语，拿不准的标“待确认”；
-3) 列出你认为存在语义冲突的术语对，
-   写入 docs/oa/OA-Conflict-Matrix.md，并说明判断依据。
+3) 列出你认为存在语义冲突的术语对，写入 docs/oa/OA-Conflict-Matrix.md，并说明判断依据。
 ```
 
 <div class="text-sm mt-4">
