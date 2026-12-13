@@ -4,6 +4,12 @@ FDE，OA本体架构师以及AI Agent
 
 # 文件检索
 1. [实战前工具准备和知识准备](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/%E5%AE%9E%E6%88%98%E5%89%8D%E5%87%86%E5%A4%87.md)
+
+[比较使用本体和不使用本体解决问题的方法](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/FDExOAAIAgent.md#%E4%BD%BF%E7%94%A8%E6%9C%AC%E4%BD%93%E5%92%8C%E4%B8%8D%E4%BD%BF%E7%94%A8%E6%9C%AC%E4%BD%93%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98%E7%9A%84%E6%96%B9%E6%B3%95)
+
+[比较使用本体和不使用本体的智能体](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/FDExOAAIAgent.md#%E4%BD%BF%E7%94%A8%E6%9C%AC%E4%BD%93%E5%92%8C%E4%B8%8D%E4%BD%BF%E7%94%A8%E6%9C%AC%E4%BD%93%E7%9A%846%E4%B8%AA%E4%B8%8D%E5%90%8C)
+
+
 2. [FDE×本体架构师实战培训大纲.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/FDE%C3%97%E6%9C%AC%E4%BD%93%E6%9E%B6%E6%9E%84%E5%B8%88%E5%AE%9E%E6%88%98%E5%9F%B9%E8%AE%AD%E5%A4%A7%E7%BA%B2.md)
 3. [实践营课件](https://bettermorn.github.io/FDExOAAIAgent/courseware)
 4. [实践说明全版](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/%E4%BA%94%E4%B8%AALab%E5%B7%A5%E4%BD%9C%E8%AF%B4%E6%98%8E.md)    [实践说明简版](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/%E4%BA%94%E4%B8%AALab%E5%B7%A5%E4%BD%9C%E8%AF%B4%E6%98%8E%E7%AE%80%E7%89%88.md) 

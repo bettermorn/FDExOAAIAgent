@@ -610,7 +610,7 @@ layout: default
 layout: default
 ---
 
-# 使用本体和不使用本体解决问题的方法
+# 比较使用本体和不使用本体解决问题的方法
 
 <div class="q">
 
@@ -652,7 +652,7 @@ layout: default
 
 </div>
 
-<div class="tip">差异不在答案漂不漂亮，在于**每一步都能被查**。</div>
+<div class="tip">差异不在答案漂不漂亮，在于每一步都能被查。</div>
 
 </div>
 
@@ -672,10 +672,10 @@ SQL 里对不上就是查不到；查不到它不报错，会换个写法再试�
 -->
 
 ---
-layout: default
+class: text-sm
 ---
 
-# 使用本体和不使用本体的6个不同
+# 比较使用本体和不使用本体的智能体
 
 <div class="stmt">
 
