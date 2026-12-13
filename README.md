@@ -8,7 +8,11 @@ FDE，OA本体架构师以及AI Agent
 3. [实践营课件](https://bettermorn.github.io/FDExOAAIAgent/courseware)
 4. [实践说明全版](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/%E4%BA%94%E4%B8%AALab%E5%B7%A5%E4%BD%9C%E8%AF%B4%E6%98%8E.md)    [实践说明简版](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/%E4%BA%94%E4%B8%AALab%E5%B7%A5%E4%BD%9C%E8%AF%B4%E6%98%8E%E7%AE%80%E7%89%88.md) 
 5. 参考代码仓库  [中医方证学习助手](https://github.com/bettermorn/TCMRxAgent)  [海上风电场运维智能体](https://github.com/bettermorn/OffshoreWindOnMAgent)  [代码说明LLM、本体和语料知识库在智能体中的作用](https://github.com/bettermorn/OffshoreWindOnMAgent/blob/main/docs/%E6%99%BA%E8%83%BD%E9%97%AE%E7%AD%94%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E9%97%AE%E7%AD%94%E6%B5%81%E7%A8%8B.md)
-6. 参考代码演示视频  [【无声演示】海上风电场运维智能体的本体能力演示](https://www.bilibili.com/video/BV1TF1CzwELJ)  [【无声演示】中医处方学习智能体的本体能力](https://www.bilibili.com/video/BV1XxkCzYEuC/)
+6. 参考代码演示视频  [【无声演示】海上风电场运维智能体的本体能力演示](https://www.bilibili.com/video/BV1TF1CzwELJ)  [【无声演示】中医处方学习智能体的本体能力](https://www.bilibili.com/video/BV1XxkCzYEuC/) 
+[【无声演示】海上风电场运维智能体的本体设计模式](https://www.bilibili.com/video/BV1fQC4zeEFF/)
+[【无声演示】海上风电场运维智能体的本体推理与质量](https://www.bilibili.com/video/BV1g6CdzvEcf/)
+[【无声演示】海上风电场运维智能体之本体存储查询和映射](https://www.bilibili.com/video/BV1HHCxzKE9L/)
+
 7. 本体参考 [海上风电场运维智能体OA](https://github.com/bettermorn/OffshoreWindOnMAgent/tree/main/docs/oa) 和 [中医方证学习智能体OA](https://github.com/bettermorn/TCMRxAgent/tree/main/docs/oa)
 8. [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md) 供使用智能体时参考
 9. [作品检查及答辩问题](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/%E4%BD%9C%E5%93%81%E6%A3%80%E6%9F%A5%E5%92%8C%E7%AD%94%E8%BE%A9%E9%97%AE%E9%A2%98.md)
