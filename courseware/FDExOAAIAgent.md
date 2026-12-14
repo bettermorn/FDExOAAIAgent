@@ -44,8 +44,9 @@ lineNumbers: false
 -->
 
 ---
+
 layout: two-cols
----
+----------------
 
 # 为什么是 FDE × OA
 
@@ -205,8 +206,9 @@ layout: two-cols
 -->
 
 ---
+
 layout: section
----
+---------------
 
 # 模块 0　开场
 
@@ -302,8 +304,9 @@ domain-agent-starter/
 -->
 
 ---
+
 layout: section
----
+---------------
 
 # 模块 1　智能体速通
 
@@ -518,8 +521,9 @@ CREATE TABLE shared_memory (
 -->
 
 ---
+
 class: text-sm
----
+--------------
 
 # AI Agent 案例说明
 
@@ -535,8 +539,9 @@ class: text-sm
 | **专业知识库** | `knowledge/`                     | 见下                                                                                                                                                                         |
 
 ---
+
 class: text-xs
----
+--------------
 
 # AI Agent 案例说明（续）
 
@@ -561,19 +566,20 @@ class: text-xs
 </div>
 
 
-
 ---
+
 layout: default
 ---
 
-# 海上风电场运维智能体Agent的类型：按"下一步由谁决定"分 
+# 海上风电场运维智能体Agent的类型：按"下一步由谁决定"分
 
-| 类型 | 内部怎么转 | 一个海上风电场运维智能体的例子 | 最先坏在哪 |
-| --- | --- | --- | --- |
-| **工具调用型**<br/><span class="xs opacity-60">ReAct / Function Calling</span> | 模型 ↔ 工具来回，下一步由模型自己定 | 「查一下 2 号风场今天没闭环的告警」→ 调 `alarm_query`，看结果再决定要不要接着查工单 | 工具选错、参数编造、转几轮出不去 |
-| **确定性编排**<br/><span class="xs opacity-60">Workflow / DAG</span> | 步骤写在代码里，模型只在固定节点填空 | 诊断流水线：取告警 → 取 SCADA → 匹配故障树 → 出建议 → 写草稿工单 | 少写一步就少一道检查，且没人发现 |
-| **规划执行型**<br/><span class="xs opacity-60">Plan-and-Execute</span> | 先出计划，再逐步执行，失败则重规划 | 大部件更换：算天气窗口 → 查备件 → 排船期 → 发起审批 | 计划看起来合理，但没人验证过可行性 |
-| **多智能体**<br/><span class="xs opacity-60">Orchestrator + Specialists</span> | 一个调度者把活拆给几个角色，各自带工具 | 8 个 Agent、33 个工具槽位：诊断、工单、备件、报表各管一段 | 权限边界与上下文，在交接处丢失 |
+
+| 类型                                                                           | 内部怎么转                             | 一个海上风电场运维智能体的例子                                                      | 最先坏在哪                         |
+| ------------------------------------------------------------------------------ | -------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------- |
+| **工具调用型**<br/><span class="xs opacity-60">ReAct / Function Calling</span> | 模型 ↔ 工具来回，下一步由模型自己定   | 「查一下 2 号风场今天没闭环的告警」→ 调`alarm_query`，看结果再决定要不要接着查工单 | 工具选错、参数编造、转几轮出不去   |
+| **确定性编排**<br/><span class="xs opacity-60">Workflow / DAG</span>           | 步骤写在代码里，模型只在固定节点填空   | 诊断流水线：取告警 → 取 SCADA → 匹配故障树 → 出建议 → 写草稿工单                | 少写一步就少一道检查，且没人发现   |
+| **规划执行型**<br/><span class="xs opacity-60">Plan-and-Execute</span>         | 先出计划，再逐步执行，失败则重规划     | 大部件更换：算天气窗口 → 查备件 → 排船期 → 发起审批                              | 计划看起来合理，但没人验证过可行性 |
+| **多智能体**<br/><span class="xs opacity-60">Orchestrator + Specialists</span> | 一个调度者把活拆给几个角色，各自带工具 | 8 个 Agent、33 个工具槽位：诊断、工单、备件、报表各管一段                           | 权限边界与上下文，在交接处丢失     |
 
 <div class="grid grid-cols-2 gap-5 mt-3">
 
@@ -634,7 +640,7 @@ layout: default
 
 </div>
 
-<div class="tip">问题不在答错，在于**错了也看不出来**。</div>
+<div class="tip">问题不在答错，在于错了也看不出来。</div>
 
 </div>
 
@@ -683,14 +689,15 @@ class: text-sm
 
 </div>
 
-| | 不带本体 | 带本体 |
-| --- | --- | --- |
-| **概念的身份** | 字符串，靠相似度对齐 | 类 + 编码规则，不合规直接拒 |
-| **关系的形态** | 藏在文档里，只能单跳召回 | 显式三元组，可以按路径走 |
-| **约束的位置** | 提示词里，模型可以忽略 | Schema 与参数校验里，越界即失败 |
-| **权限的实现** | 工具全给模型，靠它自觉 | 33 个槽位逐一授权；全库只有 3 个写工具，建工单只能建待审草稿 |
-| **失败的形状** | 读起来很顺，错了看不出 | 报错、拒答、转人工 |
-| **怎么变好** | 换一个更大的模型 | 改本体、改参数，有评估、有灰度、有回滚 |
+
+|                | 不带本体                 | 带本体                                                       |
+| -------------- | ------------------------ | ------------------------------------------------------------ |
+| **概念的身份** | 字符串，靠相似度对齐     | 类 + 编码规则，不合规直接拒                                  |
+| **关系的形态** | 藏在文档里，只能单跳召回 | 显式三元组，可以按路径走                                     |
+| **约束的位置** | 提示词里，模型可以忽略   | Schema 与参数校验里，越界即失败                              |
+| **权限的实现** | 工具全给模型，靠它自觉   | 33 个槽位逐一授权；全库只有 3 个写工具，建工单只能建待审草稿 |
+| **失败的形状** | 读起来很顺，错了看不出   | 报错、拒答、转人工                                           |
+| **怎么变好**   | 换一个更大的模型         | 改本体、改参数，有评估、有灰度、有回滚                       |
 
 <div class="grid grid-cols-2 gap-5 mt-3">
 
@@ -719,7 +726,28 @@ class: text-sm
    所以判断一套带本体的智能体值不值，不看它有多少概念，看它有几条约束**会真的报错**。
 -->
 
+---
 
+# 本体、语料知识库和LLM在智能体的作用
+
+- **本体(知识图谱)** 负责"**听懂**"和"**查事实**"：把口语归一化成标准概念、判意图、沿因果链/结构/事件取结构化证据。
+- **语料知识库**负责"**补条款**"：从规程/说明书文本里检索最新有效条款，作为答案的出处。
+- **LLM**负责"**说人话**"：只在规则兜底、以及最后把证据组织成自然语言答案时才登场，且**只许照着证据说，不许编造**。
+
+三者的边界由一条硬规则守住：**无证据时直接返回"无法确定"，不调用 LLM**。
+
+---
+class: text-xs
+---
+
+# LLM、本体和语料知识库在智能体的分工对照表
+| 维度 | LLM（大模型） | 本体（ontology.py + 知识图谱） | 语料知识库（documents 表） |
+| --- | --- | --- | --- |
+| **角色定位** | 听和说（理解兜底 + 表达） | 事实与规则的唯一权威底座 | 非结构化条文出处 |
+| **何时用** | ① 意图识别规则未决时兜底<br>② 术语归一化同义词匹配不到时兜底<br>③ 最终把证据组织成答案<br>④ 知识抽取（`kg_upsert_candidate`） | ① 口语→标准概念归一化<br>② 意图/概念路由与工具白名单<br>③ 图谱多跳取证（因果链、结构、事件、资质、环境）<br>④ 阈值规则/安全限值/L3 红线<br>⑤ 工具参数校验（`FaultKey` 等本体类型） | ① 问答取证 `doc_search`<br>② 诊断取证 `doc_search`<br>③ 作为答案 `[n]` 引用的规程条款 |
+| **存储** | — | `ontology.py` 定义 + `kg_entities`/`kg_relations` 两表 | `documents` + `doc_chunks`（含向量） |
+| **能造新内容吗** | 会（故用护栏 + 证据约束 + "不编造"提示） | 不会（写入须过五层校验、默认只进候选区） | 不会（版本化、只取 active） |
+| **典型代码位置** | `llm.stream`（`compose_answer`/`compose_diagnosis_answer`）、`nlu.classify_intent`、`terms.normalize` | `nlu.ontology_route`、`specialists.pattern_evidence`、`tools.defs._kg_query`、`ontology.SAFETY_LIMITS`/`L3_KEYWORDS` | `tools.defs._doc_search` → `documents.search`、`seed_docs.DOCS` |
 
 ---
 
@@ -761,9 +789,10 @@ class: text-sm
 -->
 
 ---
+
 layout: center
 class: text-center
----
+------------------
 
 # 快问：哪种类型，哪种模式
 
@@ -782,8 +811,9 @@ class: text-center
 -->
 
 ---
+
 layout: section
----
+---------------
 
 # 模块 2　FDE × OA 方法论
 
@@ -1015,8 +1045,9 @@ layout: section
 -->
 
 ---
+
 layout: section
----
+---------------
 
 # Lab 1　从业务问题到 CQ
 
@@ -1171,8 +1202,9 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
 -->
 
 ---
+
 layout: default
----
+---------------
 
 # CQ 二、什么叫"写好了"：三条硬判据
 
@@ -1315,8 +1347,9 @@ CQ-04 逼出了把 <code>Account</code> 拆成 <code>FinancialAccount</code> 与
 -->
 
 ---
+
 layout: default
----
+---------------
 
 # CQ 四、模板与自检：照着填，别自由发挥
 
@@ -1476,8 +1509,9 @@ layout: default
 -->
 
 ---
+
 layout: section
----
+---------------
 
 # 模块 3　案例拆解
 
@@ -1691,8 +1725,9 @@ layout: section
 -->
 
 ---
+
 layout: section
----
+---------------
 
 # Lab 2　本体与知识图谱
 
@@ -2043,7 +2078,6 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 <div class="text-sm mt-3">最后一句不能省：先看方案，OA 确认后再让它动手。</div>
 
-
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
 
 ---
@@ -2139,7 +2173,6 @@ def run_all():
 3. test_cq.py
 ```
 
-
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
 
 ---
@@ -2173,9 +2206,10 @@ def run_all():
 
 
 ---
+
 layout: center
 class: text-center
----
+------------------
 
 # 休息 10 分钟
 
@@ -2184,8 +2218,9 @@ class: text-center
 <div class="text-sm opacity-70 mt-6">休息前请确认：CQ 通过率和 SHACL 结果已写上计分板</div>
 
 ---
+
 layout: section
----
+---------------
 
 # Lab 3　RAG、GraphRAG 与工具
 
@@ -2382,8 +2417,9 @@ def parts_for_cause(cause_iri: str):
 -->
 
 ---
+
 class: text-xs
----
+--------------
 
 # Lab 3 给CodeBuddy的提示词： 实现智能体功能
 
@@ -2506,8 +2542,9 @@ ontology_route("WT-023 齿轮箱温高，谁有资质处理，浪高 1.8 米能�
 
 
 ---
+
 layout: section
----
+---------------
 
 # Lab 4　记忆、护栏与人工审核
 
@@ -2654,8 +2691,9 @@ if risk_level(question) >= HIGH:
 -->
 
 ---
+
 class: text-xs
----
+--------------
 
 # Lab 4 给CodeBuddy的提示词： 实现智能体的记忆、护栏与人工审核功能
 
@@ -2783,8 +2821,9 @@ def move(row, to, reviewer=None):
 
 
 ---
+
 layout: section
----
+---------------
 
 # Lab 5　评测验收与复盘
 
@@ -2839,7 +2878,6 @@ layout: section
 ```
 
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
-
 
 ---
 
@@ -2988,8 +3026,9 @@ layout: section
 -->
 
 ---
+
 layout: section
----
+---------------
 
 # 路演与总结
 
@@ -3114,8 +3153,9 @@ layout: section
 <div class="text-sm mt-6">今天练到的：案例 C 的数据脱敏与授权（1）、闸门②如实说明（2、6）、采纳说明（3）、护栏拦截（5）。</div>
 
 ---
+
 layout: section
----
+---------------
 
 # 附：支撑材料
 
@@ -3268,8 +3308,9 @@ python scripts/check_env.py
 </div>
 
 ---
+
 layout: end
----
+-----------
 
 # 谢谢
 
