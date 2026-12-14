@@ -2425,7 +2425,10 @@ class: text-xs
 5. 具有Agent的基本结构。包括任务拆解、工具调用和专业知识库（知识图谱）。
 6. 本体设计模式封装成工具。
 7. 工具参数标注本体类型，再做本体路由。
-
+8.本体管事实，即“是什么、能不能”：把口语归一化成标准概念、做意图与工具路由、在图谱上按多跳方式取证（因果链、设备结构、事件时间线、资质、环境限值）、给出阈值与安全红线、约束工具参数。答案在图里，可追溯。
+9.语料知识库管依据，即“依据哪条”：需要规程原话时调 doc_search（向量+BM25+RRF 混合检索，仅取 active 版本），给出条款、限值与步骤，供答案 [n] 引用。
+10.LLM管表达，即“怎么说”：① 兜底理解——意图规则未决、词表匹配不到时使用，且只能从候选里选，不许造词；② 把检索到的证据组织成分点中文答案；③ 从文档中抽取知识。它不产生事实。
+11.边界：没有证据时就不调用 LLM，直接回答“无法确定”；LLM 只出现在开头理解和结尾表达两端，中间的事实与规则全部来自本体和语料。可记为：本体答“是什么”，语料答“依据哪条”，LLM 答“怎么表述”。
 输出：
 1. 前端界面文件
 2. 后台文件
@@ -2437,9 +2440,7 @@ agent/agent.py     规划 → 工具 → 合成 → 校验
 agent/route.py     练习：本体路由（识别概念 → 候选工具）
 另加：一次带引用的问答记录
 ```
-
-用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
-
+用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md) [带本体的领域智能体提示词](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/README.md#%E5%B8%A6%E6%9C%AC%E4%BD%93%E7%9A%84%E9%A2%86%E5%9F%9F%E6%99%BA%E8%83%BD%E4%BD%93%E6%8F%90%E7%A4%BA%E8%AF%8D)
 ---
 
 # 本体练习一：三个设计模式，三个工具
