@@ -730,20 +730,21 @@ class: text-sm
 
 三者的边界由一条硬规则守住：**无证据时直接返回"无法确定"，不调用 LLM**。
 
-参考 [海上风电运维智能体智能问答工作台](https://github.com/bettermorn/OffshoreWindOnMAgent/blob/main/docs/%E6%99%BA%E8%83%BD%E9%97%AE%E7%AD%94%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E9%97%AE%E7%AD%94%E6%B5%81%E7%A8%8B.md)
+参考 [海上风电运维智能体智能问答工作台的工作流程](https://github.com/bettermorn/OffshoreWindOnMAgent/blob/main/docs/%E6%99%BA%E8%83%BD%E9%97%AE%E7%AD%94%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E9%97%AE%E7%AD%94%E6%B5%81%E7%A8%8B.md)
 
 ---
 class: text-xs
 ---
 
 # LLM、本体和语料知识库在智能体的分工对照表
+
 | 维度 | LLM（大模型） | 本体（ontology.py + 知识图谱） | 语料知识库（documents 表） |
 | --- | --- | --- | --- |
-| **角色定位** | 听和说（理解兜底 + 表达） | 事实与规则的唯一权威底座 | 非结构化条文出处 |
-| **何时用** | ① 意图识别规则未决时兜底<br>② 术语归一化同义词匹配不到时兜底<br>③ 最终把证据组织成答案<br>④ 知识抽取（`kg_upsert_candidate`） | ① 口语→标准概念归一化<br>② 意图/概念路由与工具白名单<br>③ 图谱多跳取证（因果链、结构、事件、资质、环境）<br>④ 阈值规则/安全限值/L3 红线<br>⑤ 工具参数校验（`FaultKey` 等本体类型） | ① 问答取证 `doc_search`<br>② 诊断取证 `doc_search`<br>③ 作为答案 `[n]` 引用的规程条款 |
-| **存储** | — | `ontology.py` 定义 + `kg_entities`/`kg_relations` 两表 | `documents` + `doc_chunks`（含向量） |
-| **能造新内容吗** | 会（故用护栏 + 证据约束 + "不编造"提示） | 不会（写入须过五层校验、默认只进候选区） | 不会（版本化、只取 active） |
-| **典型代码位置** | `llm.stream`（`compose_answer`/`compose_diagnosis_answer`）、`nlu.classify_intent`、`terms.normalize` | `nlu.ontology_route`、`specialists.pattern_evidence`、`tools.defs._kg_query`、`ontology.SAFETY_LIMITS`/`L3_KEYWORDS` | `tools.defs._doc_search` → `documents.search`、`seed_docs.DOCS` |
+| 角色定位 | 听和说（理解兜底 + 表达） | 事实与规则的唯一权威底座 | 非结构化条文出处 |
+| 何时用 | ① 意图识别规则未决时兜底<br>② 术语归一化同义词匹配不到时兜底<br>③ 最终把证据组织成答案<br>④ 知识抽取（`kg_upsert_candidate`） | ① 口语→标准概念归一化<br>② 意图/概念路由与工具白名单<br>③ 图谱多跳取证（因果链、结构、事件、资质、环境）<br>④ 阈值规则/安全限值/L3 红线<br>⑤ 工具参数校验（`FaultKey` 等本体类型） | ① 问答取证 `doc_search`<br>② 诊断取证 `doc_search`<br>③ 作为答案 `[n]` 引用的规程条款 |
+| 存储 | — | `ontology.py` 定义 + `kg_entities`/`kg_relations` 两表 | `documents` + `doc_chunks`（含向量） |
+| 能否造内容| 会（故用护栏 + 证据约束 + "不编造"提示） | 不会（写入须过五层校验、默认只进候选区） | 不会（版本化、只取 active） |
+| 典型代码位置 | `llm.stream`（`compose_answer`/`compose_diagnosis_answer`）、`nlu.classify_intent`、`terms.normalize` | `nlu.ontology_route`、`specialists.pattern_evidence`、`tools.defs._kg_query`、`ontology.SAFETY_LIMITS`/`L3_KEYWORDS` | `tools.defs._doc_search` → `documents.search`、`seed_docs.DOCS` |
 
 ---
 
