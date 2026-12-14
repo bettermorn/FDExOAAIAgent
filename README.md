@@ -2,6 +2,13 @@
 
 FDE，OA本体架构师以及AI Agent
 
+# 本仓库目录结构
+
+1. courseware 课程课件
+2. scripts 带本体智能体项目的脚本文件
+   1. check_env.py  检查环境
+   2. check_ontology.py 检查本体
+
 # 文件检索
 
 1. [实战前工具准备和知识准备](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/%E5%AE%9E%E6%88%98%E5%89%8D%E5%87%86%E5%A4%87.md) [比较使用本体和不使用本体解决问题的方法](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/FDExOAAIAgent.md#%E6%AF%94%E8%BE%83%E4%BD%BF%E7%94%A8%E6%9C%AC%E4%BD%93%E5%92%8C%E4%B8%8D%E4%BD%BF%E7%94%A8%E6%9C%AC%E4%BD%93%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98%E7%9A%84%E6%96%B9%E6%B3%95)  [比较使用本体和不使用本体的智能体](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/FDExOAAIAgent.md#%E6%AF%94%E8%BE%83%E4%BD%BF%E7%94%A8%E6%9C%AC%E4%BD%93%E5%92%8C%E4%B8%8D%E4%BD%BF%E7%94%A8%E6%9C%AC%E4%BD%93%E7%9A%84%E6%99%BA%E8%83%BD%E4%BD%93)
