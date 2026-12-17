@@ -1441,6 +1441,7 @@ layout: default
 ---
 class: text-xs
 ---
+
 # Lab 1-Task 2 给 CodeBuddy 的提示词：生成CQ和Agent设计卡
 
 ```text
@@ -1459,8 +1460,10 @@ docs/oa/下的文件
 参考docs/oa/OA-CQ-v0.1-example.md和docs/oa/Agent-Design-Card-example.md
 输出：
 docs/oa/OA-CQ-v0.1.md 
-docs/oa/Agent-Design-Card.md 
+docs/oa/Agent-Design-Card.md
+```
 ---
+
 
 # 示例对照：Lab 1 四份产出长什么样
 
@@ -2166,7 +2169,7 @@ def run_all():
 
 ---
 
-# Lab 2 Task2 给 CodeBuddy 的提示词：关系类型写成声明，测试CQ覆盖率
+# Lab 2-Task2 给 CodeBuddy 的提示词：关系类型写成声明，测试CQ覆盖率
 
 ```text
 你是本体架构师。任务：将关系类型写成声明，实现测试CQ覆盖率的方法。
