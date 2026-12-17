@@ -6,6 +6,12 @@
 
 [本体入门3: 本体设计模式 以海上风电场运维智能体为例](https://blog.csdn.net/weixin_38575258/article/details/172257306)
 
+[本体入门4: 本体存储查询与映射-CSDN博客](https://blog.csdn.net/weixin_38575258/article/details/172491435)
+
+[本体入门5: 带本体的智能体和不带本体的智能体-CSDN博客](https://blog.csdn.net/weixin_38575258/article/details/172565409)
+
+[本体入门6:语义推理与计算 算出没写下来的话](https://blog.csdn.net/weixin_38575258/article/details/172565234)
+
 [本体入门：让机器真正"读懂"业务的那张底图](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/ontologybasic.md)
 
 [TBox 和 ABox 图案例](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/%E4%B8%A4%E4%B8%AA%E9%A1%B9%E7%9B%AETBox%E4%B8%8EABox%E5%9B%BE.md)
