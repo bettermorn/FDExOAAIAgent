@@ -1439,6 +1439,28 @@ layout: default
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
 
 ---
+class: text-xs
+---
+# Lab 1 给 CodeBuddy 的提示词：生成CQ和Agent设计卡
+
+```text
+你是一个本体架构师，设计OA-CQ-v0.1.md 和 Agent-Design-Card.md
+背景：
+CQ是指本体建好之后，必须能回答的业务问题。
+CQ需要满足以下判据
+判据一：原子化——一个问题只问一件事
+判据二：可机答——写得出"答案长什么样"
+判据三：可追溯——说得出它为哪条业务诉求服务
+判据四：覆盖——关键诉求不遗漏
+CQ包括七个字段，编号、问题、所属范围、答案形态、验收标准、来源、现状。
+参考文件：
+docs/oa/下的文件
+要求：
+参考docs/oa/OA-CQ-v0.1-example.md和docs/oa/Agent-Design-Card-example.md
+输出：
+docs/oa/OA-CQ-v0.1.md 
+docs/oa/Agent-Design-Card.md 
+---
 
 # 示例对照：Lab 1 四份产出长什么样
 
@@ -2055,7 +2077,7 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 # Lab 2 给 CodeBuddy 的提示词：生成本体
 
 ```text
-你是本项目的本体架构师助手。请阅读 docs/oa/OA-CQ-v0.1.md 和 OA-Glossary-Draft.md。
+你是本体架构师。请阅读 docs/oa/OA-CQ-v0.1.md 和 OA-Glossary-Draft.md。
 1) 在 ontology/ontology.ttl 用 OWL 2（Turtle）定义回答这些 CQ 所需的最小概念层：
    类、对象属性（含 domain/range）、数据属性，每个都带中文 rdfs:label 和 rdfs:comment；
 2) 只承载语义，不建模流程步骤；不服务任何 CQ 的类不要建；
@@ -2147,15 +2169,13 @@ def run_all():
 # Lab 2 给 CodeBuddy 的提示词：关系类型写成声明，测试CQ覆盖率
 
 ```text
-你是本项目的本体架构师助手。
-任务：将关系类型写成声明，实现测试CQ覆盖率的方法。
+你是本体架构师。任务：将关系类型写成声明，实现测试CQ覆盖率的方法。
 参考项目仓库：
 1. https://github.com/bettermorn/OffshoreWindOnMAgent
 2. https://github.com/bettermorn/TCMRxAgent
 要求：
 1. 在ontology.py 文件增加check_relation方法，写入前拦截、报错说明、生成SHACL形状。
 2. 在cq.py 文件实现 run_all方法，检查CQ覆盖率。
-
 输出：
 修改后的文件
 1. ontology.py
@@ -2411,7 +2431,7 @@ class: text-xs
 # Lab 3 给CodeBuddy的提示词： 实现智能体功能
 
 ```text
-你是本项目的智能体实现助手。任务：根据本项目 ontology目录下的代码、docs/oa下的文档、 corpus/ 专业语料文档。实现一个带本体的智能体Web应用。
+你是智能体架构师。任务：根据本项目 ontology目录下的代码、docs/oa下的文档、 corpus/ 专业语料文档。实现一个带本体的智能体Web应用。
 参考项目仓库：1. https://github.com/bettermorn/OffshoreWindOnMAgent 2. https://github.com/bettermorn/TCMRxAgent
 要求：
 1. Python，前端 React、后台Nodejs、数据库 PostgreSQL以及必要的向量数据库。
@@ -2678,7 +2698,7 @@ class: text-xs
 # Lab 4 给CodeBuddy的提示词： 实现智能体的记忆、护栏与人工审核功能
 
 ```text
-你是本项目的智能体实现助手。
+你是智能体实现架构师。
 任务：
 根据已经生成的带本体的智能体Web应用。实现智能体的记忆、护栏与人工审核功能。
 参考项目仓库：
@@ -2840,7 +2860,7 @@ layout: section
 # Lab 5 给CodeBuddy的提示词： 生成评测文件
 
 ```text
-你是本项目的本体架构师助手。
+你是本体架构师。
 任务：
 根据CQ、本体和智能体文件生成评测文件，并评测验收与复盘。
 参考项目仓库：
