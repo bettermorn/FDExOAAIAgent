@@ -1418,7 +1418,7 @@ layout: default
 
 ---
 
-# Lab 1 给 CodeBuddy 的提示词：抽术语
+# Lab 1-Task 1 给 CodeBuddy 的提示词：抽术语
 
 ```text
 你是一个本体架构师，请阅读 corpus/ 下的文档和 docs/oa/interview-notes.md。
@@ -1441,7 +1441,7 @@ layout: default
 ---
 class: text-xs
 ---
-# Lab 1 给 CodeBuddy 的提示词：生成CQ和Agent设计卡
+# Lab 1-Task 2 给 CodeBuddy 的提示词：生成CQ和Agent设计卡
 
 ```text
 你是一个本体架构师，设计OA-CQ-v0.1.md 和 Agent-Design-Card.md
@@ -2074,7 +2074,7 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 ---
 
-# Lab 2 给 CodeBuddy 的提示词：生成本体
+# Lab 2-Task1 给 CodeBuddy 的提示词：生成本体
 
 ```text
 你是本体架构师。请阅读 docs/oa/OA-CQ-v0.1.md 和 OA-Glossary-Draft.md。
@@ -2166,7 +2166,7 @@ def run_all():
 
 ---
 
-# Lab 2 给 CodeBuddy 的提示词：关系类型写成声明，测试CQ覆盖率
+# Lab 2 Task2 给 CodeBuddy 的提示词：关系类型写成声明，测试CQ覆盖率
 
 ```text
 你是本体架构师。任务：将关系类型写成声明，实现测试CQ覆盖率的方法。
