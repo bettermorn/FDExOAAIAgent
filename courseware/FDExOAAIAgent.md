@@ -2431,7 +2431,7 @@ def parts_for_cause(cause_iri: str):
 class: text-xs
 ---
 
-# Lab 3 给CodeBuddy的提示词： 实现智能体功能
+# Lab 3-Task 1 给CodeBuddy的提示词： 实现智能体功能
 
 ```text
 你是智能体架构师。任务：根据本项目 ontology目录下的代码、docs/oa下的文档、 corpus/ 专业语料文档。实现一个带本体的智能体Web应用。
@@ -2458,8 +2458,18 @@ agent/route.py     练习：本体路由（识别概念 → 候选工具）
 另加：一次带引用的问答记录
 ```
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md) [带本体的领域智能体提示词](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/README.md#%E5%B8%A6%E6%9C%AC%E4%BD%93%E7%9A%84%E9%A2%86%E5%9F%9F%E6%99%BA%E8%83%BD%E4%BD%93%E6%8F%90%E7%A4%BA%E8%AF%8D)
+
 ---
 
+# Lab 3-Task 2 给CodeBuddy的提示词： 接入真实的API_KEY
+
+```text
+你是智能体架构师。config.env已接入DEEPSEEK_API_KEY
+1. 调整代码。
+2. 根据最新代码更新README.md文件。
+3. 在README.md中说明LLM，本体以及知识图谱和语料知识库在智能体的作用。
+```
+---
 # 本体练习一：三个设计模式，三个工具
 
 ```sparql
