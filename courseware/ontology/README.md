@@ -12,6 +12,14 @@
 
 [本体入门6:语义推理与计算 算出没写下来的话](https://blog.csdn.net/weixin_38575258/article/details/172565234)
 
+[本体入门7: 本体对齐与融合](https://blog.csdn.net/weixin_38575258/article/details/172840971)
+
+[本体入门8:数据治理与语义集成 把本体锚进既有体系](https://blog.csdn.net/weixin_38575258/article/details/172892912)
+
+[本体入门9:知识图谱工程 把模式填成实例](https://blog.csdn.net/weixin_38575258/article/details/172893336)
+
+[本体入门10:语义应用与智能体 本体约束下的确定性编排](https://blog.csdn.net/weixin_38575258/article/details/172893846)
+
 [D7_本体对齐与融合.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/D7_%E6%9C%AC%E4%BD%93%E5%AF%B9%E9%BD%90%E4%B8%8E%E8%9E%8D%E5%90%88.md)
 [D8_数据治理与语义集成.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/D8_%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86%E4%B8%8E%E8%AF%AD%E4%B9%89%E9%9B%86%E6%88%90.md)
 [D9_知识图谱工程.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/D9_%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E5%B7%A5%E7%A8%8B.md)
