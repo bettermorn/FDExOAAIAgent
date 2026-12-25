@@ -1424,7 +1424,7 @@ layout: default
 
 ---
 
-# 准备工作 建立项目结构
+# 准备工作 建立项目结构 给CodeBuddy的提示词
 
 ```text
 
