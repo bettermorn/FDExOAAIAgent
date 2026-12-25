@@ -562,7 +562,7 @@ class: text-xs
 
 
 ---
-layout: default
+class: text-xs
 ---
 
 # 海上风电场运维智能体Agent的类型：按"下一步由谁决定"分
@@ -607,7 +607,7 @@ layout: default
 -->
 
 ---
-layout: default
+class: text-sm
 ---
 
 # 比较使用本体和不使用本体解决问题的方法
@@ -1415,6 +1415,49 @@ layout: default
 四个坑按出现频率排：坑 1 和坑 4 最常见。
 最后强调：这份东西是要签字进合同的，不是草稿。
 -->
+
+---
+
+# 准备工作 建立项目结构
+
+```text
+
+根据以下结构构建项目。
+
+domain-agent-starter/
+├── docs/oa/            # OA-* 交付物，也是 CodeBuddy 的上下文
+├── corpus/             # 行业文档（RAG 语料）
+├── ontology/           # ontology.ttl  shapes.ttl  data.ttl  queries.rq
+├── agent/
+│   ├── kg.py           # 图谱加载、子图扩展、查询工具
+│   ├── rag.py          # 切块、混合检索、RRF、子图序列化
+│   ├── memory.py       # 工作记忆、逐轮记录、长期记忆
+│   ├── guardrails.py   # 输入输出护栏、风险分级
+│   ├── tools.py        # 工具注册表（白名单）
+│   └── agent.py        # 规划 → 工具 → 合成 → 校验
+├── eval/               # golden.jsonl  run_eval.py
+├── scripts/            # check_env.py  check_ontology.py
+└── README.md
+
+注意：
+
+文件为空文件即可，不要写内容。
+
+```
+
+
+---
+layout: center
+class: text-center
+---
+
+# 开始访谈
+
+将录音文件转为 interview-notes.md
+
+参考 [访谈模板_简版.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/%E8%AE%BF%E8%B0%88%E6%A8%A1%E6%9D%BF_%E7%AE%80%E7%89%88.md)
+
+
 
 ---
 
