@@ -1346,7 +1346,7 @@ CQ-04 逼出了把 <code>Account</code> 拆成 <code>FinancialAccount</code> 与
 -->
 
 ---
-layout: default
+class: text-sm
 ---
 
 # CQ 四、模板与自检：照着填，别自由发挥
@@ -1355,7 +1355,7 @@ layout: default
 
 <div>
 
-<div class="text-sm font-bold mb-1">CQ 模板（五个字段，缺一不可）</div>
+<div class="text-sm font-bold mb-1">CQ 模板（七个字段，缺一不可）</div>
 
 <div class="text-xs">
 
@@ -1364,9 +1364,11 @@ layout: default
 | ------------ | -------------------- | ------------------------------------ |
 | 编号         | CQ-01 起，不复用     | CQ-02                                |
 | 问题         | 一句话，只问一件事   | 这些实体间的控股链是什么？           |
-| 期望答案形态 | 五种里选一种         | 关系链                               |
-| 验收方式     | 跑什么、看到什么算过 | 查<code>hasControl</code> 返回完整链 |
+| 所属范围 | 落到一个调研模块 / 图的一层，只能填一个      | 控股关系                                  |
+| 答案形态 | 五种里选一种         | 关系链                               |
+| 验收标准     | 跑什么、看到什么算过 | 查<code>hasControl</code> 返回完整链 |
 | 来源         | 哪次调研 / 哪个根因  | 控股关系缺失                         |
+| 现状     | 四态选一：已支持 / 部分支持 / 不支持 / 待验证，后面跟一句证据 | 部分支持，2 层以上链查询无返回            |
 
 </div>
 
