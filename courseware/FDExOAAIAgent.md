@@ -790,12 +790,12 @@ layout: center
 class: text-center
 ---
 
-
-
 # 快问：哪种类型，哪种模式
 <div class="text-left mt-6">
 1. 查《电力安全工作规程》里"两票三制"的具体条款
+
 2. 查明日风速与负荷预测，并自动生成风电场检修工单派发到班组
+
 3. 自动审批并执行所有电网倒闸操作
 </div>
 <div class="mt-8 text-sm opacity-70">举手回答，每题 20 秒</div>
