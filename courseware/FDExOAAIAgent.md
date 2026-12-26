@@ -37,7 +37,10 @@ lineNumbers: false
 
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
 
+
 </div>
+
+**说明：本课程提供了开发智能体的所有提示词，但掌握本体架构师能力还需要学习本体基本概念和智能体专业知识，不能认为零代码就能成为本体架构师**
 
 <!--
 讲师备注：一句话带过，强调动手时间超过一半。
