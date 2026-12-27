@@ -2135,13 +2135,12 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 ```text
 你是本体架构师。请阅读 docs/oa/OA-CQ-v0.1.md 和 OA-Glossary-Draft.md。
-1) 在 ontology/ontology.ttl 用 OWL 2（Turtle）定义回答这些 CQ 所需的最小概念层：
-   类、对象属性（含 domain/range）、数据属性，每个都带中文 rdfs:label 和 rdfs:comment；
+1) 在 ontology/ontology.ttl 用 OWL 2（Turtle）定义回答这些 CQ 所需的最小概念层：类、对象属性（含 domain/range）、数据属性，每个都带中文 rdfs:label 和 rdfs:comment；
 2) 只承载语义，不建模流程步骤；不服务任何 CQ 的类不要建；
 3) 类名用 UpperCamelCase，属性名用 lowerCamelCase，统一前缀；
-4) 生成 ontology/queries.rq，每条 CQ 对应一条 SPARQL，并用注释标明 CQ 编号；
-5) 写 scripts/check_ontology.py：用 rdflib 加载本体和 data.ttl，
-   用 pyshacl 按 shapes.ttl 校验，再逐条执行 queries.rq，打印每条 CQ 的命中行数。
+4) 生成 ontology/data.ttl;
+5) 生成 ontology/queries.rq，每条 CQ 对应一条 SPARQL，并用注释标明 CQ 编号；
+6) 写 scripts/check_ontology.py：用 rdflib 加载本体和 data.ttl，用 pyshacl 按 shapes.ttl 校验，再逐条执行 queries.rq，打印每条 CQ 的命中行数。
 先给出方案，等我确认后再写文件。
 ```
 
