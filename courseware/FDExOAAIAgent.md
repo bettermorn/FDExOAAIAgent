@@ -2,7 +2,7 @@
 theme: default
 title: FDE × 本体架构师实战培训
 info: |
-  4 小时实战 Workshop：用 CodeBuddy 开发一个带本体的行业知识智能体
+  4 小时实战 Workshop：用 WorkBuddy Code IDE(CodeBuddy)开发一个带本体的行业知识智能体
 class: text-center
 transition: slide-left
 lineNumbers: false
@@ -383,7 +383,7 @@ flowchart LR
 
 ---
 
-# 这个任务适合做成智能体吗
+# 这个任务适合做成智能体吗？
 
 <div class="grid grid-cols-5 gap-6">
 <div class="col-span-2 text-sm">
