@@ -282,6 +282,9 @@ domain-agent-starter/
 ```
 
 <div class="text-sm mt-2">骨架里只放函数签名和注释；每个 Lab 结束有存档分支 <code>lab1-done</code> … <code>lab4-done</code>，落后的组切过去继续。</div>
+
+参考 https://github.com/bettermorn/domain-agent-starter
+
 ---
 
 # 计分板：全程只看四个数
