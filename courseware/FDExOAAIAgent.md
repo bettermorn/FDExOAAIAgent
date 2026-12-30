@@ -737,7 +737,8 @@ class: text-sm
 # 本体智能体的适用和不适用场景
 
 <div class="text-[0.86em] opacity-70 -mt-2 mb-2">  
-适用于四种特征：术语有歧义 · 答案要追责 · 操作有红线 · 知识持续积累  
+- 适用于四种特征：术语有歧义 · 答案要追责 · 操作有红线 · 知识持续积累  
+- 范围：高频、反复发生、回答错了要出事
 </div>
 
 <div class="grid grid-cols-2 gap-4 text-[0.72em] leading-relaxed">
