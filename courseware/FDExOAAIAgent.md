@@ -737,7 +737,7 @@ class: text-sm
 # 本体智能体：适用，不适用
 
 <div class="text-[0.86em] opacity-70 -mt-2 mb-2">  
-判据不看模型多聪明，看**错一次的代价**有多大：术语有歧义 · 答案要追责 · 操作有红线 · 知识持续积累  
+适用于：术语有歧义 · 答案要追责 · 操作有红线 · 知识持续积累  
 </div>
 
 <div class="grid grid-cols-2 gap-4 text-[0.72em] leading-relaxed">
@@ -758,11 +758,11 @@ class: text-sm
 
 **不该上：四类特征，占一条就别硬上**
 
-- 问题不对路：一次性分析、开放域问答、生成创作、预测优化、步骤未知的任务
-- 知识基础不牢：概念未定、术语无歧义、数据不可靠（时钟漂 12 分钟）、只适合 RAG 的条文查询
-- 无人维护、不接流程：约束全写了，没有一条会真的报错
-- 责任不匹配：错一次代价低；要求全自动；没有签字位
-- 成本不划算：一个故障族要 6 条问句 + 6 条查询 + 6 条约束 + 业务方签字
+- 问题类型不对路：一次性分析、开放域问答、生成创作、预测优化、步骤未知的任务、要做价值取舍的决策
+- 知识基础不牢：概念未定、术语无歧义、数据不可靠（时钟漂 12 分钟）、只适合 RAG 的条文查询、知识建了无人维护无人治理
+- 风险与责任不匹配：错一次代价低；要求全自动；责任无法归属没有签字位
+- 成本与收益-建模成本高于收益：建模很贵、低频长尾问题
+详细查看 [本体智能体不适合哪些场景](https://github.com/bettermorn/FDExOAAIAgent/blob/main/README.md#4-%E6%9C%AC%E4%BD%93%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8D%E9%80%82%E5%90%88%E5%93%AA%E4%BA%9B%E5%9C%BA%E6%99%AF)
 
 </div>
 
@@ -799,8 +799,6 @@ class: text-sm
 .warn { border-left: 4px solid #d97706; background: #d9770612; padding: 0.5em 0.8em; border-radius: 4px; }  
 .stmt { border-top: 2px solid #0f766e; border-bottom: 2px solid #0f766e; padding: 0.45em 0; line-height: 1.55; }  
 </style>
-
-
 
 
 ---
