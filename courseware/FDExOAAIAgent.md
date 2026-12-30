@@ -768,24 +768,11 @@ class: text-sm
 
 </div>
 
-<div class="grid grid-cols-2 gap-4 text-[0.68em] mt-2 opacity-85">
-
 <div>
-
-**智慧层不归它拍板**：浪高 1.8 m、窗口剩 4 小时，抢修还是等下周？给两个方案加各自代价，留签字位。
-
-</div>
-
-<div>
-
 **动手前三问**：错一次赔多少 · 谁签字 · 谁维护。答不上来就先放着。
 
 </div>
 
-</div>
-
-<div class="stmt text-[0.82em] mt-2" style="margin-top:.55em">  
-分层是给不同的活配不同的工具，不排座次。现场九成请求止于数据层与信息层；硬塞给知识层，更慢、更不准，还多一份维护负担。  
 </div>
 
 <style>  
