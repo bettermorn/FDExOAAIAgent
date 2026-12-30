@@ -330,7 +330,9 @@ flowchart LR
     F --> P
 ```
 
-想了解原理，请查看 台大李宏毅讲 AI Agent原理  https://www.bilibili.com/video/BV1RQwJzKEMz
+想了解原理，请查看 台大李宏毅讲 AI Agent原理  
+视频 https://www.bilibili.com/video/BV1RQwJzKEMz
+课件 https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php
 
 
 
@@ -460,7 +462,7 @@ flowchart LR
 
 </div>
 
-<div class="mt-3 text-xs opacity-70">项目均在 <code>bettermorn/AIAgent</code> 仓库的 <code>code/</code> 下，课后自学入口。</div>
+<div class="mt-3 text-xs opacity-70">项目均在 <code>GitHub bettermorn/AIAgent</code> 仓库的 <code>code/</code> 下，课后自学入口。</div>
 
 <!--
 讲师备注：2 分钟，3 小时版本跳过此页留作课后阅读。
@@ -707,13 +709,13 @@ class: text-sm
 
 <div class="tip">
 
-**最硬的一处不是提示词，是工具表。** 安全边界靠"表里没有那个工具"实现，而不是靠求模型克制。
+**最硬的是工具表，不是提示词。** 安全边界靠"表里没有那个工具"实现，而不是靠求模型克制。
 
 </div>
 
 <div class="warn">
 
-**但本体不是免费的。** 建模要人，维护要流程。这个仓库里参数更新有门禁和灰度，抽取质量的评估却恒返 0——**有本体，不等于有治理**。
+**本体不是免费的。** 建模要人，维护要流程。这个仓库里参数更新有门禁和灰度，抽取质量的评估却恒返 0——**有本体，不等于有治理**。
 
 </div>
 
@@ -731,6 +733,8 @@ class: text-sm
 -->
 
 ---
+layout: two-cols
+---
 
 # 本体、语料知识库和LLM在智能体的作用
 
@@ -741,6 +745,31 @@ class: text-sm
 三者的边界由一条硬规则守住：**无证据时直接返回"无法确定"，不调用 LLM**。
 
 参考 [海上风电运维智能体智能问答工作台的工作流程](https://github.com/bettermorn/OffshoreWindOnMAgent/blob/main/docs/%E6%99%BA%E8%83%BD%E9%97%AE%E7%AD%94%E5%B7%A5%E4%BD%9C%E5%8F%B0-%E9%97%AE%E7%AD%94%E6%B5%81%E7%A8%8B.md)
+
+::right::
+
+```mermaid{size: 0.5}
+flowchart TD
+    Q["一个业务请求：要不要上本体智能体？"] --> G1{"术语有歧义？<br/>要跨系统对齐"}
+    G1 -- "否" --> X1["不需要本体<br/>直接查库 / 普通检索"]
+    G1 -- "是" --> G2{"答案要追责？<br/>错了有人问凭什么"}
+    G2 -- "否" --> X2["溯源是多余成本<br/>重问一句就行"]
+    G2 -- "是" --> G3{"操作有红线？<br/>限值、作业票、资质"}
+    G3 -- "否" --> X3["规则引擎 + 提示词<br/>就够用"]
+    G3 -- "是" --> G4{"知识持续积累？<br/>有人签字、有人维护"}
+    G4 -- "否" --> X4["手册很快过期<br/>建了也白建"]
+    G4 -- "是" --> OK["适合试一个窄切口<br/>高频、反复、错了要出事"]
+    OK --> G5{"三问能答上？<br/>赔多少 / 谁签字 / 谁维护"}
+    G5 -- "答不上来" --> NO["暂不适用"]
+    G5 -- "答得上来" --> YES["立项：一个故障族先跑通"]
+
+    classDef gate fill:#e0f2fe,stroke:#0369a1,stroke-width:1.5px
+    classDef no fill:#fee2e2,stroke:#b91c1c,stroke-width:1.5px
+    classDef ok fill:#dcfce7,stroke:#15803d,stroke-width:1.5px
+    class G1,G2,G3,G4,G5 gate
+    class X1,X2,X3,X4,NO no
+    class OK,YES ok
+```
 
 ---
 class: text-xs
