@@ -748,7 +748,7 @@ layout: two-cols
 
 ::right::
 
-```mermaid{size: 0.5}
+```mermaid{scale: 0.5}
 flowchart TD
     Q["一个业务请求：要不要上本体智能体？"] --> G1{"术语有歧义？<br/>要跨系统对齐"}
     G1 -- "否" --> X1["不需要本体<br/>直接查库 / 普通检索"]
