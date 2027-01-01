@@ -52,8 +52,9 @@ ontology/data.ttl                 实例数据，含 1 条故意放的坏数据
 ontology/queries.rq               每条 CQ 对应一条 SPARQL
 docs/oa/OA-Scope-v0.1.md          范围说明：建了什么，故意不建什么
 docs/oa/OA-Validation-v0.1.md     校验与 CQ 命中记录
-agent/ontology.py            关系类型约束声明
-tests/test_cq.py                  CQ 回归清单
+ontology.py                       关系类型约束声明
+cq.py                             能力问句覆盖率检查
+tests/test_cq.py                  CQ 回归测试清单
 ```
 
 ---
@@ -122,9 +123,9 @@ agent/guardrails.py    输入输出护栏、风险分级
 ```text
 eval/golden.jsonl          10–15 题，六类题型
 eval/result.md             达标率与失败题逐条原因
-OA-Adoption-Guide.md       采纳说明
-OA-AssetLib.md             复用清单
-OA-Roadmap.md              演进路线
+docs/oa/OA-Adoption-Guide.md       采纳说明
+docs/oa/OA-AssetLib.md             复用清单
+docs/oa/OA-Roadmap.md              演进路线
 ```
 
 ---
