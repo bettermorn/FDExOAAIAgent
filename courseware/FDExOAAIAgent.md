@@ -887,14 +887,24 @@ class: text-center
 ---
 
 # 快问：哪种类型，哪种模式
-<div class="text-left mt-6">
+<div class="text-left mt-6 space-y-4">
+
+<div>
 1. 查《电力安全工作规程》里"两票三制"的具体条款
-
-2. 查明日风速与负荷预测，并自动生成风电场检修工单派发到班组
-
-3. 自动审批并执行所有电网倒闸操作
+<div v-click class="text-sm opacity-80 mt-1">→ 被动响应型 + RAG Agent</div>
 </div>
-<div class="mt-8 text-sm opacity-70">举手回答，每题 20 秒</div>
+
+<div>
+2. 查明日风速与负荷预测，并自动生成风电场检修工单派发到班组
+<div v-click class="text-sm opacity-80 mt-1">→ 任务执行型 + 工具调用</div>
+</div>
+
+<div>
+3. 自动审批并执行所有电网倒闸操作
+<div v-click class="text-sm opacity-80 mt-1">→ 不适合完全自动化：规则引擎 + 智能体辅助 + Human-in-the-Loop</div>
+</div>
+
+</div>
 <!--
 讲师备注：1 分钟。参考答案：1 被动响应型 + RAG Agent；2 任务执行型 + 工具调用；3 不适合完全自动化，用规则引擎 + 智能体辅助 + Human-in-the-Loop。
 
