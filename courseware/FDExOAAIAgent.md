@@ -2329,11 +2329,17 @@ def run_all():
 要求：
 1. 在ontology.py 文件增加check_relation方法，写入前拦截、报错说明、生成SHACL形状。
 2. 在cq.py 文件实现 run_all方法，检查CQ覆盖率。
+3. 输出 docs/oa/OA-Scope-v0.1.md，说明本体范围，包括建了什么，故意不建什么。
+4. 输出 docs/oa/OA-Validation-v0.1.md，记录校验与 CQ 命中记录
+
 输出：
 修改后的文件
 1. ontology.py
 2. cq.py
 3. test_cq.py
+生成的文件
+4. docs/oa/OA-Scope-v0.1.md
+5. docs/oa/OA-Validation-v0.1.md
 ```
 
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
