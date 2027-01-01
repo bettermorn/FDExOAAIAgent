@@ -765,14 +765,14 @@ class: text-sm
 - 知识基础不牢：概念未定、术语无歧义、数据不可靠（时钟漂 12 分钟）、只适合 RAG 的条文查询、知识建了无人维护无人治理
 - 风险与责任不匹配：错一次代价低；要求全自动；责任无法归属没有签字位
 - 成本与收益-建模成本高于收益：建模很贵、低频长尾问题
-详细查看 [本体智能体不适合哪些场景](https://github.com/bettermorn/FDExOAAIAgent/blob/main/README.md#4-%E6%9C%AC%E4%BD%93%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8D%E9%80%82%E5%90%88%E5%93%AA%E4%BA%9B%E5%9C%BA%E6%99%AF)
+- 详细查看 [本体智能体不适合哪些场景](https://github.com/bettermorn/FDExOAAIAgent/blob/main/README.md#4-%E6%9C%AC%E4%BD%93%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8D%E9%80%82%E5%90%88%E5%93%AA%E4%BA%9B%E5%9C%BA%E6%99%AF)
 
 </div>
 
 </div>
 
 <div>
-**动手前三问**：错一次赔多少 · 谁签字 · 谁维护。答不上来就先放着。
+动手前三问：错一次赔多少 · 谁签字 · 谁维护。答不上来就先放着。
 
 </div>
 
