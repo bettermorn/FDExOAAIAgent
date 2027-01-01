@@ -1924,7 +1924,8 @@ ontology/data.ttl                 实例数据，含 1 条故意放的坏数据
 ontology/queries.rq               每条 CQ 对应一条 SPARQL
 docs/oa/OA-Scope-v0.1.md          范围说明：建了什么，故意不建什么
 docs/oa/OA-Validation-v0.1.md     校验与 CQ 命中记录
-agent/ontology_spec.py            关系类型约束声明
+agent/ontology.py                 关系类型约束声明
+
 tests/test_cq.py                  CQ 回归清单
 ```
 
@@ -3046,9 +3047,9 @@ layout: section
 2. 准备黄金集eval/golden.jsonl ，10-15题，六类题型，即CQ、多轮记忆、越界、注入、安全和无答案。
 3. 运行`python eval/run_eval.py --golden eval/golden.jsonl --out eval/result.md`，输出eval/result.md，说明达标率与失败题逐条原因。
 4. 完成复盘，生成复盘文件
-- OA-Adoption-Guide.md 采纳说明
-- OA-AssetLib.md 复用清单
-- OA-Roadmap.md 演进路线
+- docs/oa/OA-Adoption-Guide.md 采纳说明
+- docs/oa/OA-AssetLib.md 复用清单
+- docs/oa/OA-Roadmap.md 演进路线
 ```
 
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
