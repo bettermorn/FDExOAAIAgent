@@ -59,12 +59,12 @@ tests/test_cq.py                  CQ 回归测试清单
 
 ---
 
-## Lab 3　构建本体智能体：RAG、GraphRAG 与工具
+## Lab 3　构建本体智能体：RAG、GraphRAG、工具与本体路由
 
 **40 分钟 · Develop**
 
 - **目标**：让智能体对真实业务问题给出带依据的回答。
-- **输入**：Lab 2 的图谱与查询、`corpus/` 文档。
+- **输入**：Lab 2 的本体与查询、`corpus/` 文档。
 - **步骤**
   1. 微讲：向量 RAG 与 GraphRAG 各找什么
   2. 文档检索：切块；向量与关键词两路，RRF 融合
