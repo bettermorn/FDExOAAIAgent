@@ -3343,7 +3343,7 @@ layout: section
 ```text
 domain-agent-starter/
 ├── docs/oa/            # OA-* 交付物，也是 WorkBuddy Code 的上下文
-├── corpus/             # 行业文档（RAG 语料）
+├── corpus/             # 行业文档（知识库 语料）
 ├── ontology/           # ontology.ttl  shapes.ttl  data.ttl  queries.rq
 ├── agent/
 │   ├── kg.py           # 图谱加载、子图扩展、查询工具
