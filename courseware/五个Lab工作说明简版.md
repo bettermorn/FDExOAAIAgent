@@ -52,7 +52,7 @@ ontology/data.ttl                 实例数据，含 1 条故意放的坏数据
 ontology/queries.rq               每条 CQ 对应一条 SPARQL
 docs/oa/OA-Scope-v0.1.md          范围说明：建了什么，故意不建什么
 docs/oa/OA-Validation-v0.1.md     校验与 CQ 命中记录
-agent/ontology_spec.py            关系类型约束声明
+agent/ontology.py            关系类型约束声明
 tests/test_cq.py                  CQ 回归清单
 ```
 
