@@ -224,7 +224,7 @@ layout: section
 
 ### MVD 六要素
 
-Minimum Viable Deployment 最小可行部署，MVD
+MVD（Minimum Viable Deployment，最小可行部署）
 
 <v-clicks>
 
@@ -771,8 +771,6 @@ class: text-sm
 
 <div>
 **动手前三问**：错一次赔多少 · 谁签字 · 谁维护。答不上来就先放着。
-
-</div>
 
 </div>
 
@@ -2240,7 +2238,7 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 2) 只承载语义，不建模流程步骤；不服务任何 CQ 的类不要建；
 3) 类名用 UpperCamelCase，属性名用 lowerCamelCase，统一前缀；
 4) 生成 ontology/data.ttl，包含实例数据，含1条故意放的坏数据；
-5）生成 ontology/shape.ttl，实现约束；
+5) 生成 ontology/shapes.ttl，实现约束；
 6) 生成 ontology/queries.rq，每条 CQ 对应一条 SPARQL，并用注释标明 CQ 编号；
 7) 写 scripts/check_ontology.py：用 rdflib 加载本体和 data.ttl，用 pyshacl 按 shapes.ttl 校验，再逐条执行 queries.rq，打印每条 CQ 的命中行数。
 先给出方案，等我确认后再写文件。
