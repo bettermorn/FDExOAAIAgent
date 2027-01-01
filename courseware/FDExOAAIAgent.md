@@ -104,7 +104,7 @@ layout: two-cols
 | ------------------- | -------------------------------------------------------- |
 | 做 MVD，不做 PoC    | 窄切口，有时间上限、验收指标、过关或终止标准；用真实材料 |
 | D8 是流程外壳       | 五个 Lab 按 D8 八步排序；CQ 驱动是内层建模方法           |
-| 每个 Lab 都有交付物 | 沿用`OA-*` 命名，放进仓库，同时作为 CodeBuddy 的上下文   |
+| 每个 Lab 都有交付物 | 沿用`OA-*` 命名，放进仓库，同时作为 WorkBuddy Code 的上下文   |
 | 三道验收闸门        | 业务指标 → 验收指标 → ROI，没过闸门不进下一步          |
 | 人机协同            | 本体和知识的变更必须有人审核（OMBOK 铁律三）             |
 | 微讲 + 动手         | 每个 Lab 开头 2–4 分钟只讲这一步要用的概念              |
@@ -170,7 +170,7 @@ layout: two-cols
 | 角色               | 职责                            | 对应能力                      |
 | ------------------ | ------------------------------- | ----------------------------- |
 | 业务方（扮演客户） | 回答访谈、确认 CQ、当验收裁判   | 真实业务方做裁判是 MVD 的要求 |
-| FDE                | 驱动 CodeBuddy 写代码、跑通闭环 | 工程通才、主人翁意识          |
+| FDE                | 驱动 WorkBuddy Code 写代码、跑通闭环 | 工程通才、主人翁意识          |
 | OA                 | 负责术语、CQ、本体和约束        | 业务翻译、语义建模            |
 | 评测官             | 维护黄金集、跑评测、如实记录    | 评估体系、诚实报告            |
 
@@ -245,7 +245,7 @@ Minimum Viable Deployment 最小可行部署，MVD
 
 1. 3–4 人成组，选一条案例
 2. 分配四个角色：业务方、FDE、OA、评测官
-3. 用 CodeBuddy 打开起步仓库
+3. 用 WorkBuddy Code 打开起步仓库
 4. 运行环境检查
 
 ```bash
@@ -266,7 +266,7 @@ python scripts/check_env.py
 
 ```text
 domain-agent-starter/
-├── docs/oa/            # OA-* 交付物，也是 CodeBuddy 的上下文
+├── docs/oa/            # OA-* 交付物，也是 WorkBuddy Code 的上下文
 ├── corpus/             # 行业文档（RAG 语料）
 ├── ontology/           # ontology.ttl  shapes.ttl  data.ttl  queries.rq
 ├── agent/
@@ -1188,7 +1188,7 @@ docs/oa/Agent-Design-Card.md      智能体设计卡
    - 你每天被问得最多的问题是什么
    - 答错的后果是什么
    - 现在靠什么查
-3. **术语与冲突（5 分钟）**：CodeBuddy 抽术语初表，人工标出至少 2 处冲突
+3. **术语与冲突（5 分钟）**：WorkBuddy Code 抽术语初表，人工标出至少 2 处冲突
 4. **CQ 与设计卡（5 分钟）**：写 5–8 条 CQ，每条带验收标准，输出docs/oa/OA-CQ-v0.1.md；填设计六项 docs/oa/Agent-Design-Card.md
 5. **闸门①（2 分钟）**：业务方逐条确认 CQ，签字后才能进 Lab 2
 
@@ -1522,14 +1522,14 @@ class: text-sm
 
 ---
 
-# 准备工作 建立项目结构 给CodeBuddy的提示词
+# 准备工作 建立项目结构 给WorkBuddy Code的提示词
 
 ```text
 
 根据以下结构构建项目。
 
 domain-agent-starter/
-├── docs/oa/            # OA-* 交付物，也是 CodeBuddy 的上下文
+├── docs/oa/            # OA-* 交付物，也是 WorkBuddy Code 的上下文
 ├── corpus/             # 行业文档（RAG 语料）
 ├── ontology/           # ontology.ttl  shapes.ttl  data.ttl  queries.rq
 ├── agent/
@@ -1557,6 +1557,8 @@ class: text-center
 
 # 开始访谈
 
+访谈目标：“把经验整理成系统能用的知识”
+
 将录音文件转为 interview-notes.md
 
 参考 [访谈模板_简版.md](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/%E8%AE%BF%E8%B0%88%E6%A8%A1%E6%9D%BF_%E7%AE%80%E7%89%88.md)
@@ -1565,7 +1567,7 @@ class: text-center
 
 ---
 
-# Lab 1-Task 1 给 CodeBuddy 的提示词：抽术语
+# Lab 1-Task 1 给 WorkBuddy Code 的提示词：抽术语
 
 ```text
 你是一个本体架构师，请阅读 corpus/ 下的文档和 docs/oa/interview-notes.md。
@@ -1579,7 +1581,7 @@ class: text-center
 <div class="text-sm mt-4">
 
 - 第 2 条是关键：不让它凭常识补术语
-- 冲突由 OA 人工确认，CodeBuddy 只给候选
+- 冲突由 OA 人工确认，WorkBuddy Code 只给候选
 
 </div>
 
@@ -1589,7 +1591,7 @@ class: text-center
 class: text-xs
 ---
 
-# Lab 1-Task 2 给 CodeBuddy 的提示词：生成CQ和Agent设计卡
+# Lab 1-Task 2 给 WorkBuddy Code 的提示词：生成CQ和Agent设计卡
 
 ```text
 你是一个本体架构师，设计OA-CQ-v0.1.md 和 Agent-Design-Card.md
@@ -1601,6 +1603,7 @@ CQ需要满足以下判据
 判据三：可追溯——说得出它为哪条业务诉求服务
 判据四：覆盖——关键诉求不遗漏
 CQ包括七个字段，编号、问题、所属范围、答案形态、验收标准、来源、现状。
+Agent-Design-Card是智能体的**设计说明书和红线清单**
 参考文件：
 docs/oa/下的文件
 要求：
@@ -1895,7 +1898,7 @@ layout: section
 layout: section
 ---
 
-# Lab 2　本体与知识图谱
+# Lab 2　将CQ变成最小本体
 
 35 分钟 · Decompose → Design → Develop（含 5 分钟本体练习）
 
@@ -1910,7 +1913,7 @@ layout: section
 | ------------- | ---------------------------------------------------------- |
 | D8 步骤       | Decompose → Design → Develop                             |
 | 练的 OA 能力  | 本体边界划分、OWL 与 SHACL 的分工、IRI 命名、CQ 可达性验证 |
-| 练的 FDE 能力 | 用最小工程投入跑通；把交付物当上下文喂给 CodeBuddy         |
+| 练的 FDE 能力 | 用最小工程投入跑通；把交付物当上下文喂给 WorkBuddy Code         |
 | 输入          | Lab 1 的 CQ 与术语表                                       |
 
 </div>
@@ -1924,8 +1927,8 @@ ontology/data.ttl                 实例数据，含 1 条故意放的坏数据
 ontology/queries.rq               每条 CQ 对应一条 SPARQL
 docs/oa/OA-Scope-v0.1.md          范围说明：建了什么，故意不建什么
 docs/oa/OA-Validation-v0.1.md     校验与 CQ 命中记录
-agent/ontology.py                 关系类型约束声明
-
+ontology.py                       关系类型约束声明
+cq.py                             
 tests/test_cq.py                  CQ 回归清单
 ```
 
@@ -1936,7 +1939,7 @@ tests/test_cq.py                  CQ 回归清单
 <v-clicks>
 
 1. **微讲（4 分钟）**：概念层与实例层、边界两问、命名
-2. **生成概念层（8 分钟）**：CodeBuddy 按 CQ 生成最小本体，OA 逐个审，删掉不服务任何 CQ 的内容
+2. **生成概念层（8 分钟）**：WorkBuddy Code 按 CQ 生成最小本体，OA 逐个审，删掉不服务任何 CQ 的内容
 3. **约束与实例（8 分钟）**：写 2–3 条 SHACL；抽 15–30 条实例；故意放 1 条违规数据
 4. **验证（7 分钟）**：坏数据被拦下；逐条跑 CQ 的 SPARQL，记录命中
 5. **本体练习（5 分钟）**：把关系类型写成声明；把 CQ 变成回归清单
@@ -2229,16 +2232,17 @@ for row in g.query(open("ontology/queries.rq", encoding="utf-8").read()):
 
 ---
 
-# Lab 2-Task1 给 CodeBuddy 的提示词：生成本体
+# Lab 2-Task1 给 WorkBuddy Code 的提示词：生成本体
 
 ```text
 你是本体架构师。请阅读 docs/oa/OA-CQ-v0.1.md 和 OA-Glossary-Draft.md。
 1) 在 ontology/ontology.ttl 用 OWL 2（Turtle）定义回答这些 CQ 所需的最小概念层：类、对象属性（含 domain/range）、数据属性，每个都带中文 rdfs:label 和 rdfs:comment；
 2) 只承载语义，不建模流程步骤；不服务任何 CQ 的类不要建；
 3) 类名用 UpperCamelCase，属性名用 lowerCamelCase，统一前缀；
-4) 生成 ontology/data.ttl;
-5) 生成 ontology/queries.rq，每条 CQ 对应一条 SPARQL，并用注释标明 CQ 编号；
-6) 写 scripts/check_ontology.py：用 rdflib 加载本体和 data.ttl，用 pyshacl 按 shapes.ttl 校验，再逐条执行 queries.rq，打印每条 CQ 的命中行数。
+4) 生成 ontology/data.ttl，包含实例数据，含1条故意放的坏数据；
+5）生成 ontology/shape.ttl，实现约束；
+6) 生成 ontology/queries.rq，每条 CQ 对应一条 SPARQL，并用注释标明 CQ 编号；
+7) 写 scripts/check_ontology.py：用 rdflib 加载本体和 data.ttl，用 pyshacl 按 shapes.ttl 校验，再逐条执行 queries.rq，打印每条 CQ 的命中行数。
 先给出方案，等我确认后再写文件。
 ```
 
@@ -2320,7 +2324,7 @@ def run_all():
 
 ---
 
-# Lab 2-Task2 给 CodeBuddy 的提示词：关系类型写成声明，测试CQ覆盖率
+# Lab 2-Task2 给 WorkBuddy Code 的提示词：关系类型写成声明，测试CQ覆盖率
 
 ```text
 你是本体架构师。任务：将关系类型写成声明，实现测试CQ覆盖率的方法。
@@ -2331,7 +2335,7 @@ def run_all():
 1. 在ontology.py 文件增加check_relation方法，写入前拦截、报错说明、生成SHACL形状。
 2. 在cq.py 文件实现 run_all方法，检查CQ覆盖率。
 3. 输出 docs/oa/OA-Scope-v0.1.md，说明本体范围，包括建了什么，故意不建什么。
-4. 输出 docs/oa/OA-Validation-v0.1.md，记录校验与 CQ 命中记录
+4. 输出 docs/oa/OA-Validation-v0.1.md，记录校验与 CQ 命中记录。
 
 输出：
 修改后的文件
@@ -2392,7 +2396,7 @@ class: text-center
 layout: section
 ---
 
-# Lab 3　RAG、GraphRAG 与工具
+# Lab 3　构建本体智能体：RAG、GraphRAG、工具与本体路由
 
 40 分钟 · Develop（含 10 分钟本体练习）
 
@@ -2409,7 +2413,7 @@ layout: section
 | 覆盖技术      | RAG（混合检索）、知识图谱检索（子图扩展与序列化）、工具调用 |
 | 练的 OA 能力  | 本体增强检索、把图查询封装成语义工具、设计模式、本体路由    |
 | 练的 FDE 能力 | 全栈跑通、可降级、可追溯                                    |
-| 输入          | Lab 2 的图谱与查询、`corpus/` 文档                          |
+| 输入          | Lab 2 的本体与查询、`corpus/` 文档                          |
 
 </div>
 
@@ -2421,7 +2425,6 @@ agent/kg.py        图谱加载、子图扩展、查询工具
 agent/tools.py     工具注册表（白名单）
 agent/agent.py     规划 → 工具 → 合成 → 校验
 agent/route.py     练习：本体路由（识别概念 → 候选工具）
-另加：一次带引用的问答记录
 ```
 
 ---
@@ -2434,7 +2437,7 @@ agent/route.py     练习：本体路由（识别概念 → 候选工具）
 2. **文档检索（8 分钟）**：切块；向量和关键词各一路，RRF 融合；默认用零依赖的哈希向量
 3. **图谱检索（8 分钟）**：识别实体 → 扩展 1–2 跳子图 → 序列化 → 与文档片段一起组装提示词
 4. **工具与对比（7 分钟）**：CQ 查询封装成工具并进白名单；同一道多跳 CQ 对比两种回答
-5. **本体练习（10 分钟）**：三个设计模式封装成工具（5）；类型标注与本体路由（5）
+5. **本体练习（10 分钟）**：三个设计模式封装成工具；类型标注与本体路由；一次带引用的问答记录
 6. **检查点（3 分钟）**：问一个真实业务问题，答对并带依据的那一刻记 TTV
 
 </v-clicks>
@@ -2536,7 +2539,7 @@ def answer(question: str, memory) -> dict:
 </div>
 
 <!--
-讲师备注：示意代码，函数由各组用 CodeBuddy 实现。按点击逐行高亮讲解。
+讲师备注：示意代码，函数由各组用 WorkBuddy Code 实现。按点击逐行高亮讲解。
 -->
 
 ---
@@ -2590,7 +2593,7 @@ def parts_for_cause(cause_iri: str):
 class: text-xs
 ---
 
-# Lab 3-Task 1 给CodeBuddy的提示词： 实现智能体功能
+# Lab 3-Task 1 给WorkBuddy Code的提示词： 实现智能体功能
 
 ```text
 你是智能体架构师。任务：根据本项目 ontology目录下的代码、docs/oa下的文档、 corpus/ 专业语料文档。实现一个带本体的智能体Web应用。
@@ -2602,19 +2605,19 @@ class: text-xs
 4. DeepSeek_API_KEY、数据库等信息写在config.env配置文件中。
 5. 具有Agent的基本结构。包括任务拆解、工具调用和专业知识库（知识图谱）。
 6. 本体设计模式（如Part-Whole,Role-Actor,Event-Time)封装成工具。
-7. 工具参数标注本体类型，再做本体路由。
+7. 工具参数标注本体类型，再做本体路由。包括一次带引用的问答记录。
 8. 本体管事实，即“是什么、能不能”：把口语归一化成标准概念、做意图与工具路由、在图谱上按多跳方式取证（因果链、设备结构、事件时间线、资质、环境限值）、给出阈值与安全红线、约束工具参数。答案在图里，可追溯。
 9. 语料知识库管依据，即“依据哪条”：需要规程原话时调 doc_search（向量+BM25+RRF 混合检索，仅取 active 版本），给出条款、限值与步骤，供答案 [n] 引用。
 10.LLM管表达，即“怎么说”：① 兜底理解——意图规则未决、词表匹配不到时使用，且只能从候选里选，不许造词；② 把检索到的证据组织成分点中文答案；③ 从文档中抽取知识。它不产生事实。
 11.边界：没有证据时就不调用 LLM，直接回答“无法确定”；LLM 只出现在开头理解和结尾表达两端，中间的事实与规则全部来自本体和语料。可记为：本体答“是什么”，语料答“依据哪条”，LLM 答“怎么表述”。
 输出：
-1. 前端界面文件 2. 后台文件 3. 后台智能体文件
+1. 前端界面文件 2. 后台文件 
+3. 后台智能体文件
 agent/rag.py       切块、混合检索、RRF、子图序列化
 agent/kg.py        图谱加载、子图扩展、查询工具
 agent/tools.py     工具注册表（白名单）
 agent/agent.py     规划 → 工具 → 合成 → 校验
 agent/route.py     练习：本体路由（识别概念 → 候选工具）
-另加：一次带引用的问答记录
 ```
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md) [带本体的领域智能体提示词](https://github.com/bettermorn/FDExOAAIAgent/blob/main/courseware/ontology/README.md#%E5%B8%A6%E6%9C%AC%E4%BD%93%E7%9A%84%E9%A2%86%E5%9F%9F%E6%99%BA%E8%83%BD%E4%BD%93%E6%8F%90%E7%A4%BA%E8%AF%8D)
 
@@ -2622,7 +2625,7 @@ agent/route.py     练习：本体路由（识别概念 → 候选工具）
 
 ---
 
-# Lab 3-Task 2 给CodeBuddy的提示词： 接入真实的API_KEY
+# Lab 3-Task 2 给WorkBuddy Code的提示词： 接入真实的API_KEY
 
 ```text
 你是智能体架构师。config.env已接入DEEPSEEK_API_KEY
@@ -2721,7 +2724,7 @@ ontology_route("WT-023 齿轮箱温高，谁有资质处理，浪高 1.8 米能�
 layout: section
 ---
 
-# Lab 4　记忆、护栏与人工审核
+# Lab 4　构建智能体：记忆、护栏与人工审核
 
 35 分钟 · Develop，并为 Drive 打基础（含 10 分钟本体练习）
 
@@ -2735,7 +2738,7 @@ layout: section
 | 项            | 内容                                                                               |
 | ------------- | ---------------------------------------------------------------------------------- |
 | D8 步骤       | Develop（并为 Drive 的演进闭环打基础）                                             |
-| 覆盖技术      | 记忆功能（三层）、知识回写、护栏、Human-in-the-Loop                                |
+| 覆盖技术      | 记忆功能（三层，包括一段多轮对话记录）、知识回写（一条“候选 → 审核 → 生效”的知识记录）、护栏、Human-in-the-Loop                             |
 | 练的 OA 能力  | 语义进化闭环：运行感知 → 提案沉淀 → 审核反哺；铁律三；硬规则可解释；本体版本评审 |
 | 练的 FDE 能力 | 风险边界、权限最小化、敢于拒绝不合理请求                                           |
 
@@ -2746,7 +2749,6 @@ layout: section
 ```text
 agent/memory.py        工作记忆、逐轮记录、长期记忆
 agent/guardrails.py    输入输出护栏、风险分级
-另加：一段多轮对话记录；一条“候选 → 审核 → 生效”的知识记录
 ```
 
 ---
@@ -2869,7 +2871,7 @@ if risk_level(question) >= HIGH:
 class: text-xs
 ---
 
-# Lab 4 给CodeBuddy的提示词： 实现智能体的记忆、护栏与人工审核功能
+# Lab 4 给WorkBuddy Code的提示词： 实现智能体的记忆、护栏与人工审核功能
 
 ```text
 你是智能体实现架构师。
@@ -3033,7 +3035,7 @@ layout: section
 
 ---
 
-# Lab 5 给CodeBuddy的提示词： 生成评测文件
+# Lab 5 给WorkBuddy Code的提示词： 生成评测文件
 
 ```text
 你是本体架构师。
@@ -3342,7 +3344,7 @@ layout: section
 
 ```text
 domain-agent-starter/
-├── docs/oa/            # OA-* 交付物，也是 CodeBuddy 的上下文
+├── docs/oa/            # OA-* 交付物，也是 WorkBuddy Code 的上下文
 ├── corpus/             # 行业文档（RAG 语料）
 ├── ontology/           # ontology.ttl  shapes.ttl  data.ttl  queries.rq
 ├── agent/
@@ -3378,7 +3380,7 @@ domain-agent-starter/
 
 ---
 
-# 与 CodeBuddy 协作的五条约定
+# 与 WorkBuddy Code 协作的五条约定
 
 <v-clicks>
 
@@ -3403,7 +3405,7 @@ domain-agent-starter/
 
 ### 学员
 
-- 安装 CodeBuddy 并登录；Python 3.10 以上；Git
+- 安装 WorkBuddy Code 并登录；Python 3.10 以上；Git
 - 克隆起步仓库并通过环境检查
 
 ```bash
