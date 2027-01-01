@@ -3282,7 +3282,7 @@ layout: section
 | Diagnose         | `OA-Conflict-Matrix` 语义冲突矩阵                                                                                        | Lab 1        |
 | Define           | `OA-CQ-v0.1` CQ 清单与验收标准；智能体设计卡                                                                             | Lab 1        |
 | Decompose        | `OA-Scope-v0.1` 范围边界说明                                                                                             | Lab 2        |
-| Design / Develop | `ontology.ttl`、`shapes.ttl`、`data.ttl`、`queries.rq`、`OA-Validation-v0.1`；本体练习：`ontology_spec.py`、`test_cq.py` | Lab 2        |
+| Design / Develop | `ontology.ttl`、`shapes.ttl`、`data.ttl`、`queries.rq`、`OA-Validation-v0.1`；本体练习：`ontology.py`、`test_cq.py` | Lab 2        |
 | Develop          | 可运行智能体：检索、图谱、工具、记忆、护栏；练习：本体路由、规则理由、版本评审                                           | Lab 3、Lab 4 |
 | Deploy           | 黄金集与评测结果；`OA-Adoption-Guide` 采纳说明                                                                           | Lab 5        |
 | Drive            | `OA-AssetLib` 复用清单；`OA-Roadmap` 演进路线                                                                            | Lab 5        |
