@@ -190,11 +190,11 @@ layout: two-cols
 | 0:30–0:45 | 15   | 模块 2 FDE × OA 方法论                             | 全景                         |
 | 0:45–1:05 | 20   | **Lab 1** 从业务问题到 CQ                           | Discover / Diagnose / Define |
 | 1:05–1:25 | 20   | 模块 3 案例拆解（含 OffshoreWindOnMAgent 本体能力） | —                           |
-| 1:25–2:00 | 35   | **Lab 2** 本体、约束与知识图谱                      | Decompose / Design / Develop |
+| 1:25–2:00 | 35   | **Lab 2** 将CQ变成最小本体                      | Decompose / Design / Develop |
 | 2:00–2:10 | 10   | 休息                                                | —                           |
-| 2:10–2:50 | 40   | **Lab 3** RAG、GraphRAG、工具与本体路由             | Develop                      |
-| 2:50–3:25 | 35   | **Lab 4** 记忆、护栏与人工审核                      | Develop                      |
-| 3:25–3:40 | 15   | **Lab 5** 评测验收、本体治理与复盘                  | Deploy / Drive               |
+| 2:10–2:50 | 40   | **Lab 3** 构建本体智能体：RAG、GraphRAG、工具与本体路由             | Develop                      |
+| 2:50–3:25 | 35   | **Lab 4** 构建智能体：记忆、护栏与人工审核                      | Develop                      |
+| 3:25–3:40 | 15   | **Lab 5** 评测验收与复盘                  | Deploy / Drive               |
 | 3:40–4:00 | 20   | 路演与总结                                          | —                           |
 
 </div>
