@@ -331,8 +331,10 @@ flowchart LR
 ```
 
 想了解原理，请查看 台大李宏毅讲 AI Agent原理  
-视频 https://www.bilibili.com/video/BV1RQwJzKEMz
-课件 https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php
+
+- 视频 https://www.bilibili.com/video/BV1RQwJzKEMz
+
+- 课件 https://speech.ee.ntu.edu.tw/~hylee/ml/2026-spring.php
 
 
 
