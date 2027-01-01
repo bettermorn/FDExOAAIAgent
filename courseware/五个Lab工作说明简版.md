@@ -2,7 +2,7 @@
 
 1. Lab 1 从业务问题到 CQ
 2. Lab 2 将CQ变成最小本体
-3. Lab 3 构建本体智能体：RAG、GraphRAG 与工具
+3. Lab 3 构建本体智能体：RAG、GraphRAG、工具与本体路由
 4. Lab 4 构建智能体：记忆、护栏与人工审核
 5. Lab 5 评测验收与复盘
 ---
