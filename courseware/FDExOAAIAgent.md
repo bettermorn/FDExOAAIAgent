@@ -1939,7 +1939,7 @@ docs/oa/OA-Scope-v0.1.md          范围说明：建了什么，故意不建什�
 docs/oa/OA-Validation-v0.1.md     校验与 CQ 命中记录
 ontology.py                       关系类型约束声明
 cq.py                             
-tests/test_cq.py                  CQ 回归清单
+tests/test_cq.py                  CQ 回归测试清单
 ```
 
 ---
@@ -2351,7 +2351,7 @@ def run_all():
 修改后的文件
 1. ontology.py
 2. cq.py
-3. test_cq.py
+3. tests/test_cq.py
 生成的文件
 4. docs/oa/OA-Scope-v0.1.md
 5. docs/oa/OA-Validation-v0.1.md
