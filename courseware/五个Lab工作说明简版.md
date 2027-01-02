@@ -102,6 +102,7 @@ agent/route.py     本体路由（识别概念 → 候选工具）
 ```text
 agent/memory.py        工作记忆、逐轮记录、长期记忆
 agent/guardrails.py    输入输出护栏、风险分级
+agent/knowledge.py       知识审核流
 ```
 
 ---
