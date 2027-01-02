@@ -2759,6 +2759,7 @@ layout: section
 ```text
 agent/memory.py        工作记忆、逐轮记录、长期记忆
 agent/guardrails.py    输入输出护栏、风险分级
+agent/knowledge.py       知识审核流
 ```
 
 ---
@@ -2903,6 +2904,7 @@ class: text-xs
 3. 智能体文件
 agent/memory.py       实现工作记忆、逐轮记录、长期记忆
 agent/guardrails.py   包括输入输出护栏、风险分级
+agent/knowledge.py    知识审核流
 4. 修改后的ontology.py 包括safety_violations方法
 ```
 
