@@ -3062,7 +3062,7 @@ layout: section
 - docs/oa/OA-Adoption-Guide.md 采纳说明
 - docs/oa/OA-AssetLib.md 复用清单
 - docs/oa/OA-Roadmap.md 演进路线
-5. 根据最终代码修改README.md
+5. 根据项目仓库最终结构修改README.md
 ```
 
 用智能体开发智能体参考： [高质量提示词模板](https://github.com/bettermorn/AIAgent/blob/main/courseware/AIAgentPromptTemplate.md)
